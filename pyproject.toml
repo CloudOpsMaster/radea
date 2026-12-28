@@ -68,7 +68,7 @@ addopts = "-v --no-cov"
 tooling = ["build", "twine", "pip-audit; python_version >= '3.11'", "bandit", "setuptools>=77", "wheel", "pyyaml", "pip"]
 
 [tool.uv]
-constraint-dependencies = ["filelock>=4.2.1"]
+constraint-dependencies = ["filelock>=4.3.0"]
 
 [tool.setuptools.package-data]
 radea = ["data/*.json", "data/golden/*.tmpl"]
