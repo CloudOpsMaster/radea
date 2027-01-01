@@ -95,7 +95,7 @@ with tarfile.open(base) as src, tarfile.open(out / f"radea-{arch}.tar", "w") as 
     packed = gzip.compress(raw, mtime=0)
     manifest["Layers"].append(digest(packed) + ".tar.gz")
     manifest["Config"] = digest(encode(cfg)) + ".json"
-    manifest["RepoTags"] = ["radea:1.0.0rc1"]
+    manifest["RepoTags"] = ["radea:1.0.0rc2"]
     manifest.pop("LayerSources", None)
     for name, data in [
         (manifest["Layers"][-1], packed),

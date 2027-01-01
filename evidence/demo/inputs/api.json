@@ -1,0 +1,6 @@
+{
+  "repository": "api",
+  "provides": {
+    "orders/http": "v2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "policy_version": "1",
+  "decision": "allow",
+  "reason": "No prohibited actions",
+  "destructive_actions": []
+}

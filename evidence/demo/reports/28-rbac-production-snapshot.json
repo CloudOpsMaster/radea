@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "command": "rbac-access",
+  "source": {
+    "path": "./evidence/demo/inputs/rbac.json",
+    "sha256": "254cab48b88eb5bfe3dcb7b946c8102b5f9a94ccd6ce1a9892f16350fa332d99",
+    "lines": 45,
+    "bytes": 860
+  },
+  "request": {
+    "user": "system:serviceaccount:staging:reader",
+    "groups": [],
+    "verb": "get",
+    "resource": "pods/status",
+    "api_group": "",
+    "namespace": "production",
+    "resource_name": null
+  },
+  "decision": "no_grant_in_snapshot",
+  "grants": [],
+  "unresolved": []
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "command": "telemetry-review",
+  "sources": {
+    "traces": {
+      "path": "./evidence/demo/inputs/traces.json",
+      "sha256": "d7b208ddbc6774605eb0dcfacc40710b5a52eb5a672e34de86602537122405e4",
+      "lines": 21,
+      "bytes": 409
+    },
+    "logs": {
+      "path": "./evidence/demo/inputs/otel-logs.json",
+      "sha256": "f99de2e1dc56cadb409a8b2fdd6c80d9b9bccd0ec47adb428a7a0c29fe9651ac",
+      "lines": 16,
+      "bytes": 251
+    },
+    "metrics": {
+      "path": "./evidence/demo/inputs/otel-metrics.json",
+      "sha256": "27dc395038f6fa8530f9d847aaea76d7f2a57bb07fe88d36bfa699b3550ab2c9",
+      "lines": 25,
+      "bytes": 464
+    }
+  },
+  "logs_without_trace_id": 0,
+  "logs_without_matching_trace": 0,
+  "exemplars_without_matching_trace": 0,
+  "traces": [
+    {
+      "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "span_count": 1,
+      "error_spans": 1,
+      "missing_parent_spans": 0,
+      "observed_span_window_ms": 0.001,
+      "logs": 1,
+      "error_logs": 1,
+      "metric_exemplars": 1
+    }
+  ]
+}

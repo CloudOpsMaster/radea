@@ -25,7 +25,7 @@ with out.open("wb") as handle, gzip.GzipFile(filename="", fileobj=handle, mode="
             else:
                 data = path.read_bytes()
                 manifest.append(f"{hashlib.sha256(data).hexdigest()}  {name}\n")
-            info = tarfile.TarInfo("radea-1.0.0rc1/" + name)
+            info = tarfile.TarInfo("radea-1.0.0rc2/" + name)
             info.mode = 0o755 if name != "SHA256SUMS" and path.stat().st_mode & 0o111 else 0o644
             info.size = len(data)
             tar.addfile(info, io.BytesIO(data))

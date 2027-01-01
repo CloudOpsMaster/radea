@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "command": "k8s-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 21,
+    "by_severity": {
+      "high": 9,
+      "medium": 9,
+      "low": 3,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [
+    {
+      "rule": "K8S024",
+      "severity": "high",
+      "title": "Selector uses mutable labels or does not match the pod template",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 15,
+      "evidence": "version: v1",
+      "detail": "mutable label version",
+      "why": "Selectors are immutable: a version or chart label forces delete and recreate on every release; a mismatch is rejected.",
+      "fix": "Select on stable labels only (app name and instance).",
+      "articles": [
+        62
+      ]
+    },
+    {
+      "rule": "K8S011",
+      "severity": "high",
+      "title": "Pod uses the host network, PID or IPC namespace",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 22,
+      "evidence": "hostNetwork: true",
+      "detail": "hostNetwork",
+      "why": "Sharing the node's namespaces bypasses pod isolation.",
+      "fix": "Remove hostNetwork, hostPID and hostIPC unless this is a node-level agent.",
+      "articles": [
+        59
+      ]
+    },
+    {
+      "rule": "K8S005",
+      "severity": "high",
+      "title": "Container has no requests and no limits (BestEffort)",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 30,
+      "evidence": "- name: web",
+      "detail": "container web",
+      "why": "BestEffort pods are scheduled blindly and are the first to be evicted under pressure.",
+      "fix": "Set CPU and memory requests from measured usage percentiles and a memory limit.",
+      "articles": [
+        78
+      ]
+    },
+    {
+      "rule": "K8S003",
+      "severity": "high",
+      "title": "Image uses the latest tag or no tag",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 31,
+      "evidence": "image: registry.example.org/team/web:latest",
+      "detail": "container web",
+      "why": "A mutable tag means the same manifest can run different code on different nodes and rollbacks cannot restore what ran before.",
+      "fix": "Pin a version tag, ideally by digest (image@sha256:...).",
+      "articles": [
+        65,
+        69
+      ]
+    },
+    {
+      "rule": "K8S020",
+      "severity": "high",
+      "title": "Secret-like environment variable has a literal value",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 37,
+      "evidence": "env DB_PASSWORD: [REDACTED] value not shown",
+      "detail": "container web",
+      "why": "The value is stored in the manifest, in Git history and in every kubectl describe.",
+      "fix": "Use valueFrom.secretKeyRef or an external secrets operator.",
+      "articles": [
+        38,
+        55,
+        68
+      ]
+    },
+    {
+      "rule": "K8S008",
+      "severity": "high",
+      "title": "Privileged container or dangerous capability",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 40,
+      "evidence": "privileged: true",
+      "detail": "container web",
+      "why": "A privileged container or SYS_ADMIN/ALL capability is close to root on the node.",
+      "fix": "Remove privileged and drop all capabilities, add back only what is required.",
+      "articles": [
+        65,
+        80
+      ]
+    },
+    {
+      "rule": "K8S028",
+      "severity": "high",
+      "title": "RBAC rule uses wildcards or escalation verbs",
+      "target": "ClusterRole/too-much",
+      "path": "examples/k8s/bad.yaml",
+      "line": 64,
+      "evidence": "- apiGroups: [\"*\"]",
+      "detail": "apiGroups",
+      "why": "Wildcard resources, verbs or apiGroups, and escalate/bind/impersonate, grant far more than any named requirement.",
+      "fix": "List the exact resources and verbs the workload needs.",
+      "articles": [
+        33
+      ]
+    },
+    {
+      "rule": "K8S029",
+      "severity": "high",
+      "title": "Binding grants cluster-admin or a broad group",
+      "target": "ClusterRoleBinding/everyone-admin",
+      "path": "examples/k8s/bad.yaml",
+      "line": 74,
+      "evidence": "name: cluster-admin",
+      "detail": "cluster-admin",
+      "why": "cluster-admin, system:authenticated and system:unauthenticated subjects give wide access to everyone matched.",
+      "fix": "Bind a narrowly scoped Role to a named service account.",
+      "articles": [
+        33
+      ]
+    },
+    {
+      "rule": "K8S029",
+      "severity": "high",
+      "title": "Binding grants cluster-admin or a broad group",
+      "target": "ClusterRoleBinding/everyone-admin",
+      "path": "examples/k8s/bad.yaml",
+      "line": 78,
+      "evidence": "name: system:authenticated",
+      "detail": "system:authenticated",
+      "why": "cluster-admin, system:authenticated and system:unauthenticated subjects give wide access to everyone matched.",
+      "fix": "Bind a narrowly scoped Role to a named service account.",
+      "articles": [
+        33
+      ]
+    },
+    {
+      "rule": "K8S013",
+      "severity": "medium",
+      "title": "Single replica without autoscaling",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 8,
+      "evidence": "replicas: 1",
+      "detail": "",
+      "why": "One replica cannot survive a node drain or rollout without downtime.",
+      "fix": "Run at least two replicas, or add an HorizontalPodAutoscaler with minReplicas >= 2.",
+      "articles": [
+        57
+      ]
+    },
+    {
+      "rule": "K8S017",
+      "severity": "medium",
+      "title": "revisionHistoryLimit is 0",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 9,
+      "evidence": "revisionHistoryLimit: 0",
+      "detail": "",
+      "why": "No old ReplicaSets are kept, so kubectl rollout undo has nothing to roll back to.",
+      "fix": "Keep a realistic history, for example revisionHistoryLimit: 5.",
+      "articles": [
+        58
+      ]
+    },
+    {
+      "rule": "K8S018",
+      "severity": "medium",
+      "title": "Very short termination grace period",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 23,
+      "evidence": "terminationGracePeriodSeconds: 1",
+      "detail": "1s",
+      "why": "Pods are killed before they can drain in-flight requests.",
+      "fix": "Handle SIGTERM and size terminationGracePeriodSeconds above the drain time.",
+      "articles": [
+        57
+      ]
+    },
+    {
+      "rule": "K8S012",
+      "severity": "medium",
+      "title": "Pod mounts a hostPath volume",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 26,
+      "evidence": "hostPath: {path: /var/data}",
+      "detail": "volume data",
+      "why": "hostPath couples the pod to a node and exposes the node's filesystem.",
+      "fix": "Use a PersistentVolumeClaim, emptyDir or a projected volume instead.",
+      "articles": [
+        59
+      ]
+    },
+    {
+      "rule": "K8S001",
+      "severity": "medium",
+      "title": "Container has no readiness probe",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 30,
+      "evidence": "- name: web",
+      "detail": "container web",
+      "why": "Traffic is routed to pods that cannot serve yet, and a rollout cannot tell a healthy new pod from a broken one.",
+      "fix": "Add a readinessProbe that checks the app's own ability to serve, not its dependencies.",
+      "articles": [
+        52,
+        56,
+        57
+      ]
+    },
+    {
+      "rule": "K8S009",
+      "severity": "medium",
+      "title": "Container may run as root",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 30,
+      "evidence": "- name: web",
+      "detail": "container web",
+      "why": "Neither runAsNonRoot nor a non-zero runAsUser is set, so a compromise starts as root.",
+      "fix": "Set securityContext.runAsNonRoot: true and a numeric runAsUser.",
+      "articles": [
+        65
+      ]
+    },
+    {
+      "rule": "K8S002",
+      "severity": "medium",
+      "title": "Long liveness delay without a startup probe",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 35,
+      "evidence": "initialDelaySeconds: 120",
+      "detail": "container web",
+      "why": "A large initialDelaySeconds on liveness delays failure detection for the whole life of the pod; a startup probe gives slow boots room without weakening liveness.",
+      "fix": "Add a startupProbe and lower the liveness initialDelaySeconds.",
+      "articles": [
+        56
+      ]
+    },
+    {
+      "rule": "K8S032",
+      "severity": "medium",
+      "title": "Service selector matches no workload in the reviewed files",
+      "target": "Service/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 47,
+      "evidence": "selector:",
+      "detail": "",
+      "why": "A selector typo gives a Service with no endpoints and no error.",
+      "fix": "Compare the Service selector with the pod template labels.",
+      "articles": [
+        67
+      ]
+    },
+    {
+      "rule": "K8S021",
+      "severity": "medium",
+      "title": "Secret object with data in the manifest",
+      "target": "Secret/web-secret",
+      "path": "examples/k8s/bad.yaml",
+      "line": 56,
+      "evidence": "keys: api-key (values not shown)",
+      "detail": "",
+      "why": "Secret values are base64, not encrypted; committing them leaks them to everyone with repository access.",
+      "fix": "Use sealed secrets or an external secrets operator and keep only references in Git.",
+      "articles": [
+        38,
+        55,
+        68
+      ]
+    },
+    {
+      "rule": "K8S031",
+      "severity": "low",
+      "title": "Pod uses a ConfigMap or Secret but nothing rolls it when it changes",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 22,
+      "evidence": "hostNetwork: true",
+      "detail": "",
+      "why": "Environment variables are read once at start; pods keep stale config until restarted.",
+      "fix": "Add a checksum annotation or reloader. For hot-read volume mounts, declare radea.dev/reloadable-config-volumes after verifying update behavior.",
+      "articles": [
+        60,
+        63,
+        68
+      ]
+    },
+    {
+      "rule": "K8S010",
+      "severity": "low",
+      "title": "Container allows privilege escalation or has a writable root filesystem",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 30,
+      "evidence": "- name: web",
+      "detail": "container web: allowPrivilegeEscalation, writable root filesystem",
+      "why": "Defaults leave setuid escalation and in-image tampering possible.",
+      "fix": "Set allowPrivilegeEscalation: false and readOnlyRootFilesystem: true.",
+      "articles": [
+        65
+      ]
+    },
+    {
+      "rule": "K8S019",
+      "severity": "low",
+      "title": "Serving container has no preStop hook",
+      "target": "Deployment/web",
+      "path": "examples/k8s/bad.yaml",
+      "line": 30,
+      "evidence": "- name: web",
+      "detail": "container web",
+      "why": "Endpoints removal and SIGTERM race; without a short preStop delay requests can hit a terminating pod.",
+      "fix": "Add lifecycle.preStop with a short sleep, or drain on SIGTERM.",
+      "articles": [
+        57
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "examples/k8s/bad.yaml",
+      "sha256": "9be4c2b82a8404758769965a2ff9642f3a96ec6a174744711bddccd5b5691c79",
+      "lines": 78,
+      "bytes": 1600
+    }
+  ],
+  "skipped": [],
+  "limitations": "Static rules over the files given. Helm templates must be rendered first (helm template); chart source gets chart-level checks only. No cluster state, admission policy or runtime behaviour is considered, and no findings does not prove the workload is safe."
+}

@@ -1,0 +1,13 @@
+PASS rebuild
+PASS amd64_emulation
+PASS arm64_install
+PASS suite
+PASS demo
+PASS cases
+PASS bandit
+PASS rollback
+PASS arm64
+PASS amd64
+PASS audit
+PASS audit-ci
+PASS audit-providers

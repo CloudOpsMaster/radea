@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "command": "repo-contract-check",
+  "sources": [
+    {
+      "path": "./evidence/demo/inputs/api.json",
+      "sha256": "54c5274f9ee60c5528d1d8ef47a2d85a0c19335e61122f8eb43cd981fec88252",
+      "lines": 6,
+      "bytes": 71,
+      "repository": "api"
+    },
+    {
+      "path": "./evidence/demo/inputs/client.json",
+      "sha256": "e8b24bdabe51215a729c04bcaca81c0a56b003087afd5917166dc66162c02a9c",
+      "lines": 6,
+      "bytes": 74,
+      "repository": "client"
+    }
+  ],
+  "providers": 1,
+  "requirements": 1,
+  "findings": [
+    {
+      "consumer": "client",
+      "contract": "orders/http",
+      "provider": "api",
+      "expected": "v1",
+      "actual": "v2",
+      "reason": "revision_mismatch"
+    }
+  ]
+}

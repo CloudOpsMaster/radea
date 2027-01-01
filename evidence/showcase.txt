@@ -1,0 +1,1 @@
+Chrome headless, 390 and 1280 pixel viewports. HOLD, ROLLBACK and PROMOTE checked successfully on docs/showcase.html.

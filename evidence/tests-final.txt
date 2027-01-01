@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.5, cov-7.1.0, anyio-4.16.0
+collected 601 items
+
+tests/test_api.py ....                                                   [  0%]
+tests/test_candidate.py ....                                             [  1%]
+tests/test_changelog.py .............                                    [  3%]
+tests/test_ci_includes.py .....                                          [  4%]
+tests/test_ci_review.py ......................................           [ 10%]
+tests/test_cli.py .....                                                  [ 11%]
+tests/test_contracts.py ...                                              [ 11%]
+tests/test_crd_validate.py .....                                         [ 12%]
+tests/test_cutover_rehearsal.py ..                                       [ 13%]
+tests/test_delivery.py ...                                               [ 13%]
+tests/test_diagnostics.py ...........                                    [ 15%]
+tests/test_dockerfile_review.py ......................                   [ 19%]
+tests/test_docs.py ......                                                [ 20%]
+tests/test_flaky.py ........                                             [ 21%]
+tests/test_gateway_rollout.py .....                                      [ 22%]
+tests/test_github_review.py .......                                      [ 23%]
+tests/test_guardrails.py ............................................... [ 31%]
+.......                                                                  [ 32%]
+tests/test_integrations.py .........                                     [ 33%]
+tests/test_k8s_review.py ............................................... [ 41%]
+........................                                                 [ 45%]
+tests/test_kiro.py ..................                                    [ 48%]
+tests/test_kube_smoke.py .                                               [ 48%]
+tests/test_learning.py .                                                 [ 49%]
+tests/test_llm.py ....................                                   [ 52%]
+tests/test_local_workflows.py ...............................            [ 57%]
+tests/test_manifest_diff.py ....                                         [ 58%]
+tests/test_migration_parity.py .                                         [ 58%]
+tests/test_notify.py ........                                            [ 59%]
+tests/test_offline.py .................                                  [ 62%]
+tests/test_offline_rules.py ..........................................   [ 69%]
+tests/test_operator.py ......                                            [ 70%]
+tests/test_packaging.py ..                                               [ 70%]
+tests/test_product_readiness.py ...............................          [ 76%]
+tests/test_prometheus_anomalies.py ....                                  [ 76%]
+tests/test_rightsize.py .......                                          [ 77%]
+tests/test_sanitizer.py ...................                              [ 81%]
+tests/test_security.py ........................                          [ 85%]
+tests/test_shell_graph.py .                                              [ 85%]
+tests/test_shell_parity.py .                                             [ 85%]
+tests/test_test_review.py ...........................................    [ 92%]
+tests/test_tf_review.py ........................................         [ 99%]
+tests/test_vuln_triage.py .....                                          [100%]
+
+------------- generated xml file: evidence/tests.xml -------------
+============================= 601 passed in 19.39s =============================

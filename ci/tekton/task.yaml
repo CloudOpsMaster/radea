@@ -8,7 +8,7 @@ spec:
       readOnly: true
   steps:
     - name: review
-      image: radea:1.0.0rc1
+      image: radea:1.0.0rc2
       imagePullPolicy: Never
       args: ["k8s-review", "$(workspaces.source.path)/manifests", "--output", "json", "--fail-on", "high"]
       securityContext:

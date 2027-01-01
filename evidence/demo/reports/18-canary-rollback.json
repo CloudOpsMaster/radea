@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "command": "canary-gate",
+  "source": {
+    "path": "./evidence/demo/inputs/18-canary-rollback.json",
+    "sha256": "c6886de7d4bcae521890a2f32f348a62a2b98db47ad12af5654a0ef6f5a35bd1",
+    "lines": 19,
+    "bytes": 178
+  },
+  "decision": "rollback",
+  "reasons": [
+    "success_rate",
+    "p95_success_latency"
+  ],
+  "requests": 5,
+  "successful_requests": 0,
+  "success_rate": 0.0,
+  "p95_success_latency_ms": null,
+  "thresholds": {
+    "min_requests": 5,
+    "min_success_rate": 0.99,
+    "max_p95_ms": 100.0
+  }
+}

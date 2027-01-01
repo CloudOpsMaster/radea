@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "command": "ci-observe",
+  "sources": [
+    {
+      "path": "examples/logs/failed-build.log",
+      "sha256": "7a11ed83ef33b071df4553a22ffe5f99ba3bcaa217e3633365170615e445eaed",
+      "lines": 13,
+      "bytes": 969
+    }
+  ],
+  "skipped": [],
+  "lines": 13,
+  "clipped_lines": 0,
+  "threshold": 1,
+  "categories": [
+    {
+      "metric": "code_error",
+      "lines": 0,
+      "anomaly": false
+    },
+    {
+      "metric": "config_issue",
+      "lines": 0,
+      "anomaly": false
+    },
+    {
+      "metric": "dependency_drift",
+      "lines": 3,
+      "anomaly": true
+    },
+    {
+      "metric": "flaky_infra",
+      "lines": 0,
+      "anomaly": false
+    },
+    {
+      "metric": "unknown",
+      "lines": 0,
+      "anomaly": false
+    }
+  ]
+}

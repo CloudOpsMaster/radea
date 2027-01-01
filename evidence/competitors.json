@@ -1,0 +1,40 @@
+{
+  "radea_snapshot": {
+    "samples_ms": [
+      113.39,
+      84.43,
+      81.83,
+      94.75,
+      94.7
+    ],
+    "median_ms": 94.7
+  },
+  "k8sgpt_live": {
+    "samples_ms": [
+      319.18,
+      50.85,
+      50.3,
+      50.26,
+      46.27
+    ],
+    "median_ms": 50.3
+  },
+  "trivy_manifest": {
+    "samples_ms": [
+      773.26,
+      513.11,
+      504.09
+    ],
+    "median_ms": 513.11
+  },
+  "radea_manifest": {
+    "samples_ms": [
+      110.82,
+      105.52,
+      100.74,
+      100.14,
+      105.53
+    ],
+    "median_ms": 105.52
+  }
+}

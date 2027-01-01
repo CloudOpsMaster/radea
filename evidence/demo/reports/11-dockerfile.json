@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "command": "dockerfile-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 11,
+    "by_severity": {
+      "high": 6,
+      "medium": 2,
+      "low": 3,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [
+    {
+      "rule": "DF001",
+      "severity": "high",
+      "title": "Base image uses latest or no tag",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 1,
+      "evidence": "FROM ubuntu:latest",
+      "detail": "ubuntu:latest",
+      "why": "Builds are not reproducible and a base image change can break or compromise the image.",
+      "fix": "Pin a specific tag and preferably a digest.",
+      "articles": [
+        12,
+        65,
+        69
+      ]
+    },
+    {
+      "rule": "DF002",
+      "severity": "high",
+      "title": "Image runs as root",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 1,
+      "evidence": "FROM ubuntu:latest",
+      "detail": "no USER instruction",
+      "why": "No USER instruction, or the last USER is root.",
+      "fix": "Create an unprivileged user and switch to it before CMD or ENTRYPOINT.",
+      "articles": [
+        12,
+        65
+      ]
+    },
+    {
+      "rule": "DF003",
+      "severity": "high",
+      "title": "Secret baked into an image layer",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 2,
+      "evidence": "ARG API_TOKEN: [REDACTED] not shown",
+      "detail": "ARG API_TOKEN",
+      "why": "ARG, ENV and copied key files persist in the image history.",
+      "fix": "Use BuildKit secret mounts and inject credentials at runtime.",
+      "articles": [
+        12,
+        38,
+        65
+      ]
+    },
+    {
+      "rule": "DF003",
+      "severity": "high",
+      "title": "Secret baked into an image layer",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 3,
+      "evidence": "ENV DB_PASSWORD: [REDACTED] not shown",
+      "detail": "ENV DB_PASSWORD",
+      "why": "ARG, ENV and copied key files persist in the image history.",
+      "fix": "Use BuildKit secret mounts and inject credentials at runtime.",
+      "articles": [
+        12,
+        38,
+        65
+      ]
+    },
+    {
+      "rule": "DF003",
+      "severity": "high",
+      "title": "Secret baked into an image layer",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 4,
+      "evidence": "COPY id_rsa /root/.ssh/id_rsa",
+      "detail": "secret-like file copied into the image",
+      "why": "ARG, ENV and copied key files persist in the image history.",
+      "fix": "Use BuildKit secret mounts and inject credentials at runtime.",
+      "articles": [
+        12,
+        38,
+        65
+      ]
+    },
+    {
+      "rule": "DF004",
+      "severity": "high",
+      "title": "Remote script piped to a shell or remote ADD",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 7,
+      "evidence": "RUN curl -sSL https://example.invalid/install.sh | sh",
+      "detail": "download piped to a shell",
+      "why": "Unverified code from the network runs during the build.",
+      "fix": "Download, verify a checksum or signature, then run.",
+      "articles": [
+        34,
+        65
+      ]
+    },
+    {
+      "rule": "DF006",
+      "severity": "medium",
+      "title": "Single-stage image contains build tooling",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 6,
+      "evidence": "RUN apt-get update && apt-get install -y build-essential curl",
+      "detail": "",
+      "why": "Compilers and build tools ship to production, enlarging the attack surface.",
+      "fix": "Build in one stage and copy only the artifact into a minimal runtime stage.",
+      "articles": [
+        66
+      ]
+    },
+    {
+      "rule": "DF008",
+      "severity": "medium",
+      "title": "World-writable permissions or sudo",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 8,
+      "evidence": "RUN pip install -r /app/requirements.txt && chmod 777 /app",
+      "detail": "",
+      "why": "chmod 777 and sudo widen what an attacker can change.",
+      "fix": "Grant the narrowest permissions and avoid sudo in images.",
+      "articles": [
+        12
+      ]
+    },
+    {
+      "rule": "DF007",
+      "severity": "low",
+      "title": "Source copied before dependencies are installed",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 5,
+      "evidence": "COPY . /app",
+      "detail": "",
+      "why": "Every source change invalidates the dependency layer cache.",
+      "fix": "Copy manifests, install dependencies, then copy the source.",
+      "articles": [
+        65
+      ]
+    },
+    {
+      "rule": "DF005",
+      "severity": "low",
+      "title": "Package install without cleanup or recommends flag",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 6,
+      "evidence": "RUN apt-get update && apt-get install -y build-essential curl",
+      "detail": "apt without --no-install-recommends; apt lists not removed",
+      "why": "Package caches and recommended packages bloat the image and add CVEs.",
+      "fix": "Use --no-install-recommends and remove package lists in the same layer.",
+      "articles": [
+        65
+      ]
+    },
+    {
+      "rule": "DF005",
+      "severity": "low",
+      "title": "Package install without cleanup or recommends flag",
+      "target": "stage 1",
+      "path": "examples/docker/Dockerfile.bad",
+      "line": 8,
+      "evidence": "RUN pip install -r /app/requirements.txt && chmod 777 /app",
+      "detail": "pip without --no-cache-dir",
+      "why": "Package caches and recommended packages bloat the image and add CVEs.",
+      "fix": "Use --no-install-recommends and remove package lists in the same layer.",
+      "articles": [
+        65
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "examples/docker/Dockerfile.bad",
+      "sha256": "e3de513acf9cefa77eaafda0ae2da4f1827b5b746dfb9d9cf760341877194fe1",
+      "lines": 9,
+      "bytes": 298
+    }
+  ],
+  "skipped": [],
+  "limitations": "Static rules over the Dockerfile text. Build arguments, multi-stage COPY --from targets and the base image's own contents are not evaluated; pair this with an image scanner."
+}

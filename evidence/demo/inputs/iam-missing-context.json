@@ -1,0 +1,12 @@
+{
+  "EvaluationResults": [
+    {
+      "EvalActionName": "s3:GetObject",
+      "EvalResourceName": "arn:aws:s3:::example-reports/daily.json",
+      "EvalDecision": "implicitDeny",
+      "MissingContextValues": [
+        "aws:PrincipalTag/team"
+      ]
+    }
+  ]
+}

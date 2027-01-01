@@ -1,0 +1,22 @@
+==> Linting ./examples/k8s-lab
+[INFO] Chart.yaml: icon is recommended
+
+1 chart(s) linted, 0 chart(s) failed
+RADEA k8s-review: 3 finding(s) in 6 file(s) (3 low)
+LOW    K8S019 /tmp/radea-lab.raKznUeZ/before.yaml:59 Deployment/radea-lab [container http]
+       Serving container has no preStop hook
+       > - name: http
+       fix: Add lifecycle.preStop with a short sleep, or drain on SIGTERM.
+LOW    K8S004 /tmp/radea-lab.raKznUeZ/before.yaml:60 Deployment/radea-lab [container http]
+       Image is not pinned by digest
+       > image: "docker.io/library/busybox:1.37.0"
+       fix: Deploy by digest and let your CD tool bump it.
+LOW    K8S004 /tmp/radea-lab.raKznUeZ/before.yaml:119 Pod/radea-lab-test [container service-check]
+       Image is not pinned by digest
+       > image: "docker.io/library/busybox:1.37.0"
+       fix: Deploy by digest and let your CD tool bump it.
+Static rules over the files given. Helm templates must be rendered first (helm template); chart source gets chart-level checks only. No cluster state, admission policy or runtime behaviour is considered, and no findings does not prove the workload is safe.
+RADEA manifest-diff: 1 changed resource(s)
+modified apps/Deployment default/radea-lab (spec)
+Helm and Kustomize replica overrides produce equivalent manifests
+RADEA manifest-diff: 0 changed resource(s)

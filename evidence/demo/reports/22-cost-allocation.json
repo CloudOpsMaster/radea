@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "command": "cost-report",
+  "source": {
+    "path": "./evidence/demo/inputs/billing.csv",
+    "sha256": "9fe469e532b1f642e88352c1b917b68aa8ff31432be456dfde71ee673e68c2a4",
+    "lines": 2,
+    "bytes": 57
+  },
+  "rows": 1,
+  "unattributed_rows": 0,
+  "totals": {
+    "USD": "12.50"
+  },
+  "allocations": [
+    {
+      "currency": "USD",
+      "dimensions": {
+        "ServiceName": "compute"
+      },
+      "billed_cost": "12.50"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "command": "rebuild-check",
+  "sources": {
+    "baseline": {
+      "path": "./evidence/demo/inputs/rebuild-baseline.json",
+      "sha256": "d4d7545974cb9493bffff95ceb8f832211a5ae4a93c71828f2378de5d9c1fe42",
+      "lines": 14,
+      "bytes": 251
+    },
+    "rebuilt": {
+      "path": "./evidence/demo/inputs/rebuild-matching.json",
+      "sha256": "d4d7545974cb9493bffff95ceb8f832211a5ae4a93c71828f2378de5d9c1fe42",
+      "lines": 14,
+      "bytes": 251
+    }
+  },
+  "missing_categories": [],
+  "changes": [],
+  "matches": true
+}

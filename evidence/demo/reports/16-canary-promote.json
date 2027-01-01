@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "command": "canary-gate",
+  "source": {
+    "path": "./evidence/demo/inputs/16-canary-promote.json",
+    "sha256": "db32b036aa102ada66a00944cd8a0293e9ed8e194b0ae4205cf51931ca5d6bc6",
+    "lines": 24,
+    "bytes": 293
+  },
+  "decision": "promote",
+  "reasons": [],
+  "requests": 5,
+  "successful_requests": 5,
+  "success_rate": 1.0,
+  "p95_success_latency_ms": 42.0,
+  "thresholds": {
+    "min_requests": 5,
+    "min_success_rate": 0.99,
+    "max_p95_ms": 100.0
+  }
+}

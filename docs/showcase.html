@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RADEA · Release decisions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09181e;color:#f5f4ea;font:17px/1.52 system-ui}main{max-width:1100px;padding:4vw 5vw;margin:auto}header,footer,nav,.bars{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer,.id{font:13px/1.6 monospace;letter-spacing:.07em;color:#acc6c9}header{border-bottom:1px solid #34515a;padding-bottom:18px}b{color:#6ce5c1}h1{font-size:clamp(38px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:42px 0 18px;max-width:760px}p{max-width:670px;color:#bfced0}nav{justify-content:start;margin:30px 0 16px}button{background:none;border:1px solid #49616b;border-radius:6px;padding:12px 18px;color:inherit;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#eff5eb;color:#102226}section{border:1px solid #38525a;border-radius:12px;background:#11282f;padding:clamp(18px,3vw,38px)}h2{font-size:clamp(32px,5vw,60px);margin:6px 0 15px;letter-spacing:-.04em}.bars{flex-wrap:nowrap;margin:18px 0}.bars span{height:15px;flex:1;border-radius:3px;background:#314a50}pre{color:#a2d6cc;overflow:auto;background:#07161c;padding:16px;border-radius:6px;font-size:14px}a{color:#7ce4ca}footer{margin-top:24px}details{margin-top:18px}summary{cursor:pointer}
+</style>
+<main><header><b>RADEA / 01</b><span>OFFLINE ENGINE · RECORDED FIXTURES</span></header>
+<h1>Would you promote this release?</h1>
+<p>Five requests are required before promotion. Compare three runs of the same canary gate. Each segment represents a required observation.</p>
+<nav aria-label="Recorded cases"><button>1 · Too few samples</button><button>2 · Failed requests</button><button>3 · Healthy candidate</button></nav>
+<section aria-live="polite"><div class="id" id="sample"></div><div class="bars"></div><h2></h2><p id="why"></p><details><summary>Inspect the recorded decision</summary><pre></pre></details></section>
+<footer><span>HUMAN APPROVAL REQUIRED · NO CLUSTER CHANGES</span><a href="demo.md">Replay all 38 checks ↗</a></footer></main>
+<script>
+const records=[{"schema_version": "1.0", "command": "canary-gate", "source": {"path": "./evidence/demo/inputs/17-canary-hold.json", "sha256": "73c57c22981b8283055a696a73cefc4972083a3c2b9b17ed9c9e90c03b65d9e3", "lines": 8, "bytes": 77}, "decision": "hold", "reasons": ["insufficient_samples"], "requests": 1, "successful_requests": 1, "success_rate": 1.0, "p95_success_latency_ms": 42.0, "thresholds": {"min_requests": 5, "min_success_rate": 0.99, "max_p95_ms": 100.0}}, {"schema_version": "1.0", "command": "canary-gate", "source": {"path": "./evidence/demo/inputs/18-canary-rollback.json", "sha256": "c6886de7d4bcae521890a2f32f348a62a2b98db47ad12af5654a0ef6f5a35bd1", "lines": 19, "bytes": 178}, "decision": "rollback", "reasons": ["success_rate", "p95_success_latency"], "requests": 5, "successful_requests": 0, "success_rate": 0.0, "p95_success_latency_ms": null, "thresholds": {"min_requests": 5, "min_success_rate": 0.99, "max_p95_ms": 100.0}}, {"schema_version": "1.0", "command": "canary-gate", "source": {"path": "./evidence/demo/inputs/16-canary-promote.json", "sha256": "db32b036aa102ada66a00944cd8a0293e9ed8e194b0ae4205cf51931ca5d6bc6", "lines": 24, "bytes": 293}, "decision": "promote", "reasons": [], "requests": 5, "successful_requests": 5, "success_rate": 1.0, "p95_success_latency_ms": 42.0, "thresholds": {"min_requests": 5, "min_success_rate": 0.99, "max_p95_ms": 100.0}}];
+const buttons=[...document.querySelectorAll('button')];
+const colors=['#ffd787','#ff9384','#73efc3'];
+const explanations=['One success leaves four missing observations. Keep the current traffic weight.','All five requests failed. Review the failure evidence before authorizing a rollback.','All five requests succeeded within the latency budget. The operator can review promotion.'];
+function select(i){const r=records[i];buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+document.querySelector('#sample').textContent=r.requests+' OBSERVED / '+r.successful_requests+' SUCCESSFUL';
+document.querySelector('.bars').replaceChildren(...Array.from({length:5},(_,j)=>{const el=document.createElement('span');if(j<r.requests)el.style.background=colors[i];return el}));
+const title=document.querySelector('h2');title.textContent=r.decision.toUpperCase();title.style.color=colors[i];
+document.querySelector('#why').textContent=explanations[i];document.querySelector('pre').textContent=JSON.stringify(r,null,2)}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));select(0)
+</script></html>

@@ -1,0 +1,11 @@
+{
+  "flags": {
+    "checkout": {
+      "enabled": true,
+      "rollout": 100,
+      "variants": {
+        "new": 100
+      }
+    }
+  }
+}

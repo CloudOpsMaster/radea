@@ -1,0 +1,10 @@
+version: 2.1
+jobs:
+  review:
+    machine: true
+    steps:
+      - checkout
+      - run: /opt/radea/review .
+workflows:
+  checks:
+    jobs: [review]

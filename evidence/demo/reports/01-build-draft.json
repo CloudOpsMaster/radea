@@ -1,0 +1,60 @@
+{
+  "category": "dependency_drift",
+  "hypotheses": [
+    {
+      "title": "Missing dependency",
+      "description": "Observed log signal; cause is unverified.",
+      "verify": "Compare the installed dependencies and lockfile with the failing interpreter.",
+      "confidence": "low",
+      "source_line": "2024-01-15T10:23:04Z [ERROR] ERROR: No matching distribution found for boto3==1.28.0",
+      "evidence_ids": [
+        "s1:L6"
+      ]
+    }
+  ],
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "offline-rules-v1",
+  "schema_version": "1.0",
+  "command": "debug",
+  "draft": true,
+  "verified": false,
+  "evidence_verified": true,
+  "provenance": {
+    "request_id": "03bb0c6e-0322-461c-a079-6203891da8db",
+    "transport": "local_rules",
+    "provider": "offline",
+    "model": "offline",
+    "prompt_sha256": "0a089af11aadcfbc9304ae53f8bc154806dee5754a7804ee9e3008b4e8f67ae0",
+    "input_sha256": "3945626bf84a868a0b7fec4cfe9fbf228b7910175fe524258d95ce83e1bc7e06",
+    "incomplete": false
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "failed-build.log",
+      "sha256": "7a11ed83ef33b071df4553a22ffe5f99ba3bcaa217e3633365170615e445eaed",
+      "lines": 13,
+      "omitted_lines": 0,
+      "clipped_lines": 0
+    }
+  ],
+  "evidence": {
+    "s1:L1": "2024-01-15T10:23:01Z [INFO]  Running tests...",
+    "s1:L2": "2024-01-15T10:23:01Z [INFO]  Collecting test files...",
+    "s1:L3": "2024-01-15T10:23:02Z [INFO]  Installing dependencies from requirements.txt",
+    "s1:L4": "2024-01-15T10:23:04Z [ERROR] pip install failed",
+    "s1:L5": "2024-01-15T10:23:04Z [ERROR] ERROR: Could not find a version that satisfies the requirement boto3==1.28.0 (from versions: 1.26.0, 1.26.1, 1.27.0)",
+    "s1:L6": "2024-01-15T10:23:04Z [ERROR] ERROR: No matching distribution found for boto3==1.28.0",
+    "s1:L7": "2024-01-15T10:23:04Z [INFO]  Traceback (most recent call last):",
+    "s1:L8": "2024-01-15T10:23:04Z [INFO]    File \"tests/test_s3.py\", line 3, in <module>",
+    "s1:L9": "2024-01-15T10:23:04Z [INFO]      import boto3",
+    "s1:L10": "2024-01-15T10:23:04Z [ERROR] ModuleNotFoundError: No module named 'boto3'",
+    "s1:L11": "2024-01-15T10:23:04Z [ERROR] FAILED tests/test_s3.py - ModuleNotFoundError: No module named 'boto3'",
+    "s1:L12": "2024-01-15T10:23:04Z [INFO]  ========================= 1 failed in 0.12s =========================",
+    "s1:L13": "2024-01-15T10:23:04Z [ERROR] Process exited with code 1"
+  },
+  "sanitizer": {
+    "redactions": 0
+  },
+  "warnings": []
+}

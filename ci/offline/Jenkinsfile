@@ -1,0 +1,8 @@
+pipeline {
+    agent any
+    stages {
+        stage('RADEA') {
+            steps { sh '/opt/radea/review .' }
+        }
+    }
+}

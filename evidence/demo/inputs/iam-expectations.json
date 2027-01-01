@@ -1,0 +1,7 @@
+[
+  {
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::example-reports/daily.json",
+    "expect": "allow"
+  }
+]

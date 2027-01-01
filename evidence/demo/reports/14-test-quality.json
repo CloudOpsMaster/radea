@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "command": "test-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 6,
+    "by_severity": {
+      "high": 0,
+      "medium": 5,
+      "low": 1,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [
+    {
+      "rule": "TEST001",
+      "severity": "medium",
+      "title": "Test asserts nothing",
+      "target": "test_runs_without_checking_anything",
+      "path": "examples/tests/bad.py",
+      "line": 5,
+      "evidence": "def test_runs_without_checking_anything():",
+      "detail": "calls sum()",
+      "why": "A test that cannot fail passes forever and gives false confidence; this is the main danger of generated tests.",
+      "fix": "Assert on behaviour, or mark a deliberate smoke test with `# radea: allow-no-assert`. Measure real strength with mutation testing.",
+      "articles": [
+        3,
+        46
+      ]
+    },
+    {
+      "rule": "TEST002",
+      "severity": "medium",
+      "title": "Assertion is always true",
+      "target": "test_always_true",
+      "path": "examples/tests/bad.py",
+      "line": 11,
+      "evidence": "assert True",
+      "detail": "",
+      "why": "assert True, comparing a value with itself or similar assertions can never fail.",
+      "fix": "Compare the result with an independently known expected value.",
+      "articles": [
+        3,
+        40
+      ]
+    },
+    {
+      "rule": "TEST002",
+      "severity": "medium",
+      "title": "Assertion is always true",
+      "target": "test_compares_value_with_itself",
+      "path": "examples/tests/bad.py",
+      "line": 16,
+      "evidence": "assert value == value",
+      "detail": "",
+      "why": "assert True, comparing a value with itself or similar assertions can never fail.",
+      "fix": "Compare the result with an independently known expected value.",
+      "articles": [
+        3,
+        40
+      ]
+    },
+    {
+      "rule": "TEST004",
+      "severity": "medium",
+      "title": "Test swallows failures",
+      "target": "test_swallows_failures",
+      "path": "examples/tests/bad.py",
+      "line": 27,
+      "evidence": "except Exception:",
+      "detail": "",
+      "why": "An empty except/catch of a broad exception turns a real failure into a pass.",
+      "fix": "Let the exception fail the test, or assert the specific exception expected.",
+      "articles": [
+        3,
+        40
+      ]
+    },
+    {
+      "rule": "TEST001",
+      "severity": "medium",
+      "title": "Test asserts nothing",
+      "target": "test_no_assert",
+      "path": "examples/tests/bad.py",
+      "line": 32,
+      "evidence": "def test_no_assert(self):",
+      "detail": "calls compute()",
+      "why": "A test that cannot fail passes forever and gives false confidence; this is the main danger of generated tests.",
+      "fix": "Assert on behaviour, or mark a deliberate smoke test with `# radea: allow-no-assert`. Measure real strength with mutation testing.",
+      "articles": [
+        3,
+        46
+      ]
+    },
+    {
+      "rule": "TEST003",
+      "severity": "low",
+      "title": "Test body is empty",
+      "target": "test_placeholder",
+      "path": "examples/tests/bad.py",
+      "line": 19,
+      "evidence": "def test_placeholder():",
+      "detail": "",
+      "why": "A placeholder passes and counts as coverage without testing anything.",
+      "fix": "Implement it, or delete it, or skip it with a reason.",
+      "articles": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "examples/tests/bad.py",
+      "sha256": "01256a53a46b5233c9125cf1baa5efa95a9c8c4e372e317468624df2bd3abc78",
+      "lines": 37,
+      "bytes": 582
+    }
+  ],
+  "skipped": [],
+  "limitations": "Heuristic reading of test files: a test whose assertions live in a helper with an unrecognised name is reported, and a test with an assertion can still be weak. Mark a deliberate smoke test with `# radea: allow-no-assert`; use mutation testing to measure real strength."
+}

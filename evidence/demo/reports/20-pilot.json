@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "command": "pilot-report",
+  "source": {
+    "path": "./evidence/demo/inputs/pilot.json",
+    "sha256": "7afb0bd5fb3ace6ded6b72288c8ebe5a1a1f07d6850337f8aa00a443872ce148",
+    "lines": 13,
+    "bytes": 234
+  },
+  "cases": 1,
+  "baseline_minutes": 20.0,
+  "assisted_total_minutes": 14.0,
+  "net_minutes_saved": 6.0,
+  "median_case_minutes_saved": 6.0,
+  "speedup": 1.4285714285714286,
+  "accepted": 1,
+  "missed_critical": 0
+}

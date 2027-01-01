@@ -166,7 +166,7 @@ def main() -> int:
         parser.error("Supply a kubeconfig and context, or run with in-cluster credentials")
     if args.kubeconfig is not None:
         return run(Controller(args.kubeconfig, args.context, args.namespace), args.once)
-    with TemporaryDirectory(prefix="radea-message-", dir="/tmp") as work:
+    with TemporaryDirectory(prefix="radea-message-") as work:
         kubeconfig = Path(work) / "config.json"
         in_cluster_config(kubeconfig)
         controller = Controller(kubeconfig, "pod", args.namespace)

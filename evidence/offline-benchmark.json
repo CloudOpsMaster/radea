@@ -1,0 +1,16 @@
+{
+  "mode": "offline_analysis_resource_acceptance",
+  "model": "offline",
+  "platform": "darwin",
+  "limits_enforced": false,
+  "address_space_limit_mib": null,
+  "cpu_affinity_count": null,
+  "input_bytes": 6293798,
+  "peak_rss_mib": 24.59,
+  "elapsed_seconds": 2.592,
+  "retained_evidence_chars": 19269,
+  "omitted_lines": 190119,
+  "tail_preserved": true,
+  "external_inference_calls": 0,
+  "local_classifier_calls": 0
+}

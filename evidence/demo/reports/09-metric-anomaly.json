@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "command": "metric-anomalies",
+  "source": {
+    "path": "./evidence/demo/inputs/metrics.json",
+    "sha256": "6c47361bbce75ca61632316639b03958d89f731b3baa4ed1520dc688cf5197a0",
+    "lines": 19,
+    "bytes": 227
+  },
+  "metrics": [
+    {
+      "metric": "latency_p95",
+      "window": 10,
+      "baseline_median": 100.0,
+      "baseline_scaled_mad": 0.0,
+      "current": 150.0,
+      "delta": 50.0,
+      "threshold_delta": 5.0,
+      "anomaly": true
+    }
+  ]
+}

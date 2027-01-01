@@ -84,6 +84,9 @@ def collect(
         total_bytes += len(data)
         sources.append(_read(key, data))
 
+    def walk_error(error: OSError) -> None:
+        raise ValueError("Review directory could not be read") from error
+
     for raw in paths:
         if raw == "-":
             data = sys.stdin.buffer.read(max_bytes + 1)
@@ -98,8 +101,17 @@ def collect(
         if path.is_symlink():
             raise ValueError("Explicit symlink inputs are unsupported")
         if path.is_dir():
-            for root, dirs, files in os.walk(path, followlinks=False):
-                dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+            for root, dirs, files in os.walk(path, followlinks=False, onerror=walk_error):
+                allowed = []
+                for name in sorted(dirs):
+                    if name in SKIP_DIRS:
+                        continue
+                    child = Path(root) / name
+                    if child.is_symlink():
+                        skipped.append({"path": str(child), "reason": "symlink not followed"})
+                    else:
+                        allowed.append(name)
+                dirs[:] = allowed
                 for name in sorted(files):
                     if matches(name):
                         take(Path(root) / name, explicit=False)

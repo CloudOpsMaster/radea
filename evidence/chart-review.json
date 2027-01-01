@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "command": "k8s-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 2,
+    "by_severity": {
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [
+    {
+      "rule": "K8S013",
+      "severity": "medium",
+      "title": "Single replica without autoscaling",
+      "target": "Deployment/rc-review",
+      "path": "evidence/rendered.yaml",
+      "line": 41,
+      "evidence": "replicas: 1",
+      "detail": "",
+      "why": "One replica cannot survive a node drain or rollout without downtime.",
+      "fix": "Run at least two replicas, or add an HorizontalPodAutoscaler with minReplicas >= 2.",
+      "articles": [
+        57
+      ]
+    },
+    {
+      "rule": "K8S004",
+      "severity": "low",
+      "title": "Image is not pinned by digest",
+      "target": "Deployment/rc-review",
+      "path": "evidence/rendered.yaml",
+      "line": 62,
+      "evidence": "image: \"radea:1.0.0rc2\"",
+      "detail": "container review",
+      "why": "Tags are mutable labels; only a digest identifies the exact content that runs.",
+      "fix": "Deploy by digest and let your CD tool bump it.",
+      "articles": [
+        69
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/rendered.yaml",
+      "sha256": "3977a0677578362c8a2010caa85d2482181b89ff113dd705441b9eea7d0b13d3",
+      "lines": 99,
+      "bytes": 2797
+    }
+  ],
+  "skipped": [],
+  "limitations": "Static rules over the files given. Helm templates must be rendered first (helm template); chart source gets chart-level checks only. No cluster state, admission policy or runtime behaviour is considered, and no findings does not prove the workload is safe."
+}

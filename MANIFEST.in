@@ -20,3 +20,5 @@ recursive-include labs *.md *.txt
 recursive-include charts *.yaml
 recursive-include release *.py *.sh
 global-exclude .DS_Store *.pyc
+include review docs/showcase.html
+recursive-include ci/offline *

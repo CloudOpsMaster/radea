@@ -1,6 +1,6 @@
-# RADEA 1.0.0rc1 · local acceptance record
+# RADEA 1.0.0rc2 · local acceptance record
 
-**Release candidate, 1 January 2027.** The archive filename identifies the requested target. The Python version is 1.0.0rc1 and the Helm chart is 1.0.0-rc.1. Neither is approved for stable publication.
+**Release candidate, 1 January 2027.** The archive filename identifies the requested target. The Python version is 1.0.0rc2 and the Helm chart is 1.0.0-rc.2. Neither is approved for stable publication.
 
 ## Quick start and installation
 
@@ -53,14 +53,14 @@ See [CI integration](ci-integration.md). On prepared runners with a trusted copy
 
 ## Kubernetes runbook
 
-Use a disposable cluster with a dedicated kubeconfig. Confirm the context before every operation. Load the matching Docker archive into the node runtime. For Docker use `docker load -i artifacts/radea-arm64.tar` and `docker run --rm --network none radea:1.0.0rc1 --help`. For Minikube use image load or containerd import on the local node. The chart assumes a preloaded image with pull policy Never. For a reviewed private mirror supply an immutable reference and an appropriate pull policy.
+Use a disposable cluster with a dedicated kubeconfig. Confirm the context before every operation. Load the matching Docker archive into the node runtime. For Docker use `docker load -i artifacts/radea-arm64.tar` and `docker run --rm --network none radea:1.0.0rc2 --help`. For Minikube use image load or containerd import on the local node. The chart assumes a preloaded image with pull policy Never. For a reviewed private mirror supply an immutable reference and an appropriate pull policy.
 
 ```sh
 helm lint charts/radea
 helm template trial charts/radea --namespace verification
-helm install trial artifacts/radea-1.0.0-rc.1.tgz -n verification --create-namespace --wait
+helm install trial artifacts/radea-1.0.0-rc.2.tgz -n verification --create-namespace --wait
 kubectl -n verification create configmap risky --from-file=manifest.yaml=examples/k8s/bad.yaml
-helm upgrade trial artifacts/radea-1.0.0-rc.1.tgz -n verification --set snapshot=risky --wait
+helm upgrade trial artifacts/radea-1.0.0-rc.2.tgz -n verification --set snapshot=risky --wait
 kubectl -n verification get pods -l app.kubernetes.io/instance=trial
 helm rollback trial 1 -n verification --wait
 helm history trial -n verification
@@ -96,6 +96,6 @@ Use the source checkout for rebuilds. Run `python release/bundle.py` there after
 
 Run `python release/catalog.py --check` with development dependencies to verify each selected test and compare all 80 rendered cases against the recorded JUnit report. The generator reads the article index, case descriptions and acceptance statements locally. A changed test name, missing case or skipped variant requires review. Regenerate only after testing the revised mapping.
 
-The AMD64 replay used a no-network QEMU system VM on ARM64 with a Linux x86_64 kernel. The extracted Alpine image filesystem ran the RADEA entry point. A separate Debian Python 3.11 root within the VM ran the archive verification script. See [emulated results](../evidence/linux-amd64-qemu.txt). These results concern the RC1 runtime payload, before the documentation and tooling refresh. The runtime wheel digest did not change. No native AMD64 claim is made.
+The AMD64 replay used a no-network QEMU system VM on ARM64 with a Linux x86_64 kernel. The extracted Alpine image filesystem ran the RADEA entry point. A separate Debian Python 3.11 root within the VM ran the archive verification script. See [emulated results](../evidence/linux-amd64-qemu.txt). Use the version printed by the verification transcript to identify the tested payload. No native AMD64 claim is made.
 
 The example controller now verifies namespace and ownership before reconciling a ConfigMap and avoids updates during deletion. The timeout and conflict cases use an API double. A live controller rerun is still required before promotion. The Helm deployment of the snapshot reviewer is independent of this example.

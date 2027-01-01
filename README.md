@@ -1,6 +1,18 @@
 # RADEA — Reliable AI-Driven Engineering Automation
 
-**Local release candidate 1.0.0rc1.** [Install and verify](docs/RC.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
+**Release candidate 1.0.0rc2.** [Install and verify](docs/RC.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
+
+### Run a review in one command
+
+From a trusted checkout or extracted Linux bundle with CPython 3.11 and venv available, run
+
+```sh
+./review /path/to/your/checkout
+```
+
+The bundle installs hashed wheels in a temporary environment without contacting a package index. A source checkout downloads the pinned wheels from PyPI. No Kubernetes, account or model key is required. Exit 0 means the selected threshold was not reached, 2 indicates a blocking finding and 1 indicates incomplete review or invalid input. Treat all other nonzero exits as errors. Try `./review examples/docker` for a deliberately failing fixture. For report-only mode use `REVIEW_THRESHOLD=never ./review examples/docker`.
+
+[Walk through the release decision](docs/showcase.md) · [Review the article register](docs/article-review.md) · [Prepared-runner templates](ci/offline)
 
 Offline by default. Review every draft.
 

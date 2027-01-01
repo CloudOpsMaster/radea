@@ -1,0 +1,29 @@
+{
+  "name": "API traffic switch",
+  "steps": [
+    {
+      "id": "prepare",
+      "owner": "platform",
+      "apply": "Start the candidate",
+      "verify": "Check candidate readiness",
+      "rollback": "Stop the candidate",
+      "verify_rollback": "Confirm the candidate is stopped"
+    },
+    {
+      "id": "switch",
+      "owner": "platform",
+      "apply": "Route traffic to the candidate",
+      "verify": "Check public readiness",
+      "rollback": "Restore the original route",
+      "verify_rollback": "Check original readiness"
+    },
+    {
+      "id": "observe",
+      "owner": "platform",
+      "apply": "Start the observation window",
+      "verify": "Review latency and errors",
+      "rollback": "End the observation window",
+      "verify_rollback": "Confirm the window is closed"
+    }
+  ]
+}

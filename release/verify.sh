@@ -9,7 +9,7 @@ trap 'rm -rf -- "$tmp"' EXIT
 export RADEA_MODEL=offline RADEA_AUDIT_DIR="$tmp/audit" PYTHONNOUSERSITE=1
 sh release/install.sh "$tmp/env"
 export PATH="$tmp/env/bin:$PATH"
-radea --version | grep -F 1.0.0rc1
+radea --version | grep -F 1.0.0rc2
 ci/linux/review.sh examples/k8s/good.yaml >"$tmp/good.json"
 code=0
 ci/linux/review.sh examples/k8s/bad.yaml >"$tmp/bad.json" || code=$?

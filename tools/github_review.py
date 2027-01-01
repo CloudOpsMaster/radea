@@ -21,7 +21,25 @@ CHECKS = {
 }
 
 
+def limit_runner():
+    if os.name != "posix":
+        return
+    import resource
+
+    # Bound untrusted checkout analysis on POSIX runners.
+    for limit, ceiling in [(resource.RLIMIT_CPU, 90), (resource.RLIMIT_FSIZE, 8 << 20)]:
+        soft, hard = resource.getrlimit(limit)
+        if soft == resource.RLIM_INFINITY or soft > ceiling:
+            resource.setrlimit(limit, (min(ceiling, hard) if hard >= 0 else ceiling, hard))
+    if sys.platform.startswith("linux"):
+        soft, hard = resource.getrlimit(resource.RLIMIT_AS)
+        if soft == resource.RLIM_INFINITY or soft > 1024**3:
+            limit_as = min(1024**3, hard) if hard >= 0 else 1024**3
+            resource.setrlimit(resource.RLIMIT_AS, (limit_as, hard))
+
+
 def main():
+    limit_runner()
     requested = os.environ.get("REVIEW_CHECKS", "auto").strip().lower()
     threshold = os.environ.get("REVIEW_THRESHOLD", "never").strip().lower()
     names = {name.strip() for name in requested.split(",")}
@@ -100,4 +118,8 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except (OSError, ValueError, MemoryError, RecursionError):
+        print("::error::Input could not be reviewed safely. Check size, format and permissions.")
+        raise SystemExit(1) from None

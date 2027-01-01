@@ -1,0 +1,6 @@
+pipelines:
+  default:
+    - step:
+        name: RADEA
+        script:
+          - /opt/radea/review .

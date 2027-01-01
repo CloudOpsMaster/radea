@@ -1,0 +1,6 @@
+{
+  "repository": "client",
+  "requires": {
+    "orders/http": "v1"
+  }
+}

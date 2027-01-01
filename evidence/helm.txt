@@ -1,0 +1,4 @@
+==> Linting artifacts/radea-1.0.0-rc.2.tgz
+[INFO] Chart.yaml: icon is recommended
+
+1 chart(s) linted, 0 chart(s) failed

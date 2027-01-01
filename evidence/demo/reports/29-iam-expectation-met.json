@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "command": "iam-simulation-review",
+  "sources": {
+    "simulation": {
+      "path": "./evidence/demo/inputs/iam-allowed.json",
+      "sha256": "a6c813c1dd51ae606ab9fbd3ecb219adc8339fd5bbda6af159f9791dbed5a7cc",
+      "lines": 9,
+      "bytes": 186
+    },
+    "expectations": {
+      "path": "./evidence/demo/inputs/iam-expectations.json",
+      "sha256": "29d6d3ff47aa914c907676802ffda493dc40d1c61b06b300fe4edb7e16ccea0e",
+      "lines": 7,
+      "bytes": 123
+    }
+  },
+  "cases": [
+    {
+      "case": 1,
+      "expected": "allow",
+      "simulated": "allowed",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
