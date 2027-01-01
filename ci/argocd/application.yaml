@@ -1,0 +1,14 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: radea
+  namespace: argocd
+spec:
+  project: sandbox
+  source:
+    repoURL: https://example.invalid/approved-mirror.git
+    targetRevision: REPLACE_WITH_REVIEWED_COMMIT
+    path: charts/radea
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: radea-lab

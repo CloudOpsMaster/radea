@@ -1,10 +1,11 @@
 # RADEA — Reliable AI-Driven Engineering Automation
 
+**Local release candidate 1.0.0rc1.** [Install and verify](docs/RC.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
+
 Offline by default. Review every draft.
 
 RADEA is a Python CLI for CI failure analysis, Terraform review and incident log
-summaries. It drafts recommendations; it does not execute suggested commands or
-apply infrastructure changes. Rules run locally by default, without a GPU, model
+summaries. Draft analysis never executes model suggestions. Explicit operator and lab commands can change infrastructure. Use a sandbox. Rules run locally by default, without a GPU, model
 server, API key or inference network request. Cloud models are an explicit opt-in.
 
 Beyond the three analysis commands, RADEA ships deterministic reviews that never use a model:

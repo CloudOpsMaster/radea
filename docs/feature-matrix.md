@@ -1,3 +1,5 @@
+> Historical upstream scope labels. For candidate-specific evidence see [the release matrix](traceability.md). No claim of full article acceptance is made.
+
 # Article coverage matrix
 
 This matrix maps all 80 articles to practical RADEA scenarios and their limits.

@@ -52,3 +52,33 @@ def test_action_no_checkout_or_no_matching_files(tmp_path):
     assert review(tmp_path).returncode == 1
     (tmp_path / "README.md").write_text("Docs")
     assert review(tmp_path, "helm", "high").returncode == 1
+
+
+def test_incomplete_blocking_review(tmp_path):
+    (tmp_path / "clean.py").write_text("x = 42")
+    (tmp_path / "link.py").symlink_to(tmp_path / "clean.py")
+    result = review(tmp_path, "code", "high")
+    assert result.returncode == 1 and "incomplete review" in result.stdout
+
+
+def test_explicit_symlinks(tmp_path):
+    from radea.static_review.files import collect
+
+    target = tmp_path / "sample.py"
+    target.write_text("x = 1")
+    for name, source in (("file.py", target), ("folder", tmp_path)):
+        path = tmp_path / name
+        path.symlink_to(source)
+        with pytest.raises(ValueError, match="symlink"):
+            collect([str(path)], max_bytes=100)
+
+
+def test_release_does_not_match_action_alias():
+    import re
+
+    workflow = (ROOT / ".github/workflows/release.yml").read_text()
+    patterns = yaml.safe_load(workflow)[True]["push"]["tags"]
+    version = re.search(r'^version = "(.*)"', (ROOT / "pyproject.toml").read_text(), re.M)[1]
+    for tag, expected in (("v1", False), ("v1.0.0", True), ("v" + version, True)):
+        assert any(re.fullmatch(p.replace(".", r"\."), tag) for p in patterns) == expected
+    assert "Tag must match package version" in workflow

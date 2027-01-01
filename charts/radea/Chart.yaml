@@ -1,0 +1,6 @@
+apiVersion: v2
+name: radea
+description: Offline Kubernetes snapshot review with no API credentials
+type: application
+version: 1.0.0-rc.1
+appVersion: "1.0.0rc1"

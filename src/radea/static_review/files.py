@@ -65,7 +65,9 @@ def collect(
         if len(sources) >= MAX_FILES:
             skipped.append({"path": key, "reason": f"more than {MAX_FILES} files"})
             return
-        if path.is_symlink() and not explicit:
+        if path.is_symlink():
+            if explicit:
+                raise ValueError("Explicit symlink inputs are unsupported")
             skipped.append({"path": key, "reason": "symlink not followed"})
             return
         if not path.is_file():
@@ -93,6 +95,8 @@ def collect(
             sources.append(_read("<stdin>", data))
             continue
         path = Path(raw)
+        if path.is_symlink():
+            raise ValueError("Explicit symlink inputs are unsupported")
         if path.is_dir():
             for root, dirs, files in os.walk(path, followlinks=False):
                 dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)

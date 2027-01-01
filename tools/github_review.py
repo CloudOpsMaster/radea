@@ -56,6 +56,9 @@ def main():
         summary = report["summary"]
         counts = summary["by_severity"]
         skipped = len(report["skipped"])
+        if threshold != "never" and (skipped or summary.get("truncated")):
+            lines.append(f"| {name} (incomplete review) | | | | | {skipped} |")
+            status = max(status, 1)
         files = summary["files"]
         total += files
         lines.append(
