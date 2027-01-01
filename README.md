@@ -1,6 +1,6 @@
 # RADEA — Reliable AI-Driven Engineering Automation
 
-**Release candidate 1.0.0rc2.** [Install and verify](docs/RC.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
+**Version 1.0.0.** [Install and verify](docs/RELEASE_NOTES.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
 
 ### Run a review in one command
 

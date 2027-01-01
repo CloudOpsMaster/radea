@@ -1,3 +1,5 @@
+> Historical RC2 acceptance record. See [1.0.0 release notes](RELEASE_NOTES.md) for current installation and accepted limitations.
+
 # RADEA 1.0.0rc2 · local acceptance record
 
 **Release candidate, 1 January 2027.** The archive filename identifies the requested target. The Python version is 1.0.0rc2 and the Helm chart is 1.0.0-rc.2. Neither is approved for stable publication.
