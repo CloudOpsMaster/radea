@@ -12,8 +12,8 @@ This internal review covers the local candidate. It is not a certification. See 
 
 ## QA observations
 
-- [JUnit](../evidence/tests.xml) records 589 passing tests with shfmt available. The earlier run skipped one optional parser check. [Demo](../evidence/demo/SUMMARY.md) contains 38 offline checks. Tests include synthetic and mocked providers.
-- Bandit at medium and higher severity covered src, the image builder and release gates. B108 on container working-directory metadata was reviewed as a false positive. Evidence XML is parsed with defusedxml. See [Bandit](../evidence/bandit.json).
+- [JUnit](../evidence/tests.xml) records 597 passing tests with shfmt available. The earlier run skipped one optional parser check. [Demo](../evidence/demo/SUMMARY.md) contains 38 offline checks. Tests include synthetic and mocked providers.
+- Bandit at medium and higher severity covered src, the image builder and release utilities. B108 on container working-directory metadata was reviewed as a false positive. Evidence XML is parsed with defusedxml. See [Bandit](../evidence/bandit.json).
 - Pip-audit reported zero vulnerabilities for the resolved runtime, CI and provider sets on this host. See audit.json, audit-ci.json and audit-providers.json. Marker-specific dependencies on other hosts require new scans.
 - The first Debian-based images had two critical and 90 high findings per architecture. Replacing the base, patching Alpine from signed repositories and removing installer packages from the final view eliminated reported high and critical findings in the final Trivy scans. Base layers remain recoverable. The scans cover recognized package records, not every compiled component. See image-arm64.json, image-amd64.json and both CycloneDX SBOMs in artifacts.
 - Trivy configuration and secret scans excluded build output, VCS metadata, virtual environments and evidence. No reported secrets in that scope. [Configuration findings](../evidence/config-scan.json) include intentionally unsafe fixtures, default-namespace rendering and a parameterized Dockerfile. Deploy the chart in a dedicated namespace. The local image tag and single snapshot replica remain lab choices. Pin a digest for a registry and review availability requirements. See [chart review](../evidence/chart-review.json).
@@ -23,3 +23,8 @@ This internal review covers the local candidate. It is not a certification. See 
 ## Clean archive replay
 
 The [Linux installation transcript](../evidence/linux-arm64.txt) records an extracted candidate in a fresh Python 3.11 ARM64 container without a host network. The hash manifest, locked offline installation, package consistency, good and bad gates and 38 demo assertions passed. This transcript predates final packaging of the transcript itself. Run release/verify.sh to check the current archive.
+
+
+## Additional local checks
+
+Actionlint with ShellCheck validated the repository workflows locally after correcting option handling for checksum globs. Hosted execution remains unverified. The three offline benchmark reports in evidence use the same 6,293,798-byte log. Each retained the tail and made zero external inference calls. Resource limits were not enforced on the macOS host. The SHA-256 records in rebuild.json correspond to two independent exports of one local index.

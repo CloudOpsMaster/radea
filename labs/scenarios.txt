@@ -69,10 +69,10 @@ reloadable_config|A mounted update leaves environment variables stale|Restart co
 dependency_review|A mutable dependency weakens release provenance|Bind approved versions to verified artifact identities
 helm_review_lints|Invalid values threaten the next Helm upgrade|Lint and render before upgrade and rehearse rollback
 crd_validate_rejects|An ambiguous resource enters the CRD validation path|Validate scope and resource kind before server dry-run
-gitops_polling|A reconciler misses drift at an unchanged revision|Recheck actual state even when the desired revision is unchanged
-lab_crd|A sample operator depends on an invalid CRD|Review its schema and then test reconciliation in an isolated cluster
+unknown_create_outcome|A successful create times out before the controller receives confirmation|Read the owned resource again before retrying creation
+operator_preserves|A conflicting or terminating ConfigMap occupies the child name|Verify namespace, owner identity and deletion state before writing
 smoke_gates|A smoke check returns an unexpected response|Check status and keep response bodies private
-telemetry_capture_http|A local integration loses a signal at the collector boundary|Verify the HTTP round trip and retained fields
+smoke_gates|A successful rollout masks an unhealthy downstream route|Probe from the intended client namespace and compare HTTP and JSON results
 preview_down|Cleanup could remove another team’s environment|Require exact ownership and resource preconditions
 k8s_review:rule_fires|An autoscaler targets an incompatible workload|Validate the target and CPU request before a load test
 burst_is|Low average usage conceals a burst|Review peaks before lowering memory limits

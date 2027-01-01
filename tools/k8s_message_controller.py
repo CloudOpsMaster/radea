@@ -64,6 +64,8 @@ class Controller:
 
     def reconcile(self, resource: dict) -> None:
         meta = resource["metadata"]
+        if meta.get("namespace") != self.namespace:
+            raise ValueError("Message outside the watched namespace")
         if meta.get("deletionTimestamp"):
             return
         child_name = f"message-{meta['uid']}"
@@ -90,9 +92,14 @@ class Controller:
             self.kubectl("create", "-f", "-", document=child)
         else:
             child = json.loads(raw)
-            owners = child["metadata"].get("ownerReferences") or []
+            identity = child["metadata"]
+            if identity.get("namespace") != self.namespace or identity.get("name") != child_name:
+                raise ValueError("Unexpected ConfigMap identity")
+            if identity.get("deletionTimestamp"):
+                return
+            owners = identity.get("ownerReferences") or []
             if not any(
-                ref.get("uid") == meta["uid"] and ref.get("controller") is True for ref in owners
+                all(ref.get(k) == v for k, v in owner.items()) for ref in owners
             ):
                 raise ValueError("ConfigMap name is already held by a different owner")
             data = child.get("data") or {}

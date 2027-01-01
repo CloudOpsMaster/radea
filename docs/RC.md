@@ -48,7 +48,7 @@ See [CI integration](ci-integration.md). On prepared runners with a trusted copy
 | Flux | ci/flux/release.yaml | Suspended example. Review the source and namespace before enabling reconciliation. |
 | macOS ARM64 | Development suite | CPython 3.11.3 |
 | Linux ARM64 | Docker archive on containerd, Kubernetes 1.37.0 | Local Minikube QEMU. No cloud claims. |
-| Linux AMD64 | Docker archive and wheelhouse | Built and scanned. Native runtime validation outstanding. |
+| Linux AMD64 | Docker archive and wheelhouse | Offline CPython 3.11 install and 38/38 demos under QEMU TCG. Image filesystem CLI passed 0/9 fixture checks. Native hardware and Docker engine validation outstanding. |
 | EKS, GKE, AKS, OpenShift, K3s | No verified version | Check identity, image policy, admission and CNI in a separate sandbox. |
 
 ## Kubernetes runbook
@@ -83,10 +83,19 @@ Keep the previous environment and reports. Install the candidate in a new path, 
 
 Integrated main 76d9d64, fast-forwarded the one-step contribution 593f12a, and recovered the acceptance checklist from d45e36e. Retained main's security policy. The action alias v1 no longer matches the release trigger. Full three-component stable tags and numbered rc tags still require an exact wheel metadata match. Check this on GitHub before promotion. No remote release has been triggered.
 
-Build with the locked development environment and `SOURCE_DATE_EPOCH=1798761600 python -m build --no-isolation`. Fetch each Python 3.13 Alpine base by the digest in evidence/alpine-ARCH.txt with crane pull into a Docker archive. The bundled architecture-specific patch layers contain the signed-repository Alpine package updates used in this build. Verify their hashes before reuse. Run `python tools/image_archive.py arm64 /path/to/arm64-base.tar` or substitute amd64. The builder uses local wheels, drops pip from the runtime view and sets UID 65532. Rebuild patch layers when changing the base. Run Helm package, rescan, regenerate SBOMs and refresh evidence before accepting any rebuild. Byte identity across independent toolchains is unverified.
+Use the locked development environment. Stage reviewed changes in the local checkout and run `sh release/rebuild.sh`. It exports the Git index twice, builds with a fixed epoch, normalizes source and Helm metadata, compares bytes and runs strict Twine checks. Save the final JSON line as evidence/rebuild.json. Fetch each Python 3.13 Alpine base by the digest in evidence/alpine-ARCH.txt with crane pull into a Docker archive. The bundled architecture-specific patch layers contain the signed-repository Alpine package updates used in this build. Verify their hashes before reuse. Run `python tools/image_archive.py arm64 /path/to/arm64-base.tar` or substitute amd64. The builder uses local wheels, drops pip from the runtime view and sets UID 65532. Rebuild patch layers when changing the base. Run Helm package, rescan, regenerate SBOMs and refresh evidence before accepting any rebuild. The Python wheel, sdist and packaged Helm chart matched across two clean trees on the same host. Cross-toolchain and cross-host identity remain unverified.
 
 Run `python release/gates.py --candidate` with locked development tools for recorded evidence checks. The stable gate deliberately fails closed. Open work includes independent article acceptance beyond the bounded exercises, other architectures and hosted CI, comparative live benchmarks, verification of network isolation under enforcing CNI, artifact provenance and independent rebuild, and maintainer approval. The existing GitHub publishing workflow covers Python distributions only. Local image and Helm release automation still requires integration. No automatic promotion is authorized.
 
 ## Local checkpoints
 
 Use the source checkout for rebuilds. Run `python release/bundle.py` there after staging reviewed source files and validating artifacts and evidence. This writes the target archive in the parent directory. Keep the detached SHA-256 outside the archive. The program exports tracked files and working-tree content from the evidence and artifacts folders. Review both directories for secrets first. The extracted distribution has no Git history. Its verification and installation scripts work without Git.
+
+
+## Evidence replay
+
+Run `python release/catalog.py --check` with development dependencies to verify each selected test and compare all 80 rendered cases against the recorded JUnit report. The generator reads the article index, case descriptions and acceptance statements locally. A changed test name, missing case or skipped variant requires review. Regenerate only after testing the revised mapping.
+
+The AMD64 replay used a no-network QEMU system VM on ARM64 with a Linux x86_64 kernel. The extracted Alpine image filesystem ran the RADEA entry point. A separate Debian Python 3.11 root within the VM ran the archive verification script. See [emulated results](../evidence/linux-amd64-qemu.txt). These results concern the RC1 runtime payload, before the documentation and tooling refresh. The runtime wheel digest did not change. No native AMD64 claim is made.
+
+The example controller now verifies namespace and ownership before reconciling a ConfigMap and avoids updates during deletion. The timeout and conflict cases use an API double. A live controller rerun is still required before promotion. The Helm deployment of the snapshot reviewer is independent of this example.
