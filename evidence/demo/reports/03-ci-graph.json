@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "platform": "github",
+  "jobs": [
+    {
+      "name": "test",
+      "stage": null,
+      "mode": "explicit",
+      "needs": [],
+      "optional_needs": []
+    }
+  ],
+  "order": [
+    "test"
+  ],
+  "unresolved_needs": [],
+  "partial": false,
+  "source": {
+    "path": "examples/ci/github-good.yml",
+    "sha256": "e08af003428cc162cc49ac7458ebedf32ab558a9f0de68224dde35ba43f2e303",
+    "lines": 16,
+    "bytes": 366
+  }
+}

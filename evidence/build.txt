@@ -1,0 +1,6 @@
+Candidate 1.0.0rc2
+main 76d9d64 | product-readiness d45e36e | one-step 593f12a
+arm64 30c92366c8d71d44a29bb42603f365c12d3df6700b1ee5a609e8b97eefa23eca.json 109 wheel files verified
+amd64 29947b03465f38461e99339237121a7e37cbf608974c0f9d2d6c586c603a1669.json 109 wheel files verified
+arm64 7e9d45aa514bdb5d8aceaea0d7746dbce5a9b09458fb8eeef9b153a8ff295597
+amd64 87bf2149743a3bc508df4812061f03f3b0bb6ae2e71496b982cce3f5d528f144

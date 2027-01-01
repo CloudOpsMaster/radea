@@ -1,0 +1,38 @@
+radea debug --log examples/logs/failed-build.log --output json
+radea ci-observe examples/logs/failed-build.log --threshold 1
+radea ci-graph examples/ci/github-good.yml
+radea iac-review --plan examples/evaluation/delete-plan.json --output json
+radea policy-check --plan examples/evaluation/delete-plan.json
+radea policy-check --plan ./evidence/demo/inputs/safe-plan.json
+radea tf-plan-diff ./evidence/demo/inputs/safe-plan.json ./evidence/demo/inputs/safe-plan.json --fail-on-change
+radea triage --logs examples/logs/incident.log --metrics examples/evaluation/metrics.json --output json
+radea metric-anomalies ./evidence/demo/inputs/metrics.json --fail-on-anomaly
+radea postmortem-review ./evidence/demo/reports/08-incident-draft.json ./evidence/demo/inputs/incident-review.json
+radea telemetry-review ./evidence/demo/inputs/traces.json --logs ./evidence/demo/inputs/otel-logs.json --metrics ./evidence/demo/inputs/otel-metrics.json
+radea k8s-review examples/k8s/bad.yaml --output json --fail-on low
+radea dockerfile-review examples/docker/Dockerfile.bad --output json --fail-on low
+radea ci-review examples/ci/github-bad.yml --output json --fail-on low
+radea tf-review examples/terraform/insecure.tf --output json --fail-on low
+radea test-review examples/tests/bad.py --output json --fail-on low
+radea k8s-review examples/k8s/good.yaml --output json --fail-on high
+radea canary-gate ./evidence/demo/inputs/16-canary-promote.json --min-requests 5 --max-p95-ms 100
+radea canary-gate ./evidence/demo/inputs/17-canary-hold.json --min-requests 5 --max-p95-ms 100
+radea canary-gate ./evidence/demo/inputs/18-canary-rollback.json --min-requests 5 --max-p95-ms 100
+radea ci-shadow ./evidence/demo/inputs/baseline.xml ./evidence/demo/inputs/candidate.xml --fail-on-change
+radea repo-contract-check ./evidence/demo/inputs/api.json ./evidence/demo/inputs/client.json --fail-on-change
+radea pilot-report ./evidence/demo/inputs/pilot.json
+radea flag-evaluate ./evidence/demo/inputs/flags.json checkout --cohort synthetic
+radea cost-report ./evidence/demo/inputs/billing.csv --by ServiceName
+radea dependency-review ./evidence/demo/inputs/approved.json ./evidence/demo/inputs/proposed.json --fail-on-unapproved
+radea rbac-access ./evidence/demo/inputs/rbac.json --user system:serviceaccount:staging:reader --verb get --resource pods/status --namespace staging
+radea rbac-access ./evidence/demo/inputs/rbac.json --user system:serviceaccount:staging:reader --verb get --resource pods/status --namespace production
+radea iam-simulation-review ./evidence/demo/inputs/iam-allowed.json ./evidence/demo/inputs/iam-expectations.json --fail-on-mismatch
+radea iam-simulation-review ./evidence/demo/inputs/iam-missing-context.json ./evidence/demo/inputs/iam-expectations.json --fail-on-mismatch
+radea secret-migration-plan ./evidence/demo/inputs/secrets-pending.json --require-ready
+radea secret-migration-plan ./evidence/demo/inputs/secrets-ready.json --require-ready
+radea rebuild-check ./evidence/demo/inputs/rebuild-baseline.json ./evidence/demo/inputs/rebuild-matching.json --fail-on-change
+radea rebuild-check ./evidence/demo/inputs/rebuild-baseline.json ./evidence/demo/inputs/rebuild-drifted.json --fail-on-change
+radea cutover-plan ./evidence/demo/inputs/cutover.json
+radea cutover-plan ./evidence/demo/inputs/cutover.json --fail-at switch
+radea ci-translate ./evidence/demo/inputs/gitlab-pipeline.yml
+radea ci-diff ./evidence/demo/inputs/gitlab-pipeline.yml ./evidence/demo/inputs/github-draft.yml --fail-on-change

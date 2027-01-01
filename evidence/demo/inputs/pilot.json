@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {
+      "id": "synthetic-1",
+      "baseline_minutes": 20,
+      "assisted_minutes": 8,
+      "verification_minutes": 4,
+      "rework_minutes": 2,
+      "accepted": true,
+      "missed_critical": false
+    }
+  ]
+}

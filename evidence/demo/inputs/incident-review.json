@@ -1,0 +1,14 @@
+{
+  "draft_sha256": "5cbe0959b1fb1c91c179de16cf2eac0b718db78dda95579f06576817f9896531",
+  "reviewer": "demo-operator",
+  "conclusion": "Verify the dependency before assigning a cause to the timeouts.",
+  "cause_status": "unknown",
+  "evidence_ids": [],
+  "action_items": [
+    {
+      "owner": "platform",
+      "action": "Correlate dependency latency",
+      "due": "2030-01-01"
+    }
+  ]
+}

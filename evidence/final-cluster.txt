@@ -1,0 +1,25 @@
+NAME: package
+LAST DEPLOYED: Fri Jan  1 23:50:34 2027
+NAMESPACE: verification
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+1.0.0rc2
+3.54.1
+sha256:30c92366c8d71d44a29bb42603f365c12d3df6700b1ee5a609e8b97eefa23eca
+Release "package" has been upgraded. Happy Helming!
+NAME: package
+LAST DEPLOYED: Fri Jan  1 23:50:43 2027
+NAMESPACE: verification
+STATUS: deployed
+REVISION: 2
+TEST SUITE: None
+risky package-review-7c6646b548-br8px
+      "high": 9,
+Rollback was a success! Happy Helming!
+package-review package-review-776c4f6448-mj4hf
+      "high": 0,
+REVISION	UPDATED                 	STATUS    	CHART           	APP VERSION	DESCRIPTION
+1       	Fri Jan  1 23:50:34 2027	superseded	radea-1.0.0-rc.2	1.0.0rc2   	Install complete
+2       	Fri Jan  1 23:50:43 2027	superseded	radea-1.0.0-rc.2	1.0.0rc2   	Upgrade complete
+3       	Fri Jan  1 23:50:51 2027	deployed  	radea-1.0.0-rc.2	1.0.0rc2   	Rollback to 1

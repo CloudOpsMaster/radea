@@ -1,0 +1,4 @@
+radea:
+  stage: test
+  script:
+    - /opt/radea/review .

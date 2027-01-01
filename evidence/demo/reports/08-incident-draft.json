@@ -1,0 +1,88 @@
+{
+  "patterns": [],
+  "timeline": [],
+  "probable_cause": "Unknown; deterministic signals do not establish causation.",
+  "postmortem_draft": "Review the cited observations and supplied metric comparisons. A human must establish impact, cause and follow-up actions.",
+  "cause_status": "not_established",
+  "human_conclusion": null,
+  "action_items": [],
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "offline-rules-v1",
+  "schema_version": "1.0",
+  "command": "triage",
+  "draft": true,
+  "verified": false,
+  "evidence_verified": true,
+  "provenance": {
+    "request_id": "3e681329-5ff4-44e7-b600-cd312152af71",
+    "transport": "local_rules",
+    "provider": "offline",
+    "model": "offline",
+    "prompt_sha256": "92fd0519c183066a0fb1749e3705031d9ad3d77a6d00019965cc92ce973d59a0",
+    "input_sha256": "190238c87646c5bddc51a893c7f01763b9f9d9f24a996371e0622c630189f33e",
+    "incomplete": false
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "incident.log",
+      "sha256": "72d993fc603ba1d72793577bca72d3fc30b9ffa5dfdfdca8fd5db74c27631948",
+      "lines": 19,
+      "omitted_lines": 0,
+      "clipped_lines": 0
+    },
+    {
+      "id": "s2",
+      "name": "metrics.json",
+      "sha256": "6dc454fcb454d5f37d84f2c466c426e5b26a3df9dfe3bc0fb3d57e9458fd4713",
+      "lines": 1,
+      "omitted_lines": 0,
+      "clipped_lines": 0
+    }
+  ],
+  "evidence": {
+    "s1:L1": "2024-01-15T02:11:00Z [INFO]  api-gateway: request received GET /users",
+    "s1:L2": "2024-01-15T02:11:01Z [INFO]  api-gateway: request received GET /users",
+    "s1:L3": "2024-01-15T02:11:02Z [WARN]  db-pool: connection pool at 95% capacity (19/20)",
+    "s1:L4": "2024-01-15T02:11:03Z [ERROR] db-pool: connection timeout after 5000ms",
+    "s1:L5": "2024-01-15T02:11:03Z [ERROR] user-service: failed to fetch users - connection timeout",
+    "s1:L6": "2024-01-15T02:11:03Z [ERROR] api-gateway: 500 Internal Server Error GET /users (142ms)",
+    "s1:L7": "2024-01-15T02:11:04Z [ERROR] db-pool: connection timeout after 5000ms",
+    "s1:L8": "2024-01-15T02:11:04Z [ERROR] db-pool: connection timeout after 5000ms",
+    "s1:L9": "2024-01-15T02:11:04Z [ERROR] user-service: failed to fetch users - connection timeout",
+    "s1:L10": "2024-01-15T02:11:04Z [ERROR] user-service: failed to fetch users - connection timeout",
+    "s1:L11": "2024-01-15T02:11:05Z [ERROR] api-gateway: 500 Internal Server Error GET /users (5143ms)",
+    "s1:L12": "2024-01-15T02:11:05Z [ERROR] api-gateway: 500 Internal Server Error GET /orders (5141ms)",
+    "s1:L13": "2024-01-15T02:11:05Z [WARN]  health-check: db-pool unhealthy - 0/20 connections available",
+    "s1:L14": "2024-01-15T02:11:06Z [ERROR] db-pool: all connections exhausted",
+    "s1:L15": "2024-01-15T02:11:06Z [CRIT]  user-service: circuit breaker OPEN - upstream db unavailable",
+    "s1:L16": "2024-01-15T02:11:07Z [CRIT]  order-service: circuit breaker OPEN - upstream db unavailable",
+    "s1:L17": "2024-01-15T02:11:07Z [ERROR] api-gateway: 503 Service Unavailable GET /users",
+    "s1:L18": "2024-01-15T02:11:07Z [ERROR] api-gateway: 503 Service Unavailable GET /orders",
+    "s1:L19": "2024-01-15T02:11:08Z [INFO]  alert-manager: PagerDuty incident created INC-4821",
+    "s2:L1": "{\"baseline\":{\"window\":\"7d\",\"values\":{\"latency_p95\":100,\"error_rate\":0.01}},\"current\":{\"latency_p95\":125,\"error_rate\":0.03}}"
+  },
+  "sanitizer": {
+    "redactions": 0
+  },
+  "warnings": [],
+  "metrics_comparison": [
+    {
+      "metric": "latency_p95",
+      "baseline": 100,
+      "current": 125,
+      "delta": 25,
+      "change_percent": 25.0,
+      "interpretation": "requires_human_review"
+    },
+    {
+      "metric": "error_rate",
+      "baseline": 0.01,
+      "current": 0.03,
+      "delta": 0.019999999999999997,
+      "change_percent": 199.99999999999994,
+      "interpretation": "requires_human_review"
+    }
+  ],
+  "baseline_status": "computed_from_supplied_values"
+}

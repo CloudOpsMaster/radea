@@ -1,0 +1,28 @@
+{
+  "stages": [
+    "build",
+    "test"
+  ],
+  "build": {
+    "stage": "build",
+    "script": [
+      "echo build"
+    ]
+  },
+  "verify": {
+    "stage": "test",
+    "needs": [
+      "build"
+    ],
+    "script": [
+      "echo verify"
+    ]
+  },
+  "lint": {
+    "stage": "test",
+    "needs": [],
+    "script": [
+      "echo lint"
+    ]
+  }
+}

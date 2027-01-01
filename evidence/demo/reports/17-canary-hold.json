@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "command": "canary-gate",
+  "source": {
+    "path": "./evidence/demo/inputs/17-canary-hold.json",
+    "sha256": "73c57c22981b8283055a696a73cefc4972083a3c2b9b17ed9c9e90c03b65d9e3",
+    "lines": 8,
+    "bytes": 77
+  },
+  "decision": "hold",
+  "reasons": [
+    "insufficient_samples"
+  ],
+  "requests": 1,
+  "successful_requests": 1,
+  "success_rate": 1.0,
+  "p95_success_latency_ms": 42.0,
+  "thresholds": {
+    "min_requests": 5,
+    "min_success_rate": 0.99,
+    "max_p95_ms": 100.0
+  }
+}

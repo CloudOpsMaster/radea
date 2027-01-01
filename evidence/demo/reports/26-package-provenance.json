@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "command": "dependency-review",
+  "sources": {
+    "approved": {
+      "path": "./evidence/demo/inputs/approved.json",
+      "sha256": "eda204b488e02816012ac886ad401b9e6668ff95c091fff773ecd7dad7797fd4",
+      "lines": 9,
+      "bytes": 207
+    },
+    "candidate": {
+      "path": "./evidence/demo/inputs/proposed.json",
+      "sha256": "0690dd74be42a76749fc41bddc4d927334206bfcc04c324c8bbf748cd6d133ce",
+      "lines": 9,
+      "bytes": 209
+    }
+  },
+  "candidate_dependencies": 1,
+  "findings": [
+    {
+      "purl": "pkg:pypi/example@1.0",
+      "reason": "registry_mismatch"
+    }
+  ]
+}

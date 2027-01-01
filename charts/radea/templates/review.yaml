@@ -1,0 +1,97 @@
+{{- $name := printf "%s-review" .Release.Name }}
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: {{ $name }}
+automountServiceAccountToken: false
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $name }}
+spec:
+  podSelector:
+    matchLabels: {app.kubernetes.io/instance: {{ .Release.Name }}}
+  policyTypes: [Ingress, Egress]
+  ingress: []
+  egress: []
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $name }}
+spec:
+  replicas: 1
+  revisionHistoryLimit: 2
+  selector:
+    matchLabels: {app.kubernetes.io/instance: {{ .Release.Name }}}
+  template:
+    metadata:
+      annotations:
+        checksum/config: {{ .Values.snapshot | sha256sum | quote }}
+      labels: {app.kubernetes.io/instance: {{ .Release.Name }}}
+    spec:
+      serviceAccountName: {{ $name }}
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        fsGroup: 65532
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: review
+          image: {{ .Values.image | quote }}
+          imagePullPolicy: {{ .Values.pullPolicy }}
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              while true; do
+                cp -L /input/manifest.yaml /tmp/review.yaml
+                python -B -s -P -c 'from radea.cli import main; main()' k8s-review /tmp/review.yaml --output json --fail-on never
+                date +%s > /tmp/heartbeat
+                sleep 60
+              done
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 256Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          startupProbe:
+            exec: {command: ["/bin/sh", "-c", "test -s /tmp/heartbeat"]}
+            periodSeconds: 5
+            failureThreshold: 24
+          readinessProbe:
+            exec: {command: ["/bin/sh", "-c", "test -s /tmp/heartbeat"]}
+            periodSeconds: 5
+          livenessProbe:
+            exec:
+              command: ["sh", "-ec", 'test $(($(date +%s) - $(cat /tmp/heartbeat))) -lt 180']
+            periodSeconds: 30
+          volumeMounts:
+            - {name: input, mountPath: /input, readOnly: true}
+            - {name: tmp, mountPath: /tmp}
+      volumes:
+        - name: input
+          configMap:
+            name: {{ default $name .Values.snapshot | quote }}
+        - name: tmp
+          emptyDir: {sizeLimit: 32Mi}
+{{- if not .Values.snapshot }}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ $name }}
+data:
+  manifest.yaml: |
+    apiVersion: v1
+    kind: ConfigMap
+    metadata:
+      name: example
+    data:
+      mode: offline
+{{- end }}

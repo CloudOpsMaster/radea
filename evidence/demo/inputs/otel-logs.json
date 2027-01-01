@@ -1,0 +1,16 @@
+{
+  "resourceLogs": [
+    {
+      "scopeLogs": [
+        {
+          "logRecords": [
+            {
+              "traceId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "severityNumber": 17
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

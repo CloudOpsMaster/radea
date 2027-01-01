@@ -12,3 +12,13 @@ include docs/offline-comparison.json
 
 prune articles
 recursive-include docs/images *.png
+exclude docs/*.uk.md
+include action.yml
+recursive-include .github/workflows *.yml
+recursive-include ci *
+recursive-include labs *.md *.txt
+recursive-include charts *.yaml
+recursive-include release *.py *.sh
+global-exclude .DS_Store *.pyc
+include review docs/showcase.html
+recursive-include ci/offline *

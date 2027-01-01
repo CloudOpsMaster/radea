@@ -1,0 +1,29 @@
+name: RADEA Review
+description: Review CI, containers, Terraform, Kubernetes, Helm and Python without model credentials
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  checks:
+    description: auto or a comma-separated list of ci,docker,terraform,kubernetes,helm,code,tests
+    default: auto
+  fail-on:
+    description: 'Finding threshold: never (report only), high, medium, low'
+    default: never
+runs:
+  using: composite
+  steps:
+    - name: Run RADEA static checks
+      shell: bash
+      env:
+        REVIEW_CHECKS: ${{ inputs.checks }}
+        REVIEW_THRESHOLD: ${{ inputs.fail-on }}
+      run: |
+        set -euo pipefail
+        work=$(mktemp -d "$RUNNER_TEMP/radea.XXXXXXXX")
+        trap 'rm -rf -- "$work"' EXIT
+        python3 -I -m venv "$work/env"
+        py="$work/env/bin/python"
+        "$py" -I -m pip --isolated install --disable-pip-version-check --quiet \
+          --only-binary=:all: --require-hashes --no-deps -r "$GITHUB_ACTION_PATH/requirements-runtime.lock"
+        "$py" -I "$GITHUB_ACTION_PATH/tools/github_review.py"

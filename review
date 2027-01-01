@@ -1,0 +1,30 @@
+#!/bin/sh
+# Run from a trusted extracted distribution against a separate checkout.
+set -eu
+umask 077
+if [ "$#" -gt 1 ]; then echo "Usage: review [directory]" >&2; exit 1; fi
+root=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)
+target=${1:-.}
+case "$target" in -*) echo "Use ./ before paths starting with a dash" >&2; exit 1;; esac
+if [ -L "$target" ] || [ ! -d "$target" ]; then echo "Expected a real directory" >&2; exit 1; fi
+target=$(CDPATH='' cd -P "$target" && pwd)
+cd "$root"
+tmp=$(mktemp -d /tmp/radea-review.XXXXXXXX)
+trap 'rm -rf -- "$tmp"' EXIT
+export RADEA_MODEL=offline PYTHONNOUSERSITE=1
+unset GITHUB_STEP_SUMMARY PYTHONPATH PYTHONHOME
+python3 -I -m venv "$tmp/venv"
+py="$tmp/venv/bin/python"
+if [ -d "$root/artifacts/wheels" ]; then
+  set -- --no-index --find-links "$root/artifacts/wheels"
+else
+  set -- --index-url https://pypi.org/simple
+fi
+"$py" -I -m pip --isolated install --disable-pip-version-check --no-cache-dir --quiet \
+  --only-binary=:all: --require-hashes --no-deps \
+  "$@" -r "$root/requirements-runtime.lock"
+cd "$target"
+export REVIEW_THRESHOLD="${REVIEW_THRESHOLD:-high}"
+exec_status=0
+"$py" -I "$root/tools/github_review.py" || exec_status=$?
+exit "$exec_status"

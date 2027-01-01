@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "command": "ci-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 12,
+    "by_severity": {
+      "high": 5,
+      "medium": 5,
+      "low": 2,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [
+    {
+      "rule": "CI009",
+      "severity": "high",
+      "title": "Secret-like variable has a literal value in the pipeline file",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 10,
+      "evidence": "DEPLOY_TOKEN: [REDACTED] not shown",
+      "detail": "DEPLOY_TOKEN",
+      "why": "The value lives in Git history for everyone with repository access.",
+      "fix": "Use a masked, protected CI/CD variable.",
+      "articles": [
+        32,
+        38
+      ]
+    },
+    {
+      "rule": "CI002",
+      "severity": "high",
+      "title": "Privileged trigger checks out untrusted code",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 14,
+      "evidence": "ref: ${{ github.event.pull_request.head.sha }}",
+      "detail": "",
+      "why": "pull_request_target and workflow_run run with secrets; checking out the PR head runs attacker-controlled code with them.",
+      "fix": "Do not check out PR code in privileged workflows, or split the workflow.",
+      "articles": [
+        36
+      ]
+    },
+    {
+      "rule": "CI004",
+      "severity": "high",
+      "title": "Untrusted event data is interpolated into a script",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 19,
+      "evidence": "echo \"Title is ${{ github.event.pull_request.title }}\"",
+      "detail": "",
+      "why": "Titles, branch names and similar fields are attacker-controlled and become shell code.",
+      "fix": "Pass the value through an environment variable and quote it.",
+      "articles": [
+        36
+      ]
+    },
+    {
+      "rule": "CI005",
+      "severity": "high",
+      "title": "Script pipes a download into a shell",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 20,
+      "evidence": "curl -sSL https://example.invalid/i.sh | bash",
+      "detail": "",
+      "why": "Unverified remote code runs inside your pipeline with its credentials.",
+      "fix": "Download, verify a checksum or signature, then run.",
+      "articles": [
+        34
+      ]
+    },
+    {
+      "rule": "CI006",
+      "severity": "high",
+      "title": "Pipeline prints a secret or dumps the environment",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 21,
+      "evidence": "echo ${{ secrets.NPM_TOKEN }}",
+      "detail": "",
+      "why": "Job logs are widely readable and retained; masking is best effort.",
+      "fix": "Never echo credentials or run env/printenv; reference them by name.",
+      "articles": [
+        32,
+        38
+      ]
+    },
+    {
+      "rule": "CI003",
+      "severity": "medium",
+      "title": "Workflow has no explicit permissions",
+      "target": "workflow",
+      "path": "examples/ci/github-bad.yml",
+      "line": 5,
+      "evidence": "jobs:",
+      "detail": "jobs: build",
+      "why": "The default token may be able to write; least privilege needs an explicit block.",
+      "fix": "Set permissions: contents: read at the top and widen per job.",
+      "articles": [
+        31,
+        36
+      ]
+    },
+    {
+      "rule": "CI008",
+      "severity": "medium",
+      "title": "Pipeline image uses latest or no tag",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 8,
+      "evidence": "container: node:latest",
+      "detail": "node:latest",
+      "why": "The job environment changes without a commit in this repository.",
+      "fix": "Pin an image tag, ideally by digest.",
+      "articles": [
+        5,
+        69
+      ]
+    },
+    {
+      "rule": "CI001",
+      "severity": "medium",
+      "title": "Action or include is not pinned to an immutable reference",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 12,
+      "evidence": "- uses: actions/checkout@v4",
+      "detail": "actions/checkout@v4",
+      "why": "A moved tag or branch changes what runs in your pipeline without any review.",
+      "fix": "Pin GitHub actions to a full commit SHA and GitLab includes to a tag or SHA.",
+      "articles": [
+        5,
+        34
+      ]
+    },
+    {
+      "rule": "CI001",
+      "severity": "medium",
+      "title": "Action or include is not pinned to an immutable reference",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 16,
+      "evidence": "uses: someorg/scanner@main",
+      "detail": "someorg/scanner@main",
+      "why": "A moved tag or branch changes what runs in your pipeline without any review.",
+      "fix": "Pin GitHub actions to a full commit SHA and GitLab includes to a tag or SHA.",
+      "articles": [
+        5,
+        34
+      ]
+    },
+    {
+      "rule": "CI007",
+      "severity": "medium",
+      "title": "Security or quality job is allowed to fail",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 17,
+      "evidence": "continue-on-error: true",
+      "detail": "Security scan",
+      "why": "Hard gates belong in deterministic policy; a job that cannot fail gates nothing.",
+      "fix": "Remove allow_failure/continue-on-error, or document the exception.",
+      "articles": [
+        31,
+        40
+      ]
+    },
+    {
+      "rule": "CI011",
+      "severity": "low",
+      "title": "Job has no timeout",
+      "target": "workflow",
+      "path": "examples/ci/github-bad.yml",
+      "line": 5,
+      "evidence": "jobs:",
+      "detail": "build",
+      "why": "A hung job occupies a runner until the platform default expires.",
+      "fix": "Set an explicit timeout suited to the job.",
+      "articles": [
+        7
+      ]
+    },
+    {
+      "rule": "CI012",
+      "severity": "low",
+      "title": "Install command is not reproducible",
+      "target": "job build",
+      "path": "examples/ci/github-bad.yml",
+      "line": 22,
+      "evidence": "npm install",
+      "detail": "npm install",
+      "why": "npm install and unlocked pip installs resolve new versions on every run.",
+      "fix": "Use npm ci, and pip with a hashed lock file.",
+      "articles": [
+        34
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "examples/ci/github-bad.yml",
+      "sha256": "831a782796f3dee2b289e1c234c96e63e7685a64aa1271acf1ca803a105496b8",
+      "lines": 22,
+      "bytes": 582
+    }
+  ],
+  "skipped": [],
+  "limitations": "Static rules over pipeline files. Platform settings (protected variables, runner trust, branch protection) are outside the file and are not checked."
+}

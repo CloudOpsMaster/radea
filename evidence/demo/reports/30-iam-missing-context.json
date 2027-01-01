@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "command": "iam-simulation-review",
+  "sources": {
+    "simulation": {
+      "path": "./evidence/demo/inputs/iam-missing-context.json",
+      "sha256": "5e6607ea89d7a35a14e433f54f0983d72ffaf8b5566897cbb31f1c57749675f0",
+      "lines": 12,
+      "bytes": 264
+    },
+    "expectations": {
+      "path": "./evidence/demo/inputs/iam-expectations.json",
+      "sha256": "29d6d3ff47aa914c907676802ffda493dc40d1c61b06b300fe4edb7e16ccea0e",
+      "lines": 7,
+      "bytes": 123
+    }
+  },
+  "cases": [
+    {
+      "case": 1,
+      "expected": "allow",
+      "simulated": "unknown",
+      "passed": false
+    }
+  ],
+  "passed": false
+}

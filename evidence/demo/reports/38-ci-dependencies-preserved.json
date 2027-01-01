@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "before": {
+    "platform": "gitlab",
+    "source": {
+      "path": "./evidence/demo/inputs/gitlab-pipeline.yml",
+      "sha256": "9b492fccc0337cc9f6aec8452cc9a3ca3459629fe36c90997f49673601f2c5fc",
+      "lines": 28,
+      "bytes": 340
+    },
+    "unresolved_needs": [],
+    "unresolved_extends": []
+  },
+  "after": {
+    "platform": "github",
+    "source": {
+      "path": "./evidence/demo/inputs/github-draft.yml",
+      "sha256": "9ef18ed2e402fad6fab4c2bd87b080beca74a684bda8888b5a94149f42546c59",
+      "lines": 62,
+      "bytes": 1265
+    },
+    "unresolved_needs": []
+  },
+  "added": [],
+  "removed": [],
+  "modified": [],
+  "partial": false
+}

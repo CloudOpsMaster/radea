@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "command": "tf-plan-diff",
+  "baseline_sha256": "2291fb443ffbf5994edf5de22761f41dd6ca2247cf35f48e17f4bfed904e14a0",
+  "candidate_sha256": "2291fb443ffbf5994edf5de22761f41dd6ca2247cf35f48e17f4bfed904e14a0",
+  "incomplete": false,
+  "changes": []
+}

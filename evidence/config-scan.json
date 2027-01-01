@@ -1,0 +1,523 @@
+[
+  {
+    "target": "uv.lock",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "charts/radea/templates/review.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ]
+    ]
+  },
+  {
+    "target": "ci/argocd/application.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "ci/flux/release.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "ci/tekton/task.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "evidence/rendered.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ]
+    ]
+  },
+  {
+    "target": "examples/docker/Dockerfile.bad",
+    "secrets": 0,
+    "checks": [
+      [
+        "DS-0001",
+        "MEDIUM",
+        "':latest' tag used"
+      ],
+      [
+        "DS-0002",
+        "HIGH",
+        "Image user should not be 'root'"
+      ],
+      [
+        "DS-0026",
+        "LOW",
+        "No HEALTHCHECK defined"
+      ],
+      [
+        "DS-0029",
+        "HIGH",
+        "'apt-get' missing '--no-install-recommends'"
+      ],
+      [
+        "DS-0031",
+        "CRITICAL",
+        "Secrets passed via `build-args` or envs or copied secret files"
+      ],
+      [
+        "DS-0031",
+        "CRITICAL",
+        "Secrets passed via `build-args` or envs or copied secret files"
+      ]
+    ]
+  },
+  {
+    "target": "examples/docker/Dockerfile.good",
+    "secrets": 0,
+    "checks": [
+      [
+        "DS-0026",
+        "LOW",
+        "No HEALTHCHECK defined"
+      ]
+    ]
+  },
+  {
+    "target": "examples/k8s-admission/image-digest.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "examples/k8s-admission/verified-images.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "examples/k8s-lab/templates/workload.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ]
+    ]
+  },
+  {
+    "target": "examples/k8s-operator/Dockerfile",
+    "secrets": 0,
+    "checks": [
+      [
+        "DS-0026",
+        "LOW",
+        "No HEALTHCHECK defined"
+      ]
+    ]
+  },
+  {
+    "target": "examples/k8s-operator/controller.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0049",
+        "MEDIUM",
+        "Manage configmaps"
+      ],
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ]
+    ]
+  },
+  {
+    "target": "examples/k8s-operator/crd.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "examples/k8s-operator/message.yaml",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "examples/k8s/bad.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0001",
+        "MEDIUM",
+        "Can elevate its own privileges"
+      ],
+      [
+        "KSV-0003",
+        "LOW",
+        "Default capabilities: some containers do not drop all"
+      ],
+      [
+        "KSV-0004",
+        "LOW",
+        "Default capabilities: some containers do not drop any"
+      ],
+      [
+        "KSV-0009",
+        "HIGH",
+        "Access to host network"
+      ],
+      [
+        "KSV-0011",
+        "LOW",
+        "CPU not limited"
+      ],
+      [
+        "KSV-0012",
+        "MEDIUM",
+        "Runs as root user"
+      ],
+      [
+        "KSV-0013",
+        "MEDIUM",
+        "Image tag \":latest\" used"
+      ],
+      [
+        "KSV-0014",
+        "HIGH",
+        "Root file system is not read-only"
+      ],
+      [
+        "KSV-0015",
+        "LOW",
+        "CPU requests not specified"
+      ],
+      [
+        "KSV-0016",
+        "LOW",
+        "Memory requests not specified"
+      ],
+      [
+        "KSV-0017",
+        "HIGH",
+        "Privileged"
+      ],
+      [
+        "KSV-0018",
+        "LOW",
+        "Memory not limited"
+      ],
+      [
+        "KSV-0020",
+        "LOW",
+        "Runs with UID <= 10000"
+      ],
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0023",
+        "MEDIUM",
+        "hostPath volumes mounted"
+      ],
+      [
+        "KSV-0030",
+        "LOW",
+        "Runtime/Default Seccomp profile not set"
+      ],
+      [
+        "KSV-0041",
+        "CRITICAL",
+        "Manage secrets"
+      ],
+      [
+        "KSV-0104",
+        "MEDIUM",
+        "Seccomp policies disabled"
+      ],
+      [
+        "KSV-0106",
+        "LOW",
+        "Container capabilities must only include NET_BIND_SERVICE"
+      ],
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ],
+      [
+        "KSV-0111",
+        "MEDIUM",
+        "User with admin access"
+      ],
+      [
+        "KSV-0118",
+        "HIGH",
+        "Default security context configured"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ]
+    ]
+  },
+  {
+    "target": "examples/k8s/good.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0011",
+        "LOW",
+        "CPU not limited"
+      ],
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0030",
+        "LOW",
+        "Runtime/Default Seccomp profile not set"
+      ],
+      [
+        "KSV-0104",
+        "MEDIUM",
+        "Seccomp policies disabled"
+      ],
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ]
+    ]
+  },
+  {
+    "target": "examples/telemetry/Dockerfile",
+    "secrets": 0,
+    "checks": [
+      [
+        "DS-0026",
+        "LOW",
+        "No HEALTHCHECK defined"
+      ]
+    ]
+  },
+  {
+    "target": "examples/telemetry/pod.yaml",
+    "secrets": 0,
+    "checks": [
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0021",
+        "LOW",
+        "Runs with GID <= 10000"
+      ],
+      [
+        "KSV-0110",
+        "LOW",
+        "Workloads in the default namespace"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ],
+      [
+        "KSV-0125",
+        "MEDIUM",
+        "Restrict container images to trusted registries"
+      ]
+    ]
+  },
+  {
+    "target": "examples/terraform",
+    "secrets": 0,
+    "checks": []
+  },
+  {
+    "target": "examples/terraform/hardened.tf",
+    "secrets": 0,
+    "checks": [
+      [
+        "AWS-0077",
+        "MEDIUM",
+        "RDS Cluster and RDS instance should have backup retention longer than default 1 day"
+      ],
+      [
+        "AWS-0124",
+        "LOW",
+        "Missing description for security group rule."
+      ],
+      [
+        "AWS-0133",
+        "LOW",
+        "Enable Performance Insights to detect potential problems"
+      ],
+      [
+        "AWS-0176",
+        "MEDIUM",
+        "RDS IAM Database Authentication Disabled"
+      ]
+    ]
+  },
+  {
+    "target": "examples/terraform/insecure.tf",
+    "secrets": 0,
+    "checks": [
+      [
+        "AWS-0077",
+        "MEDIUM",
+        "RDS Cluster and RDS instance should have backup retention longer than default 1 day"
+      ],
+      [
+        "AWS-0080",
+        "HIGH",
+        "RDS encryption has not been enabled at a DB Instance level."
+      ],
+      [
+        "AWS-0107",
+        "HIGH",
+        "Security groups should not allow unrestricted ingress to SSH or RDP from any IP address."
+      ],
+      [
+        "AWS-0124",
+        "LOW",
+        "Missing description for security group rule."
+      ],
+      [
+        "AWS-0133",
+        "LOW",
+        "Enable Performance Insights to detect potential problems"
+      ],
+      [
+        "AWS-0176",
+        "MEDIUM",
+        "RDS IAM Database Authentication Disabled"
+      ],
+      [
+        "AWS-0177",
+        "MEDIUM",
+        "RDS Deletion Protection Disabled"
+      ],
+      [
+        "AWS-0180",
+        "HIGH",
+        "RDS Publicly Accessible"
+      ]
+    ]
+  },
+  {
+    "target": "examples/terraform/main.tf",
+    "secrets": 0,
+    "checks": [
+      [
+        "AWS-0066",
+        "LOW",
+        "Lambda functions should have X-Ray tracing enabled"
+      ],
+      [
+        "AWS-0086",
+        "HIGH",
+        "S3 Access block should block public ACL"
+      ],
+      [
+        "AWS-0087",
+        "HIGH",
+        "S3 Access block should block public policy"
+      ],
+      [
+        "AWS-0089",
+        "LOW",
+        "S3 Bucket Logging"
+      ],
+      [
+        "AWS-0090",
+        "MEDIUM",
+        "S3 Data should be versioned"
+      ],
+      [
+        "AWS-0091",
+        "HIGH",
+        "S3 Access Block should Ignore Public ACL"
+      ],
+      [
+        "AWS-0093",
+        "HIGH",
+        "S3 Access block should restrict public bucket to limit access"
+      ],
+      [
+        "AWS-0094",
+        "LOW",
+        "S3 buckets should each define an aws_s3_bucket_public_access_block"
+      ],
+      [
+        "AWS-0132",
+        "HIGH",
+        "S3 encryption should use Customer Managed Keys"
+      ]
+    ]
+  },
+  {
+    "target": "src/radea/data/golden/Dockerfile.tmpl",
+    "secrets": 0,
+    "checks": [
+      [
+        "DS-0001",
+        "MEDIUM",
+        "':latest' tag used"
+      ],
+      [
+        "DS-0026",
+        "LOW",
+        "No HEALTHCHECK defined"
+      ]
+    ]
+  },
+  {
+    "target": "terraform-aws-modules/vpc/aws/main.tf",
+    "secrets": 0,
+    "checks": [
+      [
+        "AWS-0178",
+        "MEDIUM",
+        "VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet \"Rejects\" for VPCs."
+      ],
+      [
+        "AWS-0178",
+        "MEDIUM",
+        "VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet \"Rejects\" for VPCs."
+      ]
+    ]
+  }
+]

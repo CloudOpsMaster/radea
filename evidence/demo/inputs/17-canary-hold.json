@@ -1,0 +1,8 @@
+{
+  "requests": [
+    {
+      "ok": true,
+      "latency_ms": 42
+    }
+  ]
+}

@@ -1,0 +1,1245 @@
+{
+  "01": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-in-cicd-pipeline/",
+    "web_sha256": "3ffcba22334e1de6afee79e251a40f85f32cf38943c77617460302c02b000e9a",
+    "local_sha256": "9400f9ca70241a95ddd521880e4ac306bd19397770085c7dab47091d5cef1852",
+    "sections": [
+      "Draw the permission boundary at the handoff",
+      "Where AI helps",
+      "Where AI hurts (if you trust it blindly)",
+      "A workflow that actually works",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "02": {
+    "url": "https://cloudopsmaster.win/en/blog/debugging-builds-with-ai/",
+    "web_sha256": "1aa8951e65b819340d83e3e39d4cf4b0937f4bf2ed6727c9f7f2809b25a5a44b",
+    "local_sha256": "3dc15f41c9058a95c333ad0b3a9d71c57ca5582d0517bd711cbbd6a72997e4de",
+    "sections": [
+      "Separate a failed request from a missing package",
+      "Why builds fail in predictable ways",
+      "A workflow you can actually repeat",
+      "Prompting that produces useful answers",
+      "Guardrails that keep you honest",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "03": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-generated-tests-in-ci/",
+    "web_sha256": "4fa2d45cf5206f7445f56732beabb29451526118e78f4ccd1b30733d568946d7",
+    "local_sha256": "9c5008d9d3a03303ccdaa802447f8ee22051e22cd21e229dcce8775f6a6f139c",
+    "sections": [
+      "Make the test fail on purpose",
+      "Where AI genuinely accelerates testing",
+      "The assertion problem",
+      "Fitting generation into the pipeline",
+      "Maintenance: the part people forget",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "04": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-assisted-code-review/",
+    "web_sha256": "51e0d02a3ee3f52638af1755f1c18c0aa56f0ad76bccab9c2704c616a656c4a8",
+    "local_sha256": "e209130336a3e98554ff9bf3129a173b522ff5744922990e52f1ebb63edf306c",
+    "sections": [
+      "Build a small reference set",
+      "What AI reviewers are actually good at",
+      "What it cannot do",
+      "A two-layer review model",
+      "Keeping the noise down",
+      "Culture first",
+      "A review bot reads untrusted input",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "05": {
+    "url": "https://cloudopsmaster.win/en/blog/taming-cicd-yaml-with-ai/",
+    "web_sha256": "234f75b8f3cd574c897efa010e684643e57c6f3f5909f4d8aa728f94c23a2a76",
+    "local_sha256": "e615207fa4ba8031338b477506c345f5788e4f44268c8d01c48f3aac8d2a28d7",
+    "sections": [
+      "Review the effective token per job",
+      "Why pipeline YAML is deceptively hard",
+      "Productive patterns",
+      "Where it goes wrong",
+      "Keeping control",
+      "Review the workflow diff",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "06": {
+    "url": "https://cloudopsmaster.win/en/blog/flaky-tests-root-cause-ai/",
+    "web_sha256": "ee31175c74938917480f7de37fc2dd181f45d97ae0138c2e5670615eeb77efa0",
+    "local_sha256": "d0b0689625ed94c81e95e42e389ccce13b3e5b7eab1be5a930069eaebb29870f",
+    "sections": [
+      "Isolate order, load and time",
+      "The anatomy of flakiness",
+      "Letting AI read the pattern, not the run",
+      "Fixing causes, not symptoms",
+      "Preventing the next generation of flaky tests",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "07": {
+    "url": "https://cloudopsmaster.win/en/blog/shortening-feedback-loop-ai/",
+    "web_sha256": "663ff1239a2745309f069a9e3e75e5e9e0e921006ab77419312c9640f2fc3235",
+    "local_sha256": "e5333498c6e5dace37bc181b7dc01193a31015810c7da4f2c69f55a94fc218e1",
+    "sections": [
+      "Trace the critical path",
+      "Measure before you optimise",
+      "Compressing execution time",
+      "Compressing time-to-diagnosis",
+      "Avoiding false economy",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "08": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-release-notes-changelog/",
+    "web_sha256": "6d0f3e469aaa787e7147fc55c1f642f2434b8e3627951906ff6b386099b5fc3f",
+    "local_sha256": "0a174515d8fe122b368e0cc9f70007c76da2912433efffd78964f56d5f02e4b5",
+    "sections": [
+      "Build a release ledger",
+      "Garbage in, garbage out",
+      "Two audiences, two documents",
+      "Accuracy and the review gate",
+      "Making it a pipeline step",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "09": {
+    "url": "https://cloudopsmaster.win/en/blog/pipeline-observability-ai-logs/",
+    "web_sha256": "3ac8550f5d46150fab63d73eb3af8896fb9227468839b86711c519a42d7b7117",
+    "local_sha256": "fc534faabbeba5296677170495c76089c525caf0e6942ce6ae36362616a2611c",
+    "sections": [
+      "Give the model a correlation key",
+      "Logs are telemetry, not just evidence",
+      "What AI can extract",
+      "Designing the observability loop",
+      "The honest limitations",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "10": {
+    "url": "https://cloudopsmaster.win/en/blog/roi-of-ai-in-delivery/",
+    "web_sha256": "dc9c32c8607cdc5e776693eb98484a8b2cb6d8fce1a15c4707b40be74eacf507",
+    "local_sha256": "db7e081227ada636daceee92f79b71d9a051bc910e3ce3e59fb82b2c87c6bb4c",
+    "sections": [
+      "Measure delivery and rework together",
+      "Build an honest baseline",
+      "Count the full cost",
+      "Blend quantitative and qualitative",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "11": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-copilot-for-iac/",
+    "web_sha256": "b6b323e77c0b3bf08a7b176ee8b908f243a84c3b7ea4c84a2638003542eb9aaf",
+    "local_sha256": "a98151e0362e8461b4c97df3193d26b05e4efe368411dbfd64e0a2e9677b5d83",
+    "sections": [
+      "Test the contract before provisioning",
+      "Where AI genuinely helps",
+      "Where AI needs a leash",
+      "A practical workflow",
+      "Guardrails that make it safe",
+      "Key takeaways",
+      "Further reading",
+      "Terraform consulting and automation"
+    ]
+  },
+  "12": {
+    "url": "https://cloudopsmaster.win/en/blog/auditing-dockerfiles-with-ai/",
+    "web_sha256": "6e2a6b0f3798f3e7d84b373736d0a565f65ecd0de50b689f1711a9cc61470ace",
+    "local_sha256": "7f221cf8c3c851751604e66cbef5f4633bbc6f790c867622b4dc65a0eafd24ee",
+    "sections": [
+      "Follow the secret through the build",
+      "What a good AI audit catches",
+      "AI plus deterministic scanners",
+      "An audit pipeline",
+      "Prompting for security, not just syntax",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "13": {
+    "url": "https://cloudopsmaster.win/en/blog/debugging-kubernetes-with-ai/",
+    "web_sha256": "756d033765e9b03d49ebbb05ed077f2bc38dec2e4534e832c0f6a1be23d0a492",
+    "local_sha256": "251fc80f3815811b32dc5740217eb12b8d971f2635386172e9a42ebfb34af19b",
+    "sections": [
+      "Read the last termination first",
+      "The classic failure modes",
+      "What to feed the model",
+      "A debugging loop",
+      "Keeping it honest",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "14": {
+    "url": "https://cloudopsmaster.win/en/blog/right-sizing-k8s-with-ai/",
+    "web_sha256": "f81d904273a065999eadc1997b1caeb90e0c0a433fee615e43e649661dbfb99a",
+    "local_sha256": "2a47772b08b2307203b4e6446cafec73d4344feb865d8ccbb24a8cc6f7b45826",
+    "sections": [
+      "Model the feedback loop",
+      "Why right-sizing is hard by hand",
+      "What AI brings",
+      "A right-sizing cycle",
+      "Avoiding the traps",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "15": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-helm-chart-refactoring/",
+    "web_sha256": "eba33368658455c7a05a10375b2e2fec258e0f468d65a666163d0ed9cc27239f",
+    "local_sha256": "0895f81a40af4971bfbc764315f9cb445b42758d0758a9cba21f2dabaeb95629",
+    "sections": [
+      "Preserve meaningful zero values",
+      "Common chart smells",
+      "How AI speeds the cleanup",
+      "Verify by rendering, not by trust",
+      "Practical guardrails",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "16": {
+    "url": "https://cloudopsmaster.win/en/blog/terraform-at-scale-with-ai/",
+    "web_sha256": "afa56d36b95a8104d4bfced30965c04c0743b7a47163598220995ee562dfea28",
+    "local_sha256": "80fb4e5fc9ee119b5bd4878064cc0ba0f623c5d8e408e9962c99404211087852",
+    "sections": [
+      "Review identity before reviewing syntax",
+      "Where AI helps at scale",
+      "Where AI hurts",
+      "A safe operating model",
+      "Scaling guardrails",
+      "Key takeaways",
+      "Further reading",
+      "Terraform consulting and automation"
+    ]
+  },
+  "17": {
+    "url": "https://cloudopsmaster.win/en/blog/cloud-cost-optimization-ai/",
+    "web_sha256": "94b4c2883b9791f908c090174a18cce953c62f168c9bc01b14fa7292f1b88dc9",
+    "local_sha256": "eb00e4b7cc3a1f08d49a6ee8922559d44c2348ed66f896f89871a3d605b762bc",
+    "sections": [
+      "Choose a denominator customers recognize",
+      "Where the money leaks",
+      "How AI turns data into decisions",
+      "A FinOps loop with AI",
+      "Guardrails for cost automation",
+      "Key takeaways",
+      "Further reading",
+      "Cloud cost optimization and FinOps"
+    ]
+  },
+  "18": {
+    "url": "https://cloudopsmaster.win/en/blog/aiops-logs-to-insight/",
+    "web_sha256": "61594aac1bf85b1cb7c051fc9f6462a830f955e4389d68aeeeaec851cebc17e2",
+    "local_sha256": "f6bad96616cdbfd1eae0673d0176661af4fe88a5ae1a43c3e5b0477a4ea9b95b",
+    "sections": [
+      "Preserve rare evidence during aggregation",
+      "The log overload problem",
+      "What AI adds on top of logs",
+      "From volume to insight",
+      "Keeping AIOps trustworthy",
+      "Key takeaways",
+      "Further reading",
+      "Infrastructure monitoring and observability"
+    ]
+  },
+  "19": {
+    "url": "https://cloudopsmaster.win/en/blog/anomaly-detection-metrics-ai/",
+    "web_sha256": "96643e352740c8afccb7e4e4e1f3664e1e3b9df606fc641a9269745cd06b050a",
+    "local_sha256": "9ac5f7c2375c05bd27b3db64d0b9c5a091d5736b333632ba8bb86baea0f53dcb",
+    "sections": [
+      "Separate an unusual signal from a user problem",
+      "Why static thresholds fall short",
+      "What AI-assisted detection offers",
+      "A pragmatic detection flow",
+      "Starting small and safe",
+      "Key takeaways",
+      "Further reading",
+      "Infrastructure monitoring and observability"
+    ]
+  },
+  "20": {
+    "url": "https://cloudopsmaster.win/en/blog/self-healing-infra-hype-vs-reality/",
+    "web_sha256": "c5bc99a31c76b899cafee3179aa499afcddcb9be16a113eec889f4e86aba6b3b",
+    "local_sha256": "3bcd976280cebfa5acd5609dbd478bf2b4e5af2f8c732d1702e1ba36f32f51f9",
+    "sections": [
+      "Give the repair a budget",
+      "What's real today",
+      "Where the hype outruns reality",
+      "A tiered autonomy model",
+      "Building trust incrementally",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "21": {
+    "url": "https://cloudopsmaster.win/en/blog/migrating-cicd-between-platforms/",
+    "web_sha256": "2bd65f85d00ca2d09f1c57d529cb7a46a884848cef4510712212f87f595e6db1",
+    "local_sha256": "f2ce0ac1b1e614c0ba68fdc75c620be322ed0d366faf718cc07679c1e91da31d",
+    "sections": [
+      "Compare the decisions each runner made",
+      "Inventory before you translate",
+      "Translate semantics, not syntax",
+      "Run both platforms in parallel",
+      "Which migration tasks to delegate",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Cloud migration services"
+    ]
+  },
+  "22": {
+    "url": "https://cloudopsmaster.win/en/blog/reverse-engineering-legacy-pipelines-ai/",
+    "web_sha256": "1f11aea4ea8693418a38b50818d3217a99fa1196126d0bdc63ffcf75cb49119e",
+    "local_sha256": "7b878014531d91deeb89629f8268b423b2cb3352e8ca1508c7f6113cb2e7b76c",
+    "sections": [
+      "Treat the warm machine as a test fixture",
+      "Start with a narrated walkthrough",
+      "Rebuild the dependency graph",
+      "Capture behavior with characterization tests",
+      "Keep the human in the loop",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "23": {
+    "url": "https://cloudopsmaster.win/en/blog/monorepo-vs-polyrepo-ai/",
+    "web_sha256": "3c54381193b9060f0473db6d7dc181b251e7eb6c1c86b0e264e85b7f8caaf845",
+    "local_sha256": "bf59c282d2bc6bfecc72dd5f8efea2bffa61dee3b05466b82357223b6d684b45",
+    "sections": [
+      "Run a change across an ownership boundary",
+      "The classic tradeoffs still apply",
+      "How AI changes the context equation",
+      "Make your repo AI-legible either way",
+      "Decide on evidence, not fashion",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "24": {
+    "url": "https://cloudopsmaster.win/en/blog/modernizing-shell-scripts-ai/",
+    "web_sha256": "f384aab09c1750332663f6503288c30a471c0af2fb34f95b1a5ae8914118b659",
+    "local_sha256": "77f3eee50dbf9e4bee88bd1fa0ecfe1c19257de2ba1a53fbfc692f558838cdb6",
+    "sections": [
+      "Test the argument list itself",
+      "Let AI find the latent bugs first",
+      "Modernize incrementally, not wholesale",
+      "Test before and after",
+      "Guard the dangerous edges",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "25": {
+    "url": "https://cloudopsmaster.win/en/blog/documentation-debt-ai/",
+    "web_sha256": "495dea6dd7bf391360940dc16c4594f7878b55d1c913ec70f27d1b38210637da",
+    "local_sha256": "88e7b33d46d3f18ef9435643ee7320f8ffe0b4798df43a0e153ca7e93268fd19",
+    "sections": [
+      "Turn the most fragile paragraph into a test",
+      "Generate docs from the work, not in a vacuum",
+      "Verify, because confident docs are dangerous",
+      "Keep docs close to the code",
+      "Make it continuous",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "26": {
+    "url": "https://cloudopsmaster.win/en/blog/config-translation-between-tools-ai/",
+    "web_sha256": "bd183c5618af81a6bde93af3f5bb55d19e924e6a64e56b7149452af019a2d32b",
+    "local_sha256": "3b7398be7f7974781c6b29664ea0c8777ddc1702636e2b90a5675751d1ea9a9a",
+    "sections": [
+      "Translate the truth table first",
+      "Understand the defaults, not just the keys",
+      "Translate, then diff semantics",
+      "Keep a reversible path",
+      "Where AI earns its place",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "27": {
+    "url": "https://cloudopsmaster.win/en/blog/strangler-fig-migrations-ai/",
+    "web_sha256": "f084b70dc35f598e0eebe694fb315cdc0547c64832ab6f1e2e729a33ac17cc43",
+    "local_sha256": "9c60b09965323dfb0fc01915321ce6a7864d5b8f6895c092ad46791b0478da85",
+    "sections": [
+      "Start with one read path",
+      "Map the seams before you cut",
+      "Put a facade in front",
+      "Keep the two systems honest",
+      "Retire deliberately",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Cloud migration services"
+    ]
+  },
+  "28": {
+    "url": "https://cloudopsmaster.win/en/blog/snowflake-servers-to-reproducible-infra/",
+    "web_sha256": "21398781d95b9c798a7767f8358c89cfd64a74e64c73d118181bb00b5d49df0a",
+    "local_sha256": "2b562f8cfc25483fe3d8f01a0cc13867b860e1f157bc111304df8d1148580178",
+    "sections": [
+      "Rebuild a disposable twin",
+      "Why snowflakes are so dangerous",
+      "Reconstruct the state with AI's help",
+      "Prove reproducibility by rebuilding",
+      "Keep it from refreezing",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Managed IT infrastructure support"
+    ]
+  },
+  "29": {
+    "url": "https://cloudopsmaster.win/en/blog/zero-downtime-cutovers-ai/",
+    "web_sha256": "9e63ad30e705dd9cc821f84f4b8f73e97b71d087ff47d1eb6d9a56bc11d94f7c",
+    "local_sha256": "663b83e8f8cf1e2aec53dd90a0775c8551e32f46fe9bda82da021f3e7dc6026c",
+    "sections": [
+      "Rehearse the last write before switching traffic",
+      "Choose a strategy that allows retreat",
+      "Plan the sequence and the rollback together",
+      "Rehearse before the real thing",
+      "Watch the right signals",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "30": {
+    "url": "https://cloudopsmaster.win/en/blog/when-not-to-modernize/",
+    "web_sha256": "35f60662f2812a23d94dfd80dea977756259a823a3c18723359f28f15f2ce5fa",
+    "local_sha256": "ae4e483f68771d14d147093823b4a848a350a7fb10c2cbe1c691001773498fae",
+    "sections": [
+      "Put a price on waiting",
+      "Ask what problem you are actually solving",
+      "Weigh the cost against the benefit honestly",
+      "Respect Chesterton's fence",
+      "Prefer the smallest intervention",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "31": {
+    "url": "https://cloudopsmaster.win/en/blog/devsecops-meets-ai/",
+    "web_sha256": "9e6705cdfa9c3397809b8b094c4b3e595d1574628ad02f6e48f57a9a919f45df",
+    "local_sha256": "f8ef77ab4a9b1eaeacbfef2a058f3636c8dc5ab0eacee8aaad4770ddd5df6f66",
+    "sections": [
+      "Connect each gate to the artifact",
+      "Why \"shift left\" stalls in practice",
+      "Where AI genuinely helps",
+      "Keep humans on the decisions that matter",
+      "Rolling it out without a big-bang rewrite",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "32": {
+    "url": "https://cloudopsmaster.win/en/blog/never-paste-secrets-safe-prompting/",
+    "web_sha256": "04fc259ff5bda66a74234d0b6de270526e30b03c60f57d3913f957761a209373",
+    "local_sha256": "24f538a4760823559a3ea5e4632e061ad15f182e498501c99cd238a030ecbbd0",
+    "sections": [
+      "Practice the first ten minutes of a disclosure",
+      "What actually leaks into prompts",
+      "A redaction-first workflow",
+      "Make the safe path automatic",
+      "When something slips through",
+      "Test the redaction boundary",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "33": {
+    "url": "https://cloudopsmaster.win/en/blog/reviewing-ai-generated-iam-rbac/",
+    "web_sha256": "6740e4e0363f08f0fd06516161fbd0640c897552e05e5fd77f688f02fbfa2544",
+    "local_sha256": "f8fe41ab36bdf58bdf119bc53cc2e3c1a2be45f5c69c7792dabf9df1971abc0c",
+    "sections": [
+      "Review the permissions in combination",
+      "How generated access rules go wrong",
+      "A least-privilege review checklist",
+      "Make review repeatable, not heroic",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "AWS infrastructure consulting"
+    ]
+  },
+  "34": {
+    "url": "https://cloudopsmaster.win/en/blog/supply-chain-risk-with-ai/",
+    "web_sha256": "f57e3d917589e6e7ffd61831f4774313c25289d9c1de9150d68912f639d2a359",
+    "local_sha256": "0bb1198b2afed8bd67b1efb5ed4eb89b4cb7a8ff11123d95ec0777158c56d284",
+    "sections": [
+      "Record the chain of identity",
+      "The new shape of supply-chain risk",
+      "Where AI helps triage risk",
+      "The risk AI itself introduces",
+      "Controls that scale",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "35": {
+    "url": "https://cloudopsmaster.win/en/blog/threat-modeling-with-ai/",
+    "web_sha256": "dfc05eb19b3374826f698bb28b2f11dacef084db3a607237f66a40dcce67728d",
+    "local_sha256": "5b409b2ec625504798967bc38b698edafdc9ee87e7cb7596f637b3e330bdc93d",
+    "sections": [
+      "Trace one document from retrieval to reply",
+      "Why threat modeling gets skipped",
+      "Using AI to widen the threat search",
+      "Humans own the decisions",
+      "Keeping the model alive",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "36": {
+    "url": "https://cloudopsmaster.win/en/blog/securing-ai-tools-in-pipeline/",
+    "web_sha256": "42ca88bda95c9eb519664caf0cc76df1f532d94d14cec0fafc0a7a5593926d97",
+    "local_sha256": "fccb35543fa09f3865075621ef4b3826068f2339a8bb1a3b9bb5cd4ddc5bee55",
+    "sections": [
+      "Separate the tools by consequence",
+      "The AI tool as an attack surface",
+      "Prompt injection and poisoned context",
+      "Hardening checklist",
+      "Treat config as code",
+      "Separate advice from execution",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "37": {
+    "url": "https://cloudopsmaster.win/en/blog/sboms-vulnerabilities-ai-triage/",
+    "web_sha256": "0c7294ab3259071472e9a52c798de27a526c4cf4be37b7002edf3a72fb60ce1c",
+    "local_sha256": "18d8cf99ecb2663a96b88b45e62b20b767c7342ecfd5a670ea3ff43f94ef03de",
+    "sections": [
+      "Join the inventory to a running digest",
+      "Why the SBOM is the foundation",
+      "The triage problem AI solves",
+      "Keeping triage honest",
+      "From inventory to action",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "38": {
+    "url": "https://cloudopsmaster.win/en/blog/secrets-management-hardest-part/",
+    "web_sha256": "19fe87e7cad5985f33f7084a2555cc8cf5c05038d4c363a14dde436bbc6aa9ad",
+    "local_sha256": "5dc78a32d7ec9c266a1ce7b3f5ced03234dc6e16f8da426e41565466e7a25678",
+    "sections": [
+      "Find consumers by behavior",
+      "Why secrets are the hardest part",
+      "A disciplined migration flow",
+      "Where AI helps (and where it must not)",
+      "Make it stick after cutover",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "39": {
+    "url": "https://cloudopsmaster.win/en/blog/policy-as-code-with-ai/",
+    "web_sha256": "8233d92d5d34850a13b37bb44b6db2d5a2f9de0a1eeb08ac220c9fe2dcaee640",
+    "local_sha256": "2573fc9ebf49d6363be97669e30e260c48520a08e298219f5fefbdfcaa4745f9",
+    "sections": [
+      "Write the allowed case first",
+      "Why policy-as-code wins",
+      "Where AI lowers the barrier",
+      "Never ship an untested policy",
+      "A note on scope",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "40": {
+    "url": "https://cloudopsmaster.win/en/blog/risks-of-trusting-ai-blindly/",
+    "web_sha256": "5c6cc076855def53f945a370b98e44d1e530b2255dee6b0cf7c1f238682789ff",
+    "local_sha256": "78267c4896348f142d10d92584e94b3aa5e6b2a6506be514d483eb55711c2bf9",
+    "sections": [
+      "Match each claim to a different test",
+      "The failure modes that bite",
+      "Automation bias is the real vulnerability",
+      "Habits that keep trust calibrated",
+      "Use the tool without surrendering judgment",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "41": {
+    "url": "https://cloudopsmaster.win/en/blog/platform-engineering-golden-path-ai/",
+    "web_sha256": "49b98d124c4f5a0a540a663e34b317d41d392ae1717e9a44fb4af27927913d7b",
+    "local_sha256": "111f0544dd80bb9f00c4b7095937ce124f9d1f78e4a5a51760fce1a676bf6ced",
+    "sections": [
+      "Measure the whole path to production",
+      "What a golden path actually is",
+      "Where AI fits the platform",
+      "Keeping the path trustworthy",
+      "Measuring whether it works",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "42": {
+    "url": "https://cloudopsmaster.win/en/blog/internal-developer-platforms-ai-helpdesk/",
+    "web_sha256": "13c3e1409df65f3b4f72f4d46ee3135c4ba6a0d3719937cc726283a9e734b9a2",
+    "local_sha256": "34f887f84f69603c793f6630b709bf0a80c57220b7142244e1e0dafa99e08cf3",
+    "sections": [
+      "Make retrieval respect identity and freshness",
+      "The real cost of the question queue",
+      "Grounding beats cleverness",
+      "Designing for trust, not deflection",
+      "The feedback loop nobody expects",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "43": {
+    "url": "https://cloudopsmaster.win/en/blog/drafting-postmortems-with-ai/",
+    "web_sha256": "c8e185348066db3c146d02caa746fbd58edf9613b675a3978350f0fbf6d5bb5d",
+    "local_sha256": "348f8f9edfb3035ab43d6d59c41d956cf39c4ce5fb78ce5f51eacb0003545ba6",
+    "sections": [
+      "Keep two clocks and three evidence states",
+      "Where the time actually goes",
+      "A safe division of labor",
+      "Keeping it blameless and accurate",
+      "The compounding value",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "44": {
+    "url": "https://cloudopsmaster.win/en/blog/on-call-in-the-ai-era/",
+    "web_sha256": "4b8492a911fd0bcce9e7bed5368a8f50ec8ab6c4b2247bc25fa8ab47a225c467",
+    "local_sha256": "f49d26ad145ae067d9907d565ff69887a07ed32d33593a265d60f4c6cd53cac8",
+    "sections": [
+      "Design a page around one decision",
+      "What toil actually looks like at 3 a.m.",
+      "Assist, don't act",
+      "The automation trap",
+      "Protecting the human",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "45": {
+    "url": "https://cloudopsmaster.win/en/blog/ai-adoption-playbook-for-teams/",
+    "web_sha256": "a1c7799c05ecfc2cfc5f0e6bfcfd883b4b402a9dc7ae204324c88da822648cb4",
+    "local_sha256": "7d7fc60f054b8d4a9562b1d90262128d8969dd3c67ed438f3658362e53039283",
+    "sections": [
+      "Run a release process for the assistant",
+      "Start with use cases, not tools",
+      "Define the guardrails up front",
+      "Pilot small, share loudly",
+      "Keep it alive",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "46": {
+    "url": "https://cloudopsmaster.win/en/blog/verification-mindset-core-skill/",
+    "web_sha256": "9aa6c664d857aae056360ae5d720ba680430c2acccdfb13d49cb849de52a7ba5",
+    "local_sha256": "8a4425d095acc0ae26509a22184a9f9c6a00c5deeded2067e39a38b85f5049fb",
+    "sections": [
+      "Demand a counterexample",
+      "Plausible is not the same as correct",
+      "What verification actually involves",
+      "Building the habit on a team",
+      "Why this skill compounds",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "47": {
+    "url": "https://cloudopsmaster.win/en/blog/prompt-engineering-for-infra/",
+    "web_sha256": "a6f3c3898ab5f21333ca60b363777e59c959279f072945c3c21ae8a0d0edc54c",
+    "local_sha256": "0f6019ce3ae581c027bc56f0d2e326d3a676ec86365cbb33cefb6049101f93fb",
+    "sections": [
+      "Specify the allowed output",
+      "Context is the whole game",
+      "Structure the request",
+      "Iterate like a debugger",
+      "Know what not to ask for",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "48": {
+    "url": "https://cloudopsmaster.win/en/blog/will-ai-replace-devops-engineers/",
+    "web_sha256": "e0c3cf854371b13b298836c1654322328513e7ee935e14870d2443834526770b",
+    "local_sha256": "90a3541013af3e2da5c1f7bd667bc1b028fd1a9455d3e63a7571c5fb128b1e97",
+    "sections": [
+      "Separate task execution from accountability",
+      "What AI genuinely does well",
+      "What the job actually is",
+      "The shift, not the replacement",
+      "How to stay ahead",
+      "Key takeaways",
+      "Further reading",
+      "AI workflow automation for engineering teams"
+    ]
+  },
+  "49": {
+    "url": "https://cloudopsmaster.win/en/blog/learning-devops-faster-with-ai/",
+    "web_sha256": "21304d7025d74d974b00d2c1eec9524bfda9037dcd475cf0e923d4588a8e9f88",
+    "local_sha256": "52c8827d660c86ac30300b8e9e7a8a178c763eb88037027e859cfe77b8e63702",
+    "sections": [
+      "Test transfer to a second failure",
+      "Why AI is a good tutor",
+      "Learn, don't copy",
+      "Verify what the tutor tells you",
+      "Building real depth",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "50": {
+    "url": "https://cloudopsmaster.win/en/blog/the-1-3x-engineer/",
+    "web_sha256": "da997c5f310a2a48e48c14d278f72f2d6842c4926a61a97fe17fabb06f08aa02",
+    "local_sha256": "39448b2941176b480a7ceb0fb368b3a3c26e387c6f9afe3f5e60dfd4b9e4c46d",
+    "sections": [
+      "Put the multiplier on trial",
+      "Measure a real queue",
+      "Keep the denominator honest",
+      "Where to reinvest a saving",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "51": {
+    "url": "https://cloudopsmaster.win/en/blog/k8s-deployment-strategies/",
+    "web_sha256": "0916b75cbaf5c99a395c3debff2fbced452d66e13a5db1f4e3d0ea3e68e63922",
+    "local_sha256": "8e583247e07a097470622732d554a5fab9b15bd77c5769e026d101d662c4edc8",
+    "sections": [
+      "Choose a strategy by its binding constraint",
+      "Rolling updates: the built-in default",
+      "Blue-green: two environments and a routing change",
+      "Canary: expose a small blast radius first",
+      "Choosing between them",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "52": {
+    "url": "https://cloudopsmaster.win/en/blog/rolling-updates-explained/",
+    "web_sha256": "f584e25be2acd38a4549f1d9517f8bf5b945813df9c703fa6c857a8709cd3d89",
+    "local_sha256": "226444c5bec16233cae1db65b3e35ec814b8b174e2ee0bf18f2ff21c989e17d3",
+    "sections": [
+      "Do the rounding before the rollout",
+      "How the rollout actually works",
+      "The pitfalls that bite teams",
+      "Tuning for your workload",
+      "Observing and controlling a rollout",
+      "What happens after the deadline?",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "53": {
+    "url": "https://cloudopsmaster.win/en/blog/blue-green-deployments-k8s/",
+    "web_sha256": "bf65a4aec4512745032786d003d24c36ad707e33b81fa606d49c8876f7a45eb9",
+    "local_sha256": "38283b292bd4b74a1ffc84754bb334032bdf5d8a96f7c9677f2839414b41b864",
+    "sections": [
+      "Measure the drain instead of timing the edit",
+      "The core mechanic in Kubernetes",
+      "Validating green before the switch",
+      "The hard parts: state and connections",
+      "Cost and when it is worth it",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "54": {
+    "url": "https://cloudopsmaster.win/en/blog/canary-releases-progressive-delivery/",
+    "web_sha256": "e94e18c1fdf7ef67e27805034ad8e2d1be4f16ab0f0106d40df9dc3887121dac",
+    "local_sha256": "34af0bbc3b71052f6e4086a93187e4fa23bcbf7ea7381a7c796303cd8a65102c",
+    "sections": [
+      "Treat insufficient evidence as a release outcome",
+      "How canary routing works",
+      "Metric-driven analysis",
+      "Operational discipline",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "55": {
+    "url": "https://cloudopsmaster.win/en/blog/gitops-deployment-model/",
+    "web_sha256": "cbecd4149fa3c5b2cd38e9d835b2b78dbbb9162bdeae73207643e95e1bc53c91",
+    "local_sha256": "9bc828fb7d1d3a7b925236bd3542b50a5b5b1acf9b86ec9348e99f5107732afd",
+    "sections": [
+      "Find the writer before changing the value again",
+      "The core principles",
+      "Push vs pull delivery",
+      "Reconciliation and drift control",
+      "Structuring repos and environments",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "56": {
+    "url": "https://cloudopsmaster.win/en/blog/readiness-liveness-startup-probes/",
+    "web_sha256": "9c5ce9b03fce7a257024dd3e5723952b04781aa974ae33ff57ef074595edaec8",
+    "local_sha256": "9c39b7bd7543f047f65c3c5cc171bd15d20149f522568d340ca4148b60ea1712",
+    "sections": [
+      "Design a failure matrix",
+      "Three probes, three questions",
+      "Where teams go wrong",
+      "Configuration that matters",
+      "A practical baseline",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "57": {
+    "url": "https://cloudopsmaster.win/en/blog/zero-downtime-deploys-k8s/",
+    "web_sha256": "57261de276ef1a7bd4d964c78bd7df2528e7c568f2df11d8d08d4af031ca87c1",
+    "local_sha256": "97d60c0c17f2d37f3ae4d06d7ec0e3389b1b26692f585294a88c3ac6689253b4",
+    "sections": [
+      "Time the shutdown path",
+      "The two failure modes",
+      "Readiness gating the rollout",
+      "Graceful shutdown and connection draining",
+      "Supporting pieces",
+      "Test two failure paths",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "58": {
+    "url": "https://cloudopsmaster.win/en/blog/rollbacks-and-release-safety/",
+    "web_sha256": "94608f367a5a34deb9997ff108f695ba7df07f0fb17e749f18cdac23af268d83",
+    "local_sha256": "30b1dfcd5281d37322294baa5ec9cb7beffa6f1b9a6136876037ffba11659a19",
+    "sections": [
+      "Define the rollback boundary",
+      "How Kubernetes rollback works",
+      "The state problem",
+      "Making rollback a first-class path",
+      "Release-safety practices",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "59": {
+    "url": "https://cloudopsmaster.win/en/blog/deployment-vs-statefulset-vs-daemonset/",
+    "web_sha256": "79fdc4889e7586c44dc8930d3f60b631def04ae8178888f9e4b250777785c62d",
+    "local_sha256": "26c7d60285a3d519d2083db13bb89f711785cf42d26826ef24b96c746b197c0b",
+    "sections": [
+      "Choose the invariant first",
+      "Deployment: interchangeable, stateless pods",
+      "StatefulSet: stable identity and ordering",
+      "DaemonSet: one pod per node",
+      "A decision checklist",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "60": {
+    "url": "https://cloudopsmaster.win/en/blog/feature-flags-and-k8s-delivery/",
+    "web_sha256": "c13e429f63ba990fc4db6916b7097eb1eeb56914fec1f72d2f79328dcf1c698b",
+    "local_sha256": "324e729c32dbbaf6ebbab859d779c8cb8f457d4bef920ca77b908b0adbbaabde",
+    "sections": [
+      "Decide the fallback before enabling the flag",
+      "Why decouple deploy from release",
+      "How this complements Kubernetes rollouts",
+      "Operational discipline for flags",
+      "Avoiding the pitfalls",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "61": {
+    "url": "https://cloudopsmaster.win/en/blog/helm-charts-fundamentals/",
+    "web_sha256": "1c5bf3969421f8b90da3f0da6c648f94173173e1df72e16c30d0906ed2a17774",
+    "local_sha256": "e40ba682d4dbea7730f3739010dc4d7161e0f9d98fca863dbff19fc065c6784a",
+    "sections": [
+      "Check each boundary separately",
+      "Anatomy of a Chart",
+      "Templating Essentials",
+      "Render, Then Trust",
+      "Values Precedence",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "62": {
+    "url": "https://cloudopsmaster.win/en/blog/helm-chart-best-practices/",
+    "web_sha256": "fe5041eb5fd88bcf41aa8419c7dd96dd716353435f21f670455faf7e451fc63b",
+    "local_sha256": "c45a86a430d19c91cf3cab9eac9b2c9cb4ac159f401dca5e19f697183d2d6d7c",
+    "sections": [
+      "Define what zero means for this workload",
+      "Validate Inputs Early",
+      "Label and Name Consistently",
+      "Resource Hygiene and Safety",
+      "Manage Dependencies Deliberately",
+      "Document and Test",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "63": {
+    "url": "https://cloudopsmaster.win/en/blog/helm-values-and-environments/",
+    "web_sha256": "26a00fc1597cb58647f96b88098d9087a80e4748fd3d6143093617d18ec88487",
+    "local_sha256": "52f4f13a53351eed1e78febd99c95beeb372d161193a20ebe5ffc041281cd464",
+    "sections": [
+      "Review the final value and its origin",
+      "One Chart, Many Values Files",
+      "Precedence, Explicitly",
+      "Handling Secrets Safely",
+      "Templating Env-Specific Config",
+      "Keep It Reviewable",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "64": {
+    "url": "https://cloudopsmaster.win/en/blog/helm-vs-kustomize/",
+    "web_sha256": "d5dce42062db7cd308134771dfe6c94c21c5aa9eda03837f2b9803d989c60fef",
+    "local_sha256": "bafd9a2effb14fd63f3216853b6164d13878b662181e2736908d9cd69f66153e",
+    "sections": [
+      "Assign each field to one layer",
+      "How They Produce Manifests",
+      "Environments and Reuse",
+      "Release Management",
+      "Fitting Into GitOps",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "65": {
+    "url": "https://cloudopsmaster.win/en/blog/building-container-images-best-practices/",
+    "web_sha256": "fc183bf6628f19737ac0135c2a2a867fd2aa3f17571b4108b77b94580d12c676",
+    "local_sha256": "d4cfbfc5e7c75bbf451840091d7a95928d1b924d29ca8e53a82a09b768c24884",
+    "sections": [
+      "Separate what the builder sees from what the application needs",
+      "Start From a Minimal, Pinned Base",
+      "Layer for Cache Efficiency",
+      "Keep Builds Reproducible and Clean",
+      "Make the Image Observable and Honest",
+      "Scan Before You Ship",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "66": {
+    "url": "https://cloudopsmaster.win/en/blog/multi-stage-docker-builds/",
+    "web_sha256": "245c3a6070019539d448193b38a2f316117f42219637e426d1a4579a8fa0affa",
+    "local_sha256": "f060cafec26c8f0408b16cd61dcb5d6acd8aecfbd653825311c8426e1f77406b",
+    "sections": [
+      "Test the runtime contract",
+      "The Core Pattern",
+      "Why It Improves Security",
+      "Advanced Techniques",
+      "Pitfalls to Avoid",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "67": {
+    "url": "https://cloudopsmaster.win/en/blog/from-source-to-running-pod/",
+    "web_sha256": "121bc3b0268ac627d7c02065a3b4473744afb07fea4a678cd2908d89f864da6b",
+    "local_sha256": "050a3de221aa218464781af034285aa48cbd53a3f49c83069b5b47c28ef7c627",
+    "sections": [
+      "Follow one release through four identifiers",
+      "Stage 1: Build and Test",
+      "Stage 2: Image and Registry",
+      "Stage 3: Deploy and Reconcile",
+      "Stage 4: Start and Become Ready",
+      "Where Things Break",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "68": {
+    "url": "https://cloudopsmaster.win/en/blog/configmaps-and-secrets/",
+    "web_sha256": "e978118205739628d8c3ca5606152b00b995927ea3b72d278ee592c67f8daf81",
+    "local_sha256": "1feecbbf225e230da0b644090ffaa9b281a2de0aa0f92f045118ba1de27c5b18",
+    "sections": [
+      "Follow the value into the process",
+      "ConfigMaps: Non-Sensitive Configuration",
+      "Secrets: Sensitive Data",
+      "The Update Problem",
+      "Beyond Built-in Secrets",
+      "Review indirect access",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "69": {
+    "url": "https://cloudopsmaster.win/en/blog/image-tagging-and-supply-chain/",
+    "web_sha256": "b23b09ca9ea2645fed7286e2400ab5711c8537853fdc7ba89ac958b1abae7612",
+    "local_sha256": "2e62e501bf4b11c466df0fd63bda521b46cb62ecc96f8fd01ad9029f2de846af",
+    "sections": [
+      "Separate identification, provenance and trust",
+      "Tags Are Mutable, Digests Are Not",
+      "A Sane Tagging Strategy",
+      "Supply-Chain Integrity",
+      "Keeping It Honest Over Time",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "70": {
+    "url": "https://cloudopsmaster.win/en/blog/helm-release-lifecycle/",
+    "web_sha256": "178d4f37ae77c0a4e0317dbe9e083bdc89605fb78c8f3222aadd35403f2c08fc",
+    "local_sha256": "64baa953f0a7ac2b72c70acb61c1157f77cbb2f7df527faacebd7e20b63e7e3c",
+    "sections": [
+      "Make recovery a versioned part of CI",
+      "Install and Revisions",
+      "Upgrades Done Safely",
+      "Rollback With Confidence",
+      "Hooks and Lifecycle Events",
+      "Cleaning Up",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "71": {
+    "url": "https://cloudopsmaster.win/en/blog/custom-resource-definitions-explained/",
+    "web_sha256": "6ad23b8cf55ee126bb921c66f945e13539fb71b0d2cae107b00706e99f70df38",
+    "local_sha256": "ca0eba8a551426c8a1b6614f1f9b65e1a177f8a42d94f514e6606a86124e4121",
+    "sections": [
+      "Test the old writer against the new contract",
+      "What a CRD actually does",
+      "Schema validation with OpenAPI v3",
+      "Versioning and conversion",
+      "Subresources and printer columns",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "72": {
+    "url": "https://cloudopsmaster.win/en/blog/kubernetes-operator-pattern/",
+    "web_sha256": "3198b444ca6c21181ea8ff2f5032f8146da54a91043c9817afb8fb78199e1da8",
+    "local_sha256": "d88cae19d6bf8ee8a2bb882d12ea5dfbc121f7d9abb95dcef06459b3304706c1",
+    "sections": [
+      "Design for an unknown outcome",
+      "Controllers and reconciliation",
+      "CRD plus controller equals operator",
+      "What operators are good at",
+      "Operational maturity levels",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "73": {
+    "url": "https://cloudopsmaster.win/en/blog/building-your-first-operator/",
+    "web_sha256": "21dc5a63c93cf18028f09cac43bebf4c4b44c93f7f9c306e21c79cf8d773fc18",
+    "local_sha256": "0cdf18b76505dbdd480ecba7c704d0e38a86f562e6adcfd77d285a45a5425692",
+    "sections": [
+      "Make deletion a state you can observe",
+      "Start with the API, not the code",
+      "The anatomy of a reconcile loop",
+      "Owner references and garbage collection",
+      "Idempotency, errors, and backoff",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "CI/CD pipeline implementation"
+    ]
+  },
+  "74": {
+    "url": "https://cloudopsmaster.win/en/blog/testing-apps-on-kubernetes/",
+    "web_sha256": "ee1986da115e965783a5803a71bb9bfd638762a8b566f5ab4216c71cd3f8bb31",
+    "local_sha256": "f41922462248b46248173612a9930f5280964fc6793b13a4d2ffc1910f467c57",
+    "sections": [
+      "Choose the cheapest test that can observe the failure",
+      "The testing pyramid, adapted for Kubernetes",
+      "Validate manifests before you ship them",
+      "Probes and readiness are testable behavior",
+      "Make tests deterministic",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "75": {
+    "url": "https://cloudopsmaster.win/en/blog/integration-testing-in-clusters/",
+    "web_sha256": "f538e2d34ae8cd80b0d667751c948fc6f40a491785124b298225a78ad704f2f0",
+    "local_sha256": "8ac06d1416f5ad4bf23ef5e8701bff10b541d606bbbdce54508294c2040babfa",
+    "sections": [
+      "Test from the client’s actual network position",
+      "Local clusters are your fast feedback loop",
+      "Test the wiring, not just the code",
+      "Managing real dependencies",
+      "Keeping it fast and reliable",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "76": {
+    "url": "https://cloudopsmaster.win/en/blog/e2e-testing-and-ephemeral-environments/",
+    "web_sha256": "6565bde91fb8eae56fc527a717fbc8cebb848e9fd1cc658e4a91f1fe31915d32",
+    "local_sha256": "f08817dfe53d06169df3ef3cfdb3208af28daeeb9ea6b4829014f56e813716d2",
+    "sections": [
+      "Give every external resource an owner and expiry",
+      "Why ephemeral beats shared staging",
+      "Two ways to make environments ephemeral",
+      "Seeding data and handling external dependencies",
+      "Lifecycle and cost control",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "77": {
+    "url": "https://cloudopsmaster.win/en/blog/autoscaling-hpa-vpa-cluster/",
+    "web_sha256": "17190a7c6773171d0d7b6010a51daf29e7b9c9f8582c58087b3a61364685daf7",
+    "local_sha256": "5e2f9ff336f4392bbdf0276e7913f5ec9d5e257769f906ba1ab2f5763371e21e",
+    "sections": [
+      "Find the slowest control loop",
+      "Horizontal Pod Autoscaler (HPA)",
+      "Vertical Pod Autoscaler (VPA)",
+      "Cluster Autoscaler",
+      "Making them cooperate",
+      "Check the metric denominator",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "78": {
+    "url": "https://cloudopsmaster.win/en/blog/resource-requests-and-limits/",
+    "web_sha256": "7c58c0403a3ab05975e19b5c34eb2a420a874ef68f59ac995b29fe41a4026155",
+    "local_sha256": "7008427516bf36b9404c1d63c1e2c73cfad0d33b72b38f36f050d5b8b1a8a6f5",
+    "sections": [
+      "Look for two different forms of pressure",
+      "Requests versus limits",
+      "Quality of Service classes",
+      "The cost of getting it wrong",
+      "Tuning with real data",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  },
+  "79": {
+    "url": "https://cloudopsmaster.win/en/blog/observability-for-k8s-apps/",
+    "web_sha256": "d16273965966202d72a82b40659fed93c09ca43eb2a7bcbba2ba984937eaed63",
+    "local_sha256": "222f7107d50428f0845fb7855c6f1212ac07435166ef5012a627a9cbc188e9d8",
+    "sections": [
+      "Trace the parts you can control",
+      "Logs: the detail layer",
+      "Metrics: the trend layer",
+      "Traces: the causality layer",
+      "Tying it together",
+      "A worked example with RADEA",
+      "Key takeaways",
+      "Further reading",
+      "Kubernetes consulting and EKS operations"
+    ]
+  },
+  "80": {
+    "url": "https://cloudopsmaster.win/en/blog/debugging-workloads-in-production/",
+    "web_sha256": "38a791b29fc5c57af27c10a0871715650a67f4de28e5c6daa9c9136cb2cb95f3",
+    "local_sha256": "eaa62130868b9f13f7b9063296a2400c9ce1a09d5a45e7b65501e8391cbcf1a7",
+    "sections": [
+      "Build an identity-preserving timeline",
+      "Start with the non-intrusive signals",
+      "Common failure patterns and what they mean",
+      "Debug without disturbing the patient",
+      "Protect the blast radius",
+      "A worked example with RADEA",
+      "Before adding a debug container",
+      "Key takeaways",
+      "Further reading",
+      "DevOps consulting for software teams"
+    ]
+  }
+}

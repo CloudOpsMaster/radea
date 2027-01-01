@@ -78,12 +78,15 @@ jobs:
           PYTHONPATH=src python tools/benchmark_runner.py --model offline-neural --output dist/neural-benchmark.json
           PYTHONPATH=src python tools/compare_offline_models.py --output dist/offline-comparison.json
       - run: python -m build --no-isolation
+        env:
+          SOURCE_DATE_EPOCH: "1798761600"
+      - run: python release/normalize.py dist/*.tar.gz
       - run: twine check --strict dist/*.whl dist/*.tar.gz
       - name: Runtime dependency SBOM and checksums
         run: |
           pip-audit --strict --no-deps --disable-pip --require-hashes -r requirements-runtime.lock -f cyclonedx-json -o dist/runtime-dependencies.cdx.json
           cd dist
-          sha256sum *.whl *.tar.gz runtime-dependencies.cdx.json *benchmark.json offline-comparison.json > SHA256SUMS
+          sha256sum -- *.whl *.tar.gz runtime-dependencies.cdx.json *benchmark.json offline-comparison.json > SHA256SUMS
       - name: Smoke test the built wheel outside source
         env:
           RADEA_AUDIT_DIR: ${{ runner.temp }}/radea-smoke-audit

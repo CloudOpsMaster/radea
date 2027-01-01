@@ -1,0 +1,80 @@
+The failed-job fixture reaches a sanitized comment draft through a mocked HTTP transport.
+Mixed build signals leave the cause unresolved instead of selecting one arbitrarily.
+The generated pytest case detects the implementation that violates the supplied expectation.
+Review reports the overwritten value and control flow that can mask a return.
+Each selected GitHub Actions mutation triggers its corresponding CI finding.
+A test that changes outcome is separated from one that fails on every run.
+Timing analysis reports overlap separately from the total feedback interval.
+The breaking commit appears in the appropriate release-note group.
+The observer records the opening and recovery transitions without exposing the payload.
+Rework and rejected cases affect the calculated savings.
+A failed model response cannot remove a destructive action from the plan.
+Each fixture produces the Dockerfile rule corresponding to the edited instruction.
+The diagnostic result includes symptom categories without copying event messages.
+The recommendation follows the observed percentiles even when the mean suggests a smaller allocation.
+The refactored values keys render successfully with the real Helm executable.
+Refresh-only drift remains distinguishable from the proposed infrastructure edits.
+The report preserves separate cost deltas by dimension and currency.
+Counts describe only the retained log window and evidence remains available.
+The anomaly calculation uses recent readings and the configured minimum threshold.
+Insufficient samples hold the rollout. A failing sample set produces a rollback recommendation without invoking a controller.
+Translation preserves the job dependency graph when compared with the source.
+The dependency cycle is detected and unsupported constructs block translation.
+The gate identifies missing or mismatched repository revisions.
+The graph includes literal local calls and excludes paths outside the root without executing scripts.
+Answers identify the cited passages so an engineer can verify the result.
+Dependencies survive translation and unsupported jobs require manual work.
+The most specific route wins and the fallback remains available after reversal.
+Inventory drift is reported without revealing configuration contents.
+Only completed cutover steps are reversed when the switch fails.
+Rejected work and correction time remain visible in the decision record.
+Allow and deny outcomes are produced with model access disabled.
+A clipped multiline key does not appear in the retained log.
+A named resource grant is confined to the specified namespace and object.
+The review rejects mismatched registry, identity or artifact evidence.
+The threat review distinguishes documented controls from unverified assumptions.
+The child process cannot read unrelated provider credentials.
+The dependency path identifies the affected component by package URL.
+The gate remains pending while any consumer lacks verification.
+The offline result preserves the structured policy facts from the plan.
+A fabricated quotation is rejected against the submitted evidence.
+The scaffold includes a service catalog descriptor with ownership information.
+Only opted-in unanswered requests enter the follow-up record.
+The postmortem review checks the draft digest and human evidence together.
+Capture requests remain in the target scope and omit event messages.
+The adoption report retains rejected cases and the cost of rework.
+The accepted draft carries validated evidence and origin metadata.
+Untrusted context remains separate from the selected prompt template.
+An injected client cannot bypass service-level response validation.
+The starter fails its readiness check and a corrected submission passes.
+The pilot calculation includes the cost of unsuccessful attempts.
+The reference progressive delivery objects pass the relevant structural checks.
+The readiness and rollout mutations raise K8S001, K8S015 and K8S016 respectively.
+The blue-green fixture recognizes manual promotion as a valid control.
+The gate emits distinct hold, promote and rollback outcomes for the supplied samples.
+The complete bundle is checked before any application attempt.
+A missing readiness probe and a delayed liveness probe without startup protection trigger separate findings.
+The comparison deployment passes the static rules. It does not demonstrate availability under traffic.
+The local rehearsal probes the route and restores the prior target.
+The workload plan distinguishes controller types and flags conflicting assumptions.
+Group overrides and stable cohort assignment survive repeat evaluation.
+The reference chart passes the configured chart-level rules.
+Mutating a chart default triggers the matching chart rule.
+Only the affected environment is reported by the values matrix.
+Both renderers produce comparable manifests for the intended override.
+Container mutations trigger the expected build or runtime policy findings.
+The permitted Dockerfile patterns remain free of the corresponding false positives.
+The signed-image check verifies artifact bytes and signer identity.
+Reloadable mounts do not mask stale subPath or environment references.
+An unapproved artifact source is rejected even if the package name matches.
+Helm lint and rendering catch an invalid values override before deployment.
+Invalid resource kinds and ambiguous objects fail locally before server submission.
+After a timed-out create that already succeeded, the next sync adopts the owned ConfigMap. A later drift repair preserves unrelated data and a final sync writes nothing.
+A foreign namespace or controller identity prevents replacement. A deleting parent or child prevents writes.
+The local smoke test distinguishes healthy and failing HTTP responses without exposing response bodies.
+The simulated rollout and loopback HTTP check distinguish upstream health from application failure. Cluster DNS and CNI still require a separate integration test.
+Cleanup requires exact ownership plus UID and resource-version preconditions.
+The selected mutations trigger autoscaling rules K8S025 through K8S027.
+A burst remains visible in sizing analysis despite a low average.
+Signals with matching identifiers correlate across the trace, error log and exemplar.
+The proposed patch checks the target pod identity and avoids copying existing payloads.

@@ -1,0 +1,80 @@
+failed_job_to|An unsafe CI suggestion could cross the approval boundary|Keep the sanitized comment in draft and require a maintainer decision
+mixed_signals|Two plausible build failures compete for the same incident|Verify both signatures against the original failing stage before retrying
+test_scaffold_runs|A generated test accepts an incorrect result|Define the expected output explicitly and run the test against a broken implementation
+code_review_flags|Cleanup overrides the value returned to a caller|Remove the return from finally and add a behavior test
+github_rule_fires|A dependency update changes workflow trust|Pin actions and split privileged work from untrusted checkout
+mixed_outcomes|Intermittent test failures obscure persistent regressions|Compare repeated JUnit runs before isolating a test
+ci_timing_reports|Parallel jobs inflate reported feedback time|Use wall-clock overlap and investigate the slowest dependency
+groups_commits|Breaking changes disappear from release notes|Group commits and review the breaking section before publishing
+ci_observe_emits|Repeated log alerts continue after recovery|Track transitions and omit raw log content
+pilot_report|Unverified drafts overstate engineering time saved|Count rejected outputs and review effort
+destroy_survives|A model omits a destructive Terraform action|Block the plan until the resource owner approves replacement
+dockerfile_review:rule_fires|Image defaults permit an unsafe runtime|Use a fixed base and an unprivileged final user
+k8s_health_reports|On-call engineers receive noisy raw event messages|Inspect structured symptoms before escalating to live diagnostics
+recommendation_is|Allocation decisions use an average that hides demand|Compare percentile recommendations against peak requirements
+helm_matrix_validates|Renaming a values key breaks one environment|Render both key layouts and migrate every override
+terraform_refresh|Planned changes obscure unexpected infrastructure drift|Separate refresh drift from proposed resource edits
+cost_report_compares|A cost comparison combines different currencies|Group by currency and service before assigning ownership
+triage_counts|Incident totals include events outside the retained window|Limit conclusions to the retained evidence
+metric_anomalies_uses|A latency spike is hidden by older readings|Compare recent samples with a baseline and minimum floor
+canary_gate_distinguishes|An automated controller wants to act on insufficient samples|Hold traffic and require an operator to authorize recovery
+translate_then|A CI migration drops a required dependency|Restore the missing dependency and compare the graphs
+pipeline_cycle|A legacy job graph cannot be scheduled|Break cycles and review unsupported jobs manually
+repository_contract|A client consumes an incompatible service revision|Pin matching contract revisions in both repositories
+shell_graph|An imported helper escapes the script inventory|Restrict sourcing to reviewed files under the root
+docs_answer|Stale runbooks produce an unsupported answer|Require citations and replace obsolete passages
+translate_github|A translation silently loses a platform feature|Resolve unsupported jobs before enabling the destination
+migration_route|A new endpoint captures legacy paths|Prefer the specific route and retain an explicit fallback
+rebuild_check|A rebuilt server diverges from inventory|Reconcile the declared configuration digest before promotion
+cutover_simulation|Traffic moves before a dependency is ready|Reverse completed steps and rehearse the switch again
+pilot_report|Modernization effort exceeds verified savings|Pause expansion until measured savings exceed rework
+allow_deny_policy|An advisory draft conflicts with a policy decision|Enforce the deterministic decision independently
+multiline_key|A truncated log contains a private key fragment|Sanitize before clipping and rotate exposed material
+rbac_access|A staging permission is mistaken for production access|Constrain the binding and verify each namespace individually
+dependency_review|A familiar package comes from an unexpected registry|Require the approved registry and artifact identity
+threat_review|A service change omits an important trust boundary|Record the missing STRIDE control and its evidence
+real_subprocess_adapter|A helper process inherits unrelated provider credentials|Use an explicit environment allowlist
+sbom_review|An advisory is attributed to the wrong component|Resolve its package URL and inspect the dependency path
+secret_migration_tracks|A consumer still depends on an old credential|Verify every consumer before revocation
+offline_plan|A policy decision loses facts during summarization|Evaluate structured changes before rendering the draft
+fabricated_quote|Generated evidence cites a nonexistent log line|Reject unsupported claims and request exact references
+service_scaffold|New services lack an ownership record|Generate and review the catalog descriptor
+helpdesk_tracks|Unanswered internal questions become unapproved records|Require opt-in before retaining the question
+postmortem_review|An incident draft changes after sign-off|Repeat review against the updated digest
+k8s_capture|A diagnostic bundle exposes unrelated workloads|Scope reads to the incident namespace and remove event payloads
+pilot_report|A pilot ignores time spent correcting drafts|Compare accepted output with total intervention cost
+valid_evidence_contract|An explanation lacks a verifiable reference|Require validated metadata before acting
+prompt_prepare|An untrusted incident log changes the requested action|Separate the selected template from input context
+injected_model|Delegating a decision bypasses a review boundary|Retain validation and the accountable engineer
+readiness_exercise|A trainee confuses a symptom with evidence|Compare the starter submission with the corrected exercise
+pilot_report|A productivity claim ignores failed attempts|Publish the accepted sample and rejected effort together
+well_configured_progressive|A team needs a safe baseline for progressive delivery|Compare the proposed strategy with a validated control
+k8s_review:rule_fires|Rolling replacement can reduce available replicas|Review surge and unavailability limits before rollout
+blue_green|A traffic switch lacks deliberate promotion|Keep manual promotion and verify the alternate service
+canary_gate_distinguishes|A candidate produces failures during a small rollout|Stop promotion and evaluate rollback with sufficient observations
+gitops_bundle|A mixed Git revision contains an invalid object|Validate the whole bundle before applying any resource
+k8s_review:rule_fires|A health check sends traffic to an unready pod|Separate startup, readiness and liveness criteria
+clean_manifest|A rollout lacks a known healthy comparison|Compare availability and probe settings with the reference deployment
+rehearsal_checks|A rollback plan has no tested restoration path|Probe the restored route before ending the rehearsal
+workload_plan|Two controllers claim incompatible workload behavior|Choose ownership that fits identity and storage needs
+feature_flag_respects|A cohort receives an unintended feature|Apply group overrides and verify assignments
+clean_chart|A new service lacks a working chart baseline|Compare the chart structure with the clean fixture
+chart_rule_fires|An unsafe chart default reaches every installation|Fix the source template and render it again
+helm_matrix_reports|An override breaks only the production profile|Compare every profile before merging the override
+helm_kustomize|Two renderers produce different deployment objects|Review normalized manifest differences before migration
+dockerfile_review:rule_fires|A container build exposes insecure defaults|Correct the build inputs and final user
+dockerfile_review:safe_patterns|An intermediate stage is confused with the runtime image|Inspect the final stage and copy only the required artifacts
+signed_image_checks|The running image differs from the signed artifact|Verify signer and bytes against the deployment digest
+reloadable_config|A mounted update leaves environment variables stale|Restart consumers of environment variables and subPath mounts
+dependency_review|A mutable dependency weakens release provenance|Bind approved versions to verified artifact identities
+helm_review_lints|Invalid values threaten the next Helm upgrade|Lint and render before upgrade and rehearse rollback
+crd_validate_rejects|An ambiguous resource enters the CRD validation path|Validate scope and resource kind before server dry-run
+unknown_create_outcome|A successful create times out before the controller receives confirmation|Read the owned resource again before retrying creation
+operator_preserves|A conflicting or terminating ConfigMap occupies the child name|Verify namespace, owner identity and deletion state before writing
+smoke_gates|A smoke check returns an unexpected response|Check status and keep response bodies private
+smoke_gates|A successful rollout masks an unhealthy downstream route|Probe from the intended client namespace and compare HTTP and JSON results
+preview_down|Cleanup could remove another team’s environment|Require exact ownership and resource preconditions
+k8s_review:rule_fires|An autoscaler targets an incompatible workload|Validate the target and CPU request before a load test
+burst_is|Low average usage conceals a burst|Review peaks before lowering memory limits
+telemetry_review_correlates|Logs cannot be linked to a failing request|Match trace and exemplar identifiers across the signals
+debug_patch|A live debug plan targets a replaced pod|Check the UID and require separate approval for the patch

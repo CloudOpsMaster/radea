@@ -1,10 +1,23 @@
 # RADEA — Reliable AI-Driven Engineering Automation
 
+**Release candidate 1.0.0rc2.** [Install and verify](docs/RC.md) · [80 practice cases](docs/traceability.md) · [Security and test results](docs/security-review.md) · [CLI reference](docs/cli-reference.md)
+
+### Run a review in one command
+
+From a trusted checkout or extracted Linux bundle with CPython 3.11 and venv available, run
+
+```sh
+./review /path/to/your/checkout
+```
+
+The bundle installs hashed wheels in a temporary environment without contacting a package index. A source checkout downloads the pinned wheels from PyPI. No Kubernetes, account or model key is required. Exit 0 means the selected threshold was not reached, 2 indicates a blocking finding and 1 indicates incomplete review or invalid input. Treat all other nonzero exits as errors. Try `./review examples/docker` for a deliberately failing fixture. For report-only mode use `REVIEW_THRESHOLD=never ./review examples/docker`.
+
+[Walk through the release decision](docs/showcase.md) · [Review the article register](docs/article-review.md) · [Prepared-runner templates](ci/offline)
+
 Offline by default. Review every draft.
 
 RADEA is a Python CLI for CI failure analysis, Terraform review and incident log
-summaries. It drafts recommendations; it does not execute suggested commands or
-apply infrastructure changes. Rules run locally by default, without a GPU, model
+summaries. Draft analysis never executes model suggestions. Explicit operator and lab commands can change infrastructure. Use a sandbox. Rules run locally by default, without a GPU, model
 server, API key or inference network request. Cloud models are an explicit opt-in.
 
 Beyond the three analysis commands, RADEA ships deterministic reviews that never use a model:
@@ -13,6 +26,51 @@ tests, right-sizing and changelog drafts. See [deterministic reviews](docs/stati
 
 Run the [hands-on demo](docs/demo.md) locally or open **Actions → RADEA Demo**
 to explore failure triage, release gates and incident review with downloadable evidence.
+
+## GitHub Actions
+
+On an Ubuntu runner with Python 3.10+ and venv, add one step after checkout:
+
+```yaml
+- uses: CloudOpsMaster/radea@v1
+```
+
+Use a read-only job. This example stops subsequent steps on high findings:
+
+```yaml
+name: Review
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: CloudOpsMaster/radea@v1
+        with:
+          fail-on: high
+```
+
+| Input | Default | Options |
+|---|---|---|
+| `checks` | `auto` | All supported checks or a comma-separated subset such as `ci,docker`. Choices are `ci`, `docker`, `terraform`, `kubernetes` (includes Helm chart sources), `helm` (same check), `code` (Python) and `tests`. |
+| `fail-on` | `never` | `never` reports findings without failing. `high`, `medium` and `low` fail at or above that severity. |
+
+Read **Actions → run → Summary** for counts, skipped inputs and up to 50 findings.
+The action examines the current checkout, including generated files present at
+that step. Run it before builds. Each check collects up to 500 candidate files
+of up to 8 MiB each. Review skips separately. The Helm check does not render charts.
+An empty workspace, invalid options or installation errors fail the step.
+A severity gate also fails if no supported files were reviewed across all checks.
+
+The action installs hash-locked wheels from PyPI in a temporary environment.
+It needs no model, cloud credentials or write permissions. Pin the action to
+a reviewed full commit SHA for reproducible builds. To use the vendored copy
+instead, extract the local action bundle into your repository root, commit
+`.github/actions/.radea-action/` and use `- uses: ./.github/actions/.radea-action`.
 
 ## Install
 

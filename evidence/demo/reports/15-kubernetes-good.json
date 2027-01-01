@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "command": "k8s-review",
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "static-v1",
+  "draft": false,
+  "summary": {
+    "files": 1,
+    "findings": 0,
+    "by_severity": {
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "truncated": false
+  },
+  "findings": [],
+  "sources": [
+    {
+      "path": "examples/k8s/good.yaml",
+      "sha256": "11a7b525d18f8e974b4e196a3e3732b7f8504d2ee3801a8a1941a59fade07dae",
+      "lines": 63,
+      "bytes": 1878
+    }
+  ],
+  "skipped": [],
+  "limitations": "Static rules over the files given. Helm templates must be rendered first (helm template); chart source gets chart-level checks only. No cluster state, admission policy or runtime behaviour is considered, and no findings does not prove the workload is safe."
+}

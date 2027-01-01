@@ -1,0 +1,73 @@
+{
+  "summary": "Local checks only: plan deletion signals and literal IAM wildcards. No findings does not mean the configuration is secure.",
+  "findings": [
+    {
+      "title": "Destructive plan action",
+      "severity": "high",
+      "description": "Plan includes deletion; review the policy gate.",
+      "resource": "aws_db_instance.production",
+      "evidence_ids": [
+        "plan:/resource_changes/0/change/actions"
+      ]
+    }
+  ],
+  "analysis_origin": "deterministic_rules",
+  "analysis_version": "offline-rules-v1",
+  "schema_version": "1.0",
+  "command": "iac-review",
+  "draft": true,
+  "verified": false,
+  "evidence_verified": true,
+  "provenance": {
+    "request_id": "f10b2325-2a9d-46c8-b843-e9cacbd7fdde",
+    "transport": "local_rules",
+    "provider": "offline",
+    "model": "offline",
+    "prompt_sha256": "3166a5d4cbb2ba31d53e780ed892404d63bef7fc5b39564c37fd4adbce6bb453",
+    "input_sha256": "933622a96687a7abbfc078dde014fcf1d8b7c4289cb17216ffea90b70efb808d",
+    "incomplete": false
+  },
+  "sources": [
+    {
+      "id": "plan",
+      "name": "terraform-plan",
+      "sha256": "76088fe823a4bcfb6b60f0729d458d03aef2e07aa55a5275da76ab5950d9d47a",
+      "omitted_resources": 0
+    }
+  ],
+  "evidence": {
+    "plan:/resource_changes/0/change/actions": "{\"actions\": [\"delete\"], \"resource\": \"aws_db_instance.production\"}"
+  },
+  "sanitizer": {
+    "redactions": 0
+  },
+  "warnings": [],
+  "local_policy_findings": [],
+  "deterministic": {
+    "status": "complete",
+    "sha256": "76088fe823a4bcfb6b60f0729d458d03aef2e07aa55a5275da76ab5950d9d47a",
+    "resources": [
+      {
+        "resource": "aws_db_instance.production",
+        "actions": [
+          "delete"
+        ]
+      }
+    ],
+    "destructive_actions": [
+      {
+        "resource": "aws_db_instance.production",
+        "action": "destroy",
+        "origin": "terraform_plan"
+      }
+    ],
+    "unknown_values_present": false
+  },
+  "destructive_actions": [
+    {
+      "resource": "aws_db_instance.production",
+      "action": "destroy",
+      "origin": "terraform_plan"
+    }
+  ]
+}

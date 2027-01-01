@@ -1,0 +1,3 @@
+steps:
+  - script: /opt/radea/review .
+    displayName: RADEA offline review

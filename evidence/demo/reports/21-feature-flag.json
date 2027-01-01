@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "command": "flag-evaluate",
+  "enabled": true,
+  "reason": "in_rollout",
+  "variant": "new"
+}

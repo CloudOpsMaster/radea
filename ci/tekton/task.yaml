@@ -1,0 +1,19 @@
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: radea
+spec:
+  workspaces:
+    - name: source
+      readOnly: true
+  steps:
+    - name: review
+      image: radea:1.0.0rc2
+      imagePullPolicy: Never
+      args: ["k8s-review", "$(workspaces.source.path)/manifests", "--output", "json", "--fail-on", "high"]
+      securityContext:
+        runAsNonRoot: true
+        allowPrivilegeEscalation: false
+        readOnlyRootFilesystem: true
+        capabilities: {drop: ["ALL"]}
+        seccompProfile: {type: RuntimeDefault}

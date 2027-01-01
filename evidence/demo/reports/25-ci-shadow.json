@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "command": "ci-shadow",
+  "sources": {
+    "baseline": {
+      "path": "./evidence/demo/inputs/baseline.xml",
+      "sha256": "247c3bc3f8f6eecd213667546b045fd67db9b4c805b06bc46accfb00ef4061d1",
+      "lines": 1,
+      "bytes": 50
+    },
+    "candidate": {
+      "path": "./evidence/demo/inputs/candidate.xml",
+      "sha256": "728434b6aecb0eb42e7721edf42e1246c580cd51c01b7b7c202a0b2515b52557",
+      "lines": 1,
+      "bytes": 70
+    }
+  },
+  "baseline_tests": 1,
+  "candidate_tests": 1,
+  "changes": [
+    {
+      "test": "checkout",
+      "baseline": "pass",
+      "candidate": "fail"
+    }
+  ]
+}

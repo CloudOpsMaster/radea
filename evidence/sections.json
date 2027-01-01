@@ -1,0 +1,5429 @@
+[
+  {
+    "article": "01",
+    "lines": [
+      16,
+      34
+    ],
+    "section": "Draw the permission boundary at the handoff",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "01",
+    "lines": [
+      35,
+      46
+    ],
+    "section": "Where AI helps",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "01",
+    "lines": [
+      47,
+      54
+    ],
+    "section": "Where AI hurts (if you trust it blindly)",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "01",
+    "lines": [
+      55,
+      64
+    ],
+    "section": "A workflow that actually works",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "01",
+    "lines": [
+      65,
+      70
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "01",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "02",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Separate a failed request from a missing package",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why builds fail in predictable ways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      35,
+      46
+    ],
+    "section": "A workflow you can actually repeat",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      47,
+      55
+    ],
+    "section": "Prompting that produces useful answers",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      56,
+      63
+    ],
+    "section": "Guardrails that keep you honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      64,
+      70
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "02",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "03",
+    "lines": [
+      16,
+      32
+    ],
+    "section": "Make the test fail on purpose",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "03",
+    "lines": [
+      33,
+      43
+    ],
+    "section": "Where AI genuinely accelerates testing",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "03",
+    "lines": [
+      44,
+      56
+    ],
+    "section": "The assertion problem",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "03",
+    "lines": [
+      57,
+      62
+    ],
+    "section": "Fitting generation into the pipeline",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "03",
+    "lines": [
+      63,
+      71
+    ],
+    "section": "Maintenance: the part people forget",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "03",
+    "lines": [
+      72,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "03",
+    "lines": [
+      79,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "04",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Build a small reference set",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "What AI reviewers are actually good at",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      37,
+      47
+    ],
+    "section": "What it cannot do",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      48,
+      53
+    ],
+    "section": "A two-layer review model",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      54,
+      62
+    ],
+    "section": "Keeping the noise down",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      63,
+      66
+    ],
+    "section": "Culture first",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      67,
+      70
+    ],
+    "section": "A review bot reads untrusted input",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      71,
+      77
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "04",
+    "lines": [
+      78,
+      85
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "05",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Review the effective token per job",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "05",
+    "lines": [
+      31,
+      41
+    ],
+    "section": "Why pipeline YAML is deceptively hard",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      42,
+      50
+    ],
+    "section": "Productive patterns",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      51,
+      59
+    ],
+    "section": "Where it goes wrong",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      60,
+      70
+    ],
+    "section": "Keeping control",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      71,
+      74
+    ],
+    "section": "Review the workflow diff",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      75,
+      81
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "05",
+    "lines": [
+      82,
+      89
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "06",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Isolate order, load and time",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "06",
+    "lines": [
+      24,
+      35
+    ],
+    "section": "The anatomy of flakiness",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "06",
+    "lines": [
+      36,
+      44
+    ],
+    "section": "Letting AI read the pattern, not the run",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "06",
+    "lines": [
+      45,
+      53
+    ],
+    "section": "Fixing causes, not symptoms",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "06",
+    "lines": [
+      54,
+      61
+    ],
+    "section": "Preventing the next generation of flaky tests",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "06",
+    "lines": [
+      62,
+      68
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "06",
+    "lines": [
+      69,
+      76
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "07",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Trace the critical path",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "07",
+    "lines": [
+      30,
+      39
+    ],
+    "section": "Measure before you optimise",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "07",
+    "lines": [
+      40,
+      48
+    ],
+    "section": "Compressing execution time",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "07",
+    "lines": [
+      49,
+      59
+    ],
+    "section": "Compressing time-to-diagnosis",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "07",
+    "lines": [
+      60,
+      68
+    ],
+    "section": "Avoiding false economy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "07",
+    "lines": [
+      69,
+      75
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "07",
+    "lines": [
+      76,
+      83
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "08",
+    "lines": [
+      16,
+      32
+    ],
+    "section": "Build a release ledger",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "08",
+    "lines": [
+      33,
+      43
+    ],
+    "section": "Garbage in, garbage out",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "08",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "Two audiences, two documents",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "08",
+    "lines": [
+      53,
+      61
+    ],
+    "section": "Accuracy and the review gate",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "08",
+    "lines": [
+      62,
+      72
+    ],
+    "section": "Making it a pipeline step",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "08",
+    "lines": [
+      73,
+      79
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "08",
+    "lines": [
+      80,
+      87
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "09",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Give the model a correlation key",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "09",
+    "lines": [
+      30,
+      39
+    ],
+    "section": "Logs are telemetry, not just evidence",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "09",
+    "lines": [
+      40,
+      48
+    ],
+    "section": "What AI can extract",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "09",
+    "lines": [
+      49,
+      57
+    ],
+    "section": "Designing the observability loop",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "09",
+    "lines": [
+      58,
+      66
+    ],
+    "section": "The honest limitations",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "09",
+    "lines": [
+      67,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "09",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "10",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Measure delivery and rework together",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "10",
+    "lines": [
+      26,
+      34
+    ],
+    "section": "Build an honest baseline",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "10",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Count the full cost",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "10",
+    "lines": [
+      46,
+      54
+    ],
+    "section": "Blend quantitative and qualitative",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "10",
+    "lines": [
+      55,
+      61
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "10",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "11",
+    "lines": [
+      16,
+      33
+    ],
+    "section": "Test the contract before provisioning",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "11",
+    "lines": [
+      34,
+      45
+    ],
+    "section": "Where AI genuinely helps",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "11",
+    "lines": [
+      46,
+      56
+    ],
+    "section": "Where AI needs a leash",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "11",
+    "lines": [
+      57,
+      62
+    ],
+    "section": "A practical workflow",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "11",
+    "lines": [
+      63,
+      70
+    ],
+    "section": "Guardrails that make it safe",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "11",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "11",
+    "lines": [
+      79,
+      87
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "12",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Follow the secret through the build",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "12",
+    "lines": [
+      30,
+      42
+    ],
+    "section": "What a good AI audit catches",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "12",
+    "lines": [
+      43,
+      53
+    ],
+    "section": "AI plus deterministic scanners",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "12",
+    "lines": [
+      54,
+      57
+    ],
+    "section": "An audit pipeline",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "12",
+    "lines": [
+      58,
+      65
+    ],
+    "section": "Prompting for security, not just syntax",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "12",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "12",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "13",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Read the last termination first",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "13",
+    "lines": [
+      31,
+      42
+    ],
+    "section": "The classic failure modes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "13",
+    "lines": [
+      43,
+      53
+    ],
+    "section": "What to feed the model",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "13",
+    "lines": [
+      54,
+      57
+    ],
+    "section": "A debugging loop",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "13",
+    "lines": [
+      58,
+      64
+    ],
+    "section": "Keeping it honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "13",
+    "lines": [
+      65,
+      72
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "13",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "14",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Model the feedback loop",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "14",
+    "lines": [
+      32,
+      42
+    ],
+    "section": "Why right-sizing is hard by hand",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "14",
+    "lines": [
+      43,
+      53
+    ],
+    "section": "What AI brings",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "14",
+    "lines": [
+      54,
+      57
+    ],
+    "section": "A right-sizing cycle",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "14",
+    "lines": [
+      58,
+      65
+    ],
+    "section": "Avoiding the traps",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "14",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "14",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "15",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Preserve meaningful zero values",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "15",
+    "lines": [
+      31,
+      42
+    ],
+    "section": "Common chart smells",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "15",
+    "lines": [
+      43,
+      54
+    ],
+    "section": "How AI speeds the cleanup",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "15",
+    "lines": [
+      55,
+      58
+    ],
+    "section": "Verify by rendering, not by trust",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "15",
+    "lines": [
+      59,
+      66
+    ],
+    "section": "Practical guardrails",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "15",
+    "lines": [
+      67,
+      74
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "15",
+    "lines": [
+      75,
+      84
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "16",
+    "lines": [
+      16,
+      34
+    ],
+    "section": "Review identity before reviewing syntax",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "16",
+    "lines": [
+      35,
+      46
+    ],
+    "section": "Where AI helps at scale",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "16",
+    "lines": [
+      47,
+      58
+    ],
+    "section": "Where AI hurts",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "16",
+    "lines": [
+      59,
+      62
+    ],
+    "section": "A safe operating model",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "16",
+    "lines": [
+      63,
+      70
+    ],
+    "section": "Scaling guardrails",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "16",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "16",
+    "lines": [
+      79,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "17",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Choose a denominator customers recognize",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "17",
+    "lines": [
+      24,
+      35
+    ],
+    "section": "Where the money leaks",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "17",
+    "lines": [
+      36,
+      47
+    ],
+    "section": "How AI turns data into decisions",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "17",
+    "lines": [
+      48,
+      51
+    ],
+    "section": "A FinOps loop with AI",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "17",
+    "lines": [
+      52,
+      59
+    ],
+    "section": "Guardrails for cost automation",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "17",
+    "lines": [
+      60,
+      67
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "17",
+    "lines": [
+      68,
+      75
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "18",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Preserve rare evidence during aggregation",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      24,
+      35
+    ],
+    "section": "The log overload problem",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      36,
+      47
+    ],
+    "section": "What AI adds on top of logs",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      48,
+      51
+    ],
+    "section": "From volume to insight",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      52,
+      59
+    ],
+    "section": "Keeping AIOps trustworthy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      60,
+      67
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "18",
+    "lines": [
+      68,
+      75
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "19",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Separate an unusual signal from a user problem",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "19",
+    "lines": [
+      32,
+      43
+    ],
+    "section": "Why static thresholds fall short",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "19",
+    "lines": [
+      44,
+      55
+    ],
+    "section": "What AI-assisted detection offers",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "19",
+    "lines": [
+      56,
+      59
+    ],
+    "section": "A pragmatic detection flow",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "19",
+    "lines": [
+      60,
+      67
+    ],
+    "section": "Starting small and safe",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "19",
+    "lines": [
+      68,
+      75
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "19",
+    "lines": [
+      76,
+      83
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "20",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Give the repair a budget",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "20",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "What's real today",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "20",
+    "lines": [
+      35,
+      46
+    ],
+    "section": "Where the hype outruns reality",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "20",
+    "lines": [
+      47,
+      52
+    ],
+    "section": "A tiered autonomy model",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "20",
+    "lines": [
+      53,
+      60
+    ],
+    "section": "Building trust incrementally",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "20",
+    "lines": [
+      61,
+      68
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "20",
+    "lines": [
+      69,
+      76
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "21",
+    "lines": [
+      16,
+      34
+    ],
+    "section": "Compare the decisions each runner made",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "21",
+    "lines": [
+      35,
+      46
+    ],
+    "section": "Inventory before you translate",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      47,
+      52
+    ],
+    "section": "Translate semantics, not syntax",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      53,
+      62
+    ],
+    "section": "Run both platforms in parallel",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      63,
+      66
+    ],
+    "section": "Which migration tasks to delegate",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      67,
+      80
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      81,
+      88
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "21",
+    "lines": [
+      89,
+      97
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "22",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Treat the warm machine as a test fixture",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "Start with a narrated walkthrough",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      34,
+      39
+    ],
+    "section": "Rebuild the dependency graph",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      40,
+      47
+    ],
+    "section": "Capture behavior with characterization tests",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      48,
+      57
+    ],
+    "section": "Keep the human in the loop",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      58,
+      63
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      64,
+      71
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "22",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "23",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Run a change across an ownership boundary",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "23",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "The classic tradeoffs still apply",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "23",
+    "lines": [
+      34,
+      43
+    ],
+    "section": "How AI changes the context equation",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "23",
+    "lines": [
+      44,
+      54
+    ],
+    "section": "Make your repo AI-legible either way",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "23",
+    "lines": [
+      55,
+      58
+    ],
+    "section": "Decide on evidence, not fashion",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "23",
+    "lines": [
+      59,
+      64
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "23",
+    "lines": [
+      65,
+      72
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "23",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "24",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Test the argument list itself",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "24",
+    "lines": [
+      32,
+      43
+    ],
+    "section": "Let AI find the latent bugs first",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      44,
+      49
+    ],
+    "section": "Modernize incrementally, not wholesale",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      50,
+      59
+    ],
+    "section": "Test before and after",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      60,
+      70
+    ],
+    "section": "Guard the dangerous edges",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      71,
+      76
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      77,
+      84
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "24",
+    "lines": [
+      85,
+      92
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "25",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Turn the most fragile paragraph into a test",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "Generate docs from the work, not in a vacuum",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      34,
+      41
+    ],
+    "section": "Verify, because confident docs are dangerous",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      42,
+      51
+    ],
+    "section": "Keep docs close to the code",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      52,
+      61
+    ],
+    "section": "Make it continuous",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "25",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "26",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Translate the truth table first",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "Understand the defaults, not just the keys",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      34,
+      39
+    ],
+    "section": "Translate, then diff semantics",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      40,
+      48
+    ],
+    "section": "Keep a reversible path",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      49,
+      52
+    ],
+    "section": "Where AI earns its place",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      53,
+      62
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      63,
+      70
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "26",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "27",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Start with one read path",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "Map the seams before you cut",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "27",
+    "lines": [
+      34,
+      39
+    ],
+    "section": "Put a facade in front",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      40,
+      49
+    ],
+    "section": "Keep the two systems honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      50,
+      57
+    ],
+    "section": "Retire deliberately",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      58,
+      63
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      64,
+      71
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "27",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "28",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Rebuild a disposable twin",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why snowflakes are so dangerous",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      35,
+      44
+    ],
+    "section": "Reconstruct the state with AI's help",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      45,
+      54
+    ],
+    "section": "Prove reproducibility by rebuilding",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      55,
+      64
+    ],
+    "section": "Keep it from refreezing",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      65,
+      74
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      75,
+      82
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "28",
+    "lines": [
+      83,
+      90
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "29",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Rehearse the last write before switching traffic",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      24,
+      33
+    ],
+    "section": "Choose a strategy that allows retreat",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      34,
+      39
+    ],
+    "section": "Plan the sequence and the rollback together",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      40,
+      50
+    ],
+    "section": "Rehearse before the real thing",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      51,
+      60
+    ],
+    "section": "Watch the right signals",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      61,
+      70
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "29",
+    "lines": [
+      79,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "30",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Put a price on waiting",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Ask what problem you are actually solving",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      35,
+      40
+    ],
+    "section": "Weigh the cost against the benefit honestly",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      41,
+      50
+    ],
+    "section": "Respect Chesterton's fence",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      51,
+      60
+    ],
+    "section": "Prefer the smallest intervention",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      61,
+      68
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "30",
+    "lines": [
+      69,
+      76
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "31",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Connect each gate to the artifact",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "31",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why \"shift left\" stalls in practice",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "31",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Where AI genuinely helps",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "31",
+    "lines": [
+      46,
+      51
+    ],
+    "section": "Keep humans on the decisions that matter",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "31",
+    "lines": [
+      52,
+      58
+    ],
+    "section": "Rolling it out without a big-bang rewrite",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "31",
+    "lines": [
+      59,
+      68
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "31",
+    "lines": [
+      69,
+      75
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "31",
+    "lines": [
+      76,
+      83
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "32",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Practice the first ten minutes of a disclosure",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "32",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "What actually leaks into prompts",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "32",
+    "lines": [
+      37,
+      42
+    ],
+    "section": "A redaction-first workflow",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "32",
+    "lines": [
+      43,
+      49
+    ],
+    "section": "Make the safe path automatic",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "32",
+    "lines": [
+      50,
+      60
+    ],
+    "section": "When something slips through",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "32",
+    "lines": [
+      61,
+      64
+    ],
+    "section": "Test the redaction boundary",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "32",
+    "lines": [
+      65,
+      71
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "32",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "33",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Review the permissions in combination",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "33",
+    "lines": [
+      32,
+      42
+    ],
+    "section": "How generated access rules go wrong",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "33",
+    "lines": [
+      43,
+      52
+    ],
+    "section": "A least-privilege review checklist",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "33",
+    "lines": [
+      53,
+      63
+    ],
+    "section": "Make review repeatable, not heroic",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "33",
+    "lines": [
+      64,
+      73
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "33",
+    "lines": [
+      74,
+      80
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "33",
+    "lines": [
+      81,
+      88
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "34",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Record the chain of identity",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "34",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "The new shape of supply-chain risk",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Where AI helps triage risk",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      46,
+      49
+    ],
+    "section": "The risk AI itself introduces",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      50,
+      57
+    ],
+    "section": "Controls that scale",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      58,
+      67
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      68,
+      74
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "34",
+    "lines": [
+      75,
+      82
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "35",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Trace one document from retrieval to reply",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "35",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why threat modeling gets skipped",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "35",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Using AI to widen the threat search",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "35",
+    "lines": [
+      46,
+      54
+    ],
+    "section": "Humans own the decisions",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "35",
+    "lines": [
+      55,
+      58
+    ],
+    "section": "Keeping the model alive",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "35",
+    "lines": [
+      59,
+      65
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "35",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "36",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Separate the tools by consequence",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "36",
+    "lines": [
+      32,
+      42
+    ],
+    "section": "The AI tool as an attack surface",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "36",
+    "lines": [
+      43,
+      48
+    ],
+    "section": "Prompt injection and poisoned context",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "36",
+    "lines": [
+      49,
+      57
+    ],
+    "section": "Hardening checklist",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "36",
+    "lines": [
+      58,
+      61
+    ],
+    "section": "Treat config as code",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "36",
+    "lines": [
+      62,
+      65
+    ],
+    "section": "Separate advice from execution",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "36",
+    "lines": [
+      66,
+      72
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "36",
+    "lines": [
+      73,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "37",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Join the inventory to a running digest",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "37",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why the SBOM is the foundation",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "The triage problem AI solves",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "Keeping triage honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      53,
+      56
+    ],
+    "section": "From inventory to action",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      57,
+      62
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      63,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "37",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "38",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Find consumers by behavior",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "38",
+    "lines": [
+      24,
+      32
+    ],
+    "section": "Why secrets are the hardest part",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "38",
+    "lines": [
+      33,
+      38
+    ],
+    "section": "A disciplined migration flow",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "38",
+    "lines": [
+      39,
+      49
+    ],
+    "section": "Where AI helps (and where it must not)",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "38",
+    "lines": [
+      50,
+      56
+    ],
+    "section": "Make it stick after cutover",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "38",
+    "lines": [
+      57,
+      66
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "38",
+    "lines": [
+      67,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "38",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "39",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Write the allowed case first",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "39",
+    "lines": [
+      32,
+      40
+    ],
+    "section": "Why policy-as-code wins",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      41,
+      51
+    ],
+    "section": "Where AI lowers the barrier",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      52,
+      60
+    ],
+    "section": "Never ship an untested policy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      61,
+      64
+    ],
+    "section": "A note on scope",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      65,
+      74
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      75,
+      81
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "39",
+    "lines": [
+      82,
+      89
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "40",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Match each claim to a different test",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "40",
+    "lines": [
+      31,
+      39
+    ],
+    "section": "The failure modes that bite",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "40",
+    "lines": [
+      40,
+      45
+    ],
+    "section": "Automation bias is the real vulnerability",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "40",
+    "lines": [
+      46,
+      53
+    ],
+    "section": "Habits that keep trust calibrated",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "40",
+    "lines": [
+      54,
+      57
+    ],
+    "section": "Use the tool without surrendering judgment",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "40",
+    "lines": [
+      58,
+      64
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "40",
+    "lines": [
+      65,
+      72
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "41",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Measure the whole path to production",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "41",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "What a golden path actually is",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "41",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Where AI fits the platform",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "41",
+    "lines": [
+      46,
+      56
+    ],
+    "section": "Keeping the path trustworthy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "41",
+    "lines": [
+      57,
+      67
+    ],
+    "section": "Measuring whether it works",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "41",
+    "lines": [
+      68,
+      77
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "41",
+    "lines": [
+      78,
+      85
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "41",
+    "lines": [
+      86,
+      93
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "42",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Make retrieval respect identity and freshness",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "42",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "The real cost of the question queue",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "42",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "Grounding beats cleverness",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "42",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "Designing for trust, not deflection",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "42",
+    "lines": [
+      53,
+      62
+    ],
+    "section": "The feedback loop nobody expects",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "42",
+    "lines": [
+      63,
+      70
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "42",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "43",
+    "lines": [
+      16,
+      32
+    ],
+    "section": "Keep two clocks and three evidence states",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "43",
+    "lines": [
+      33,
+      43
+    ],
+    "section": "Where the time actually goes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "A safe division of labor",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      53,
+      63
+    ],
+    "section": "Keeping it blameless and accurate",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      64,
+      73
+    ],
+    "section": "The compounding value",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      74,
+      83
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      84,
+      91
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "43",
+    "lines": [
+      92,
+      99
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "44",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Design a page around one decision",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "What toil actually looks like at 3 a.m.",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "Assist, don't act",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "The automation trap",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      53,
+      60
+    ],
+    "section": "Protecting the human",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      61,
+      70
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "44",
+    "lines": [
+      79,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "45",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Run a release process for the assistant",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "45",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "Start with use cases, not tools",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "45",
+    "lines": [
+      37,
+      45
+    ],
+    "section": "Define the guardrails up front",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "45",
+    "lines": [
+      46,
+      56
+    ],
+    "section": "Pilot small, share loudly",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "45",
+    "lines": [
+      57,
+      65
+    ],
+    "section": "Keep it alive",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "45",
+    "lines": [
+      66,
+      71
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "45",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "45",
+    "lines": [
+      80,
+      87
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "46",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Demand a counterexample",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Plausible is not the same as correct",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "What verification actually involves",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      44,
+      54
+    ],
+    "section": "Building the habit on a team",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      55,
+      62
+    ],
+    "section": "Why this skill compounds",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      63,
+      72
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "46",
+    "lines": [
+      81,
+      88
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "47",
+    "lines": [
+      16,
+      32
+    ],
+    "section": "Specify the allowed output",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "47",
+    "lines": [
+      33,
+      43
+    ],
+    "section": "Context is the whole game",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "47",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "Structure the request",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "47",
+    "lines": [
+      53,
+      63
+    ],
+    "section": "Iterate like a debugger",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "47",
+    "lines": [
+      64,
+      72
+    ],
+    "section": "Know what not to ask for",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "47",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "47",
+    "lines": [
+      81,
+      88
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "48",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Separate task execution from accountability",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "48",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "What AI genuinely does well",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "48",
+    "lines": [
+      37,
+      45
+    ],
+    "section": "What the job actually is",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "48",
+    "lines": [
+      46,
+      56
+    ],
+    "section": "The shift, not the replacement",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "48",
+    "lines": [
+      57,
+      65
+    ],
+    "section": "How to stay ahead",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "48",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "48",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "49",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Test transfer to a second failure",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why AI is a good tutor",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "Learn, don't copy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      44,
+      54
+    ],
+    "section": "Verify what the tutor tells you",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      55,
+      63
+    ],
+    "section": "Building real depth",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      64,
+      71
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "49",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "50",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Put the multiplier on trial",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "50",
+    "lines": [
+      24,
+      36
+    ],
+    "section": "Measure a real queue",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "50",
+    "lines": [
+      37,
+      42
+    ],
+    "section": "Keep the denominator honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "50",
+    "lines": [
+      43,
+      48
+    ],
+    "section": "Where to reinvest a saving",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "50",
+    "lines": [
+      49,
+      55
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "50",
+    "lines": [
+      56,
+      63
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "51",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Choose a strategy by its binding constraint",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      26,
+      35
+    ],
+    "section": "Rolling updates: the built-in default",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      36,
+      43
+    ],
+    "section": "Blue-green: two environments and a routing change",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      44,
+      51
+    ],
+    "section": "Canary: expose a small blast radius first",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      52,
+      61
+    ],
+    "section": "Choosing between them",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      62,
+      71
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "51",
+    "lines": [
+      80,
+      88
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "52",
+    "lines": [
+      16,
+      35
+    ],
+    "section": "Do the rounding before the rollout",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "52",
+    "lines": [
+      36,
+      44
+    ],
+    "section": "How the rollout actually works",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      45,
+      53
+    ],
+    "section": "The pitfalls that bite teams",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      54,
+      61
+    ],
+    "section": "Tuning for your workload",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Observing and controlling a rollout",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      70,
+      73
+    ],
+    "section": "What happens after the deadline?",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "52",
+    "lines": [
+      82,
+      89
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "53",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Measure the drain instead of timing the edit",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "53",
+    "lines": [
+      30,
+      38
+    ],
+    "section": "The core mechanic in Kubernetes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "53",
+    "lines": [
+      39,
+      46
+    ],
+    "section": "Validating green before the switch",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "53",
+    "lines": [
+      47,
+      54
+    ],
+    "section": "The hard parts: state and connections",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "53",
+    "lines": [
+      55,
+      64
+    ],
+    "section": "Cost and when it is worth it",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "53",
+    "lines": [
+      65,
+      72
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "53",
+    "lines": [
+      73,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "54",
+    "lines": [
+      16,
+      38
+    ],
+    "section": "Treat insufficient evidence as a release outcome",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "54",
+    "lines": [
+      39,
+      47
+    ],
+    "section": "How canary routing works",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "54",
+    "lines": [
+      48,
+      56
+    ],
+    "section": "Metric-driven analysis",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "54",
+    "lines": [
+      57,
+      65
+    ],
+    "section": "Operational discipline",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "54",
+    "lines": [
+      66,
+      85
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "54",
+    "lines": [
+      86,
+      93
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "54",
+    "lines": [
+      94,
+      103
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "55",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Find the writer before changing the value again",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      24,
+      32
+    ],
+    "section": "The core principles",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      33,
+      40
+    ],
+    "section": "Push vs pull delivery",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      41,
+      44
+    ],
+    "section": "Reconciliation and drift control",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      45,
+      53
+    ],
+    "section": "Structuring repos and environments",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      54,
+      59
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      60,
+      67
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "55",
+    "lines": [
+      68,
+      75
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "56",
+    "lines": [
+      16,
+      38
+    ],
+    "section": "Design a failure matrix",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "56",
+    "lines": [
+      39,
+      46
+    ],
+    "section": "Three probes, three questions",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "56",
+    "lines": [
+      47,
+      55
+    ],
+    "section": "Where teams go wrong",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "56",
+    "lines": [
+      56,
+      64
+    ],
+    "section": "Configuration that matters",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "56",
+    "lines": [
+      65,
+      68
+    ],
+    "section": "A practical baseline",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "56",
+    "lines": [
+      69,
+      76
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "56",
+    "lines": [
+      77,
+      84
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "57",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Time the shutdown path",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      24,
+      32
+    ],
+    "section": "The two failure modes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      33,
+      40
+    ],
+    "section": "Readiness gating the rollout",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      41,
+      49
+    ],
+    "section": "Graceful shutdown and connection draining",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      50,
+      57
+    ],
+    "section": "Supporting pieces",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      58,
+      61
+    ],
+    "section": "Test two failure paths",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "57",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "58",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Define the rollback boundary",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "58",
+    "lines": [
+      31,
+      39
+    ],
+    "section": "How Kubernetes rollback works",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      40,
+      47
+    ],
+    "section": "The state problem",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      48,
+      51
+    ],
+    "section": "Making rollback a first-class path",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      52,
+      60
+    ],
+    "section": "Release-safety practices",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      61,
+      70
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      71,
+      78
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "58",
+    "lines": [
+      79,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "59",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Choose the invariant first",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      24,
+      32
+    ],
+    "section": "Deployment: interchangeable, stateless pods",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      33,
+      41
+    ],
+    "section": "StatefulSet: stable identity and ordering",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      42,
+      49
+    ],
+    "section": "DaemonSet: one pod per node",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      50,
+      60
+    ],
+    "section": "A decision checklist",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      61,
+      68
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "59",
+    "lines": [
+      69,
+      77
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "60",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Decide the fallback before enabling the flag",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "60",
+    "lines": [
+      24,
+      32
+    ],
+    "section": "Why decouple deploy from release",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      33,
+      42
+    ],
+    "section": "How this complements Kubernetes rollouts",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      43,
+      51
+    ],
+    "section": "Operational discipline for flags",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      52,
+      55
+    ],
+    "section": "Avoiding the pitfalls",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      56,
+      61
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "60",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "61",
+    "lines": [
+      16,
+      33
+    ],
+    "section": "Check each boundary separately",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "61",
+    "lines": [
+      34,
+      46
+    ],
+    "section": "Anatomy of a Chart",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "61",
+    "lines": [
+      47,
+      58
+    ],
+    "section": "Templating Essentials",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "61",
+    "lines": [
+      59,
+      69
+    ],
+    "section": "Render, Then Trust",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "61",
+    "lines": [
+      70,
+      80
+    ],
+    "section": "Values Precedence",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "61",
+    "lines": [
+      81,
+      88
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "61",
+    "lines": [
+      89,
+      99
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "62",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Define what zero means for this workload",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "62",
+    "lines": [
+      30,
+      40
+    ],
+    "section": "Validate Inputs Early",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      41,
+      48
+    ],
+    "section": "Label and Name Consistently",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      49,
+      57
+    ],
+    "section": "Resource Hygiene and Safety",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      58,
+      63
+    ],
+    "section": "Manage Dependencies Deliberately",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      64,
+      69
+    ],
+    "section": "Document and Test",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      70,
+      75
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      76,
+      83
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "62",
+    "lines": [
+      84,
+      93
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "63",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Review the final value and its origin",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "63",
+    "lines": [
+      30,
+      40
+    ],
+    "section": "One Chart, Many Values Files",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "63",
+    "lines": [
+      41,
+      47
+    ],
+    "section": "Precedence, Explicitly",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "63",
+    "lines": [
+      48,
+      55
+    ],
+    "section": "Handling Secrets Safely",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "63",
+    "lines": [
+      56,
+      63
+    ],
+    "section": "Templating Env-Specific Config",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "63",
+    "lines": [
+      64,
+      69
+    ],
+    "section": "Keep It Reviewable",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "63",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "63",
+    "lines": [
+      78,
+      85
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "64",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Assign each field to one layer",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "64",
+    "lines": [
+      31,
+      39
+    ],
+    "section": "How They Produce Manifests",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "64",
+    "lines": [
+      40,
+      50
+    ],
+    "section": "Environments and Reuse",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "64",
+    "lines": [
+      51,
+      58
+    ],
+    "section": "Release Management",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "64",
+    "lines": [
+      59,
+      66
+    ],
+    "section": "Fitting Into GitOps",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "64",
+    "lines": [
+      67,
+      72
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "64",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "64",
+    "lines": [
+      81,
+      89
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "65",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Separate what the builder sees from what the application needs",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Start From a Minimal, Pinned Base",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      35,
+      42
+    ],
+    "section": "Layer for Cache Efficiency",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      43,
+      49
+    ],
+    "section": "Keep Builds Reproducible and Clean",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      50,
+      55
+    ],
+    "section": "Make the Image Observable and Honest",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      56,
+      61
+    ],
+    "section": "Scan Before You Ship",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "65",
+    "lines": [
+      70,
+      78
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "66",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Test the runtime contract",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "66",
+    "lines": [
+      24,
+      47
+    ],
+    "section": "The Core Pattern",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "66",
+    "lines": [
+      48,
+      56
+    ],
+    "section": "Why It Improves Security",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "66",
+    "lines": [
+      57,
+      63
+    ],
+    "section": "Advanced Techniques",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "66",
+    "lines": [
+      64,
+      69
+    ],
+    "section": "Pitfalls to Avoid",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "66",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "66",
+    "lines": [
+      78,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "67",
+    "lines": [
+      16,
+      30
+    ],
+    "section": "Follow one release through four identifiers",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "67",
+    "lines": [
+      31,
+      39
+    ],
+    "section": "Stage 1: Build and Test",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      40,
+      48
+    ],
+    "section": "Stage 2: Image and Registry",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      49,
+      57
+    ],
+    "section": "Stage 3: Deploy and Reconcile",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      58,
+      68
+    ],
+    "section": "Stage 4: Start and Become Ready",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      69,
+      75
+    ],
+    "section": "Where Things Break",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      76,
+      91
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      92,
+      99
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "67",
+    "lines": [
+      100,
+      109
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "68",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Follow the value into the process",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "ConfigMaps: Non-Sensitive Configuration",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      37,
+      45
+    ],
+    "section": "Secrets: Sensitive Data",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      46,
+      53
+    ],
+    "section": "The Update Problem",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      54,
+      61
+    ],
+    "section": "Beyond Built-in Secrets",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      62,
+      65
+    ],
+    "section": "Review indirect access",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "68",
+    "lines": [
+      74,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "69",
+    "lines": [
+      16,
+      29
+    ],
+    "section": "Separate identification, provenance and trust",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "69",
+    "lines": [
+      30,
+      40
+    ],
+    "section": "Tags Are Mutable, Digests Are Not",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      41,
+      47
+    ],
+    "section": "A Sane Tagging Strategy",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      48,
+      56
+    ],
+    "section": "Supply-Chain Integrity",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      57,
+      63
+    ],
+    "section": "Keeping It Honest Over Time",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      64,
+      69
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      70,
+      77
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "69",
+    "lines": [
+      78,
+      86
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "70",
+    "lines": [
+      16,
+      33
+    ],
+    "section": "Make recovery a versioned part of CI",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "70",
+    "lines": [
+      34,
+      42
+    ],
+    "section": "Install and Revisions",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "70",
+    "lines": [
+      43,
+      51
+    ],
+    "section": "Upgrades Done Safely",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "70",
+    "lines": [
+      52,
+      60
+    ],
+    "section": "Rollback With Confidence",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "70",
+    "lines": [
+      61,
+      69
+    ],
+    "section": "Hooks and Lifecycle Events",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "70",
+    "lines": [
+      70,
+      74
+    ],
+    "section": "Cleaning Up",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "70",
+    "lines": [
+      75,
+      82
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "70",
+    "lines": [
+      83,
+      94
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "71",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Test the old writer against the new contract",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "What a CRD actually does",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      37,
+      47
+    ],
+    "section": "Schema validation with OpenAPI v3",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      48,
+      57
+    ],
+    "section": "Versioning and conversion",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      58,
+      65
+    ],
+    "section": "Subresources and printer columns",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      66,
+      73
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "71",
+    "lines": [
+      74,
+      82
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "72",
+    "lines": [
+      16,
+      33
+    ],
+    "section": "Design for an unknown outcome",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "72",
+    "lines": [
+      34,
+      44
+    ],
+    "section": "Controllers and reconciliation",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "72",
+    "lines": [
+      45,
+      54
+    ],
+    "section": "CRD plus controller equals operator",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "72",
+    "lines": [
+      55,
+      65
+    ],
+    "section": "What operators are good at",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "72",
+    "lines": [
+      66,
+      77
+    ],
+    "section": "Operational maturity levels",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "72",
+    "lines": [
+      78,
+      85
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "72",
+    "lines": [
+      86,
+      93
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "73",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Make deletion a state you can observe",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "73",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Start with the API, not the code",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "73",
+    "lines": [
+      35,
+      47
+    ],
+    "section": "The anatomy of a reconcile loop",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "73",
+    "lines": [
+      48,
+      57
+    ],
+    "section": "Owner references and garbage collection",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "73",
+    "lines": [
+      58,
+      66
+    ],
+    "section": "Idempotency, errors, and backoff",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "73",
+    "lines": [
+      67,
+      72
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "73",
+    "lines": [
+      73,
+      80
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "73",
+    "lines": [
+      81,
+      89
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "74",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Choose the cheapest test that can observe the failure",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "The testing pyramid, adapted for Kubernetes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      35,
+      45
+    ],
+    "section": "Validate manifests before you ship them",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      46,
+      55
+    ],
+    "section": "Probes and readiness are testable behavior",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      56,
+      64
+    ],
+    "section": "Make tests deterministic",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      65,
+      72
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "74",
+    "lines": [
+      73,
+      81
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "75",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Test from the client\u2019s actual network position",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "75",
+    "lines": [
+      32,
+      42
+    ],
+    "section": "Local clusters are your fast feedback loop",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      43,
+      54
+    ],
+    "section": "Test the wiring, not just the code",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      55,
+      63
+    ],
+    "section": "Managing real dependencies",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      64,
+      72
+    ],
+    "section": "Keeping it fast and reliable",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      73,
+      82
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      83,
+      90
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "75",
+    "lines": [
+      91,
+      99
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "76",
+    "lines": [
+      16,
+      23
+    ],
+    "section": "Give every external resource an owner and expiry",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "76",
+    "lines": [
+      24,
+      34
+    ],
+    "section": "Why ephemeral beats shared staging",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      35,
+      43
+    ],
+    "section": "Two ways to make environments ephemeral",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      44,
+      52
+    ],
+    "section": "Seeding data and handling external dependencies",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      53,
+      61
+    ],
+    "section": "Lifecycle and cost control",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      62,
+      71
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      72,
+      79
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "76",
+    "lines": [
+      80,
+      88
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "77",
+    "lines": [
+      16,
+      33
+    ],
+    "section": "Find the slowest control loop",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "77",
+    "lines": [
+      34,
+      44
+    ],
+    "section": "Horizontal Pod Autoscaler (HPA)",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      45,
+      53
+    ],
+    "section": "Vertical Pod Autoscaler (VPA)",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      54,
+      62
+    ],
+    "section": "Cluster Autoscaler",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      63,
+      72
+    ],
+    "section": "Making them cooperate",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      73,
+      76
+    ],
+    "section": "Check the metric denominator",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      77,
+      84
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "77",
+    "lines": [
+      85,
+      94
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "78",
+    "lines": [
+      16,
+      25
+    ],
+    "section": "Look for two different forms of pressure",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      26,
+      36
+    ],
+    "section": "Requests versus limits",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      37,
+      42
+    ],
+    "section": "Quality of Service classes",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      43,
+      51
+    ],
+    "section": "The cost of getting it wrong",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      52,
+      61
+    ],
+    "section": "Tuning with real data",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      62,
+      69
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "78",
+    "lines": [
+      70,
+      79
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "79",
+    "lines": [
+      16,
+      31
+    ],
+    "section": "Trace the parts you can control",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "79",
+    "lines": [
+      32,
+      42
+    ],
+    "section": "Logs: the detail layer",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      43,
+      53
+    ],
+    "section": "Metrics: the trend layer",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      54,
+      62
+    ],
+    "section": "Traces: the causality layer",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      63,
+      72
+    ],
+    "section": "Tying it together",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      73,
+      82
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      83,
+      90
+    ],
+    "section": "Key takeaways",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "79",
+    "lines": [
+      91,
+      100
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  },
+  {
+    "article": "80",
+    "lines": [
+      16,
+      32
+    ],
+    "section": "Build an identity-preserving timeline",
+    "review": "Verify examples and prerequisites separately"
+  },
+  {
+    "article": "80",
+    "lines": [
+      33,
+      43
+    ],
+    "section": "Start with the non-intrusive signals",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      44,
+      53
+    ],
+    "section": "Common failure patterns and what they mean",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      54,
+      62
+    ],
+    "section": "Debug without disturbing the patient",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      63,
+      72
+    ],
+    "section": "Protect the blast radius",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      73,
+      78
+    ],
+    "section": "A worked example with RADEA",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      79,
+      82
+    ],
+    "section": "Before adding a debug container",
+    "review": "Review additional claims against the bounded test"
+  },
+  {
+    "article": "80",
+    "lines": [
+      83,
+      90
+    ],
+    "section": "Key takeaways",
+    "review": "Confirm permissions and human approval"
+  },
+  {
+    "article": "80",
+    "lines": [
+      91,
+      100
+    ],
+    "section": "Further reading",
+    "review": "Reference material"
+  }
+]

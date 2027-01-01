@@ -1,0 +1,1 @@
+{"kind": "Pod", "metadata": {"name": "unavailable", "namespace": "exercise"}, "status": {"phase": "Pending", "containerStatuses": [{"name": "unavailable", "state": {"waiting": {"message": "Container image \"invalid.local/demo:absent\" is not present with pull policy of Never", "reason": "ErrImageNeverPull"}}}]}}

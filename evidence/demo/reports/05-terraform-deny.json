@@ -1,0 +1,12 @@
+{
+  "policy_version": "1",
+  "decision": "deny",
+  "reason": "Destructive actions require explicit approval",
+  "destructive_actions": [
+    {
+      "resource": "aws_db_instance.production",
+      "action": "destroy",
+      "origin": "terraform_plan"
+    }
+  ]
+}

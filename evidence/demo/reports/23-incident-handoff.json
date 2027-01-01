@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "command": "postmortem-review",
+  "status": "human_review_recorded",
+  "reviewer": "demo-operator",
+  "cause_status": "unknown",
+  "human_conclusion": "Verify the dependency before assigning a cause to the timeouts.",
+  "evidence_ids": [],
+  "action_items": [
+    {
+      "owner": "platform",
+      "action": "Correlate dependency latency",
+      "due": "2030-01-01"
+    }
+  ],
+  "sources": {
+    "draft": {
+      "path": "./evidence/demo/reports/08-incident-draft.json",
+      "sha256": "5cbe0959b1fb1c91c179de16cf2eac0b718db78dda95579f06576817f9896531",
+      "lines": 88,
+      "bytes": 3933
+    },
+    "review": {
+      "path": "./evidence/demo/inputs/incident-review.json",
+      "sha256": "08b8a267ded55bf78544bb07c70fd59e517d8e9e05e98630ec2de138a595a91d",
+      "lines": 14,
+      "bytes": 392
+    }
+  }
+}

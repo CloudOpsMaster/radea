@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    {
+      "purl": "pkg:pypi/example@1.0",
+      "registry": "https://approved.example",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"template": "gitlab", "local_exits": [0, 2], "hosted": false}
+{"template": "github", "local_exits": [0, 2], "hosted": false}
+{"template": "azure", "local_exits": [0, 2], "hosted": false}
+{"template": "bitbucket", "local_exits": [0, 2], "hosted": false}
+{"template": "circleci", "local_exits": [0, 2], "hosted": false}
+{"template": "Jenkinsfile", "local_exits": [0, 2], "hosted": false}
+{"template": "teamcity.kts", "local_exits": [0, 2], "hosted": false}

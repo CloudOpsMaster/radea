@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "api": "1.2.3"
+  },
+  "services": {
+    "api.service": "enabled,active"
+  },
+  "config_sha256": {
+    "app.conf": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "probes": {
+    "readiness": "200"
+  }
+}

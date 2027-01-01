@@ -1,0 +1,62 @@
+radea, version 1.0.0rc2
+Image CLI verified 0/9
+Manifest verified
+Looking in links: artifacts/wheels
+Processing ./artifacts/wheels/click-8.5.1-py3-none-any.whl (from -r requirements-runtime.lock (line 3))
+Processing ./artifacts/wheels/markdown_it_py-4.3.0-py3-none-any.whl (from -r requirements-runtime.lock (line 7))
+Processing ./artifacts/wheels/mdurl-0.1.2-py3-none-any.whl (from -r requirements-runtime.lock (line 11))
+Processing ./artifacts/wheels/pygments-2.21.0-py3-none-any.whl (from -r requirements-runtime.lock (line 15))
+Processing ./artifacts/wheels/python_dotenv-1.2.4-py3-none-any.whl (from -r requirements-runtime.lock (line 19))
+Processing ./artifacts/wheels/pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r requirements-runtime.lock (line 23))
+Processing ./artifacts/wheels/rich-15.0.0-py3-none-any.whl (from -r requirements-runtime.lock (line 82))
+Installing collected packages: rich, pyyaml, python-dotenv, pygments, mdurl, markdown-it-py, click
+Successfully installed click-8.5.1 markdown-it-py-4.3.0 mdurl-0.1.2 pygments-2.21.0 python-dotenv-1.2.4 pyyaml-6.0.3 rich-15.0.0
+Processing ./artifacts/radea-1.0.0rc2-py3-none-any.whl
+Installing collected packages: radea
+Successfully installed radea-1.0.0rc2
+No broken requirements found.
+radea, version 1.0.0rc2
+radea, version 1.0.0rc2
+High findings 0 9
+PASS  01-build-draft (exit 0, expected 0)
+PASS  02-ci-log-signals (exit 0, expected 0)
+PASS  03-ci-graph (exit 0, expected 0)
+PASS  04-terraform-draft (exit 0, expected 0)
+PASS  05-terraform-deny (exit 2, expected 2)
+PASS  06-terraform-allow (exit 0, expected 0)
+PASS  07-terraform-parity (exit 0, expected 0)
+PASS  08-incident-draft (exit 0, expected 0)
+PASS  09-metric-anomaly (exit 2, expected 2)
+PASS  23-incident-handoff (exit 0, expected 0)
+PASS  24-telemetry-correlation (exit 0, expected 0)
+PASS  10-kubernetes (exit 2, expected 2)
+PASS  11-dockerfile (exit 2, expected 2)
+PASS  12-ci-security (exit 2, expected 2)
+PASS  13-terraform-static (exit 2, expected 2)
+PASS  14-test-quality (exit 2, expected 2)
+PASS  15-kubernetes-good (exit 0, expected 0)
+PASS  16-canary-promote (exit 0, expected 0)
+PASS  17-canary-hold (exit 3, expected 3)
+PASS  18-canary-rollback (exit 2, expected 2)
+PASS  25-ci-shadow (exit 2, expected 2)
+PASS  19-contract-gate (exit 2, expected 2)
+PASS  20-pilot (exit 0, expected 0)
+PASS  21-feature-flag (exit 0, expected 0)
+PASS  22-cost-allocation (exit 0, expected 0)
+PASS  26-package-provenance (exit 2, expected 2)
+PASS  27-rbac-staging-grant (exit 0, expected 0)
+PASS  28-rbac-production-snapshot (exit 0, expected 0)
+PASS  29-iam-expectation-met (exit 0, expected 0)
+PASS  30-iam-missing-context (exit 2, expected 2)
+PASS  31-secret-migration-pending (exit 2, expected 2)
+PASS  32-secret-migration-ready (exit 0, expected 0)
+PASS  33-rebuild-matches (exit 0, expected 0)
+PASS  34-rebuild-config-drift (exit 2, expected 2)
+PASS  35-cutover-draft (exit 0, expected 0)
+PASS  36-cutover-rollback-rehearsal (exit 0, expected 0)
+PASS  37-gitlab-to-github (exit 0, expected 0)
+PASS  38-ci-dependencies-preserved (exit 0, expected 0)
+**38/38 recorded scenarios verified.**
+VM_PASS
+VM_END
+[  142.532878] reboot: Power down
